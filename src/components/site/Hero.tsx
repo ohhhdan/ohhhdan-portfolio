@@ -2,13 +2,6 @@ import Link from 'next/link';
 import type { Profile } from '@/lib/cms/types';
 import { BowTieLogo } from './BowTieLogo';
 
-const paths: Array<{ href: string; label: string; download?: boolean }> = [
-  { href: '/background', label: 'Bio' },
-  { href: '/background/resume', label: 'CV', download: true },
-  { href: '/work', label: 'Portfolio' },
-  { href: '/#contact', label: 'Contact' },
-];
-
 export function Hero({ profile }: { profile: Profile }) {
   const positioning = profile.tagline?.trim();
   const role = profile.rolesLine?.trim() || profile.headline?.trim();
@@ -16,7 +9,7 @@ export function Hero({ profile }: { profile: Profile }) {
   return (
     <section
       id="top"
-      className="relative flex min-h-[calc(100dvh-4.25rem)] flex-col justify-center overflow-hidden bg-forest px-4 py-16 text-center sm:px-6 sm:py-20"
+      className="relative flex flex-col justify-center overflow-hidden bg-forest px-4 py-20 text-center sm:px-6 sm:py-28"
       aria-label="Introduction"
     >
       <div
@@ -61,36 +54,28 @@ export function Hero({ profile }: { profile: Profile }) {
           </p>
         ) : null}
 
-        <nav
-          className="animate-fade-up mt-10 flex flex-wrap items-center justify-center gap-x-1 gap-y-3 sm:gap-x-2"
+        <div
+          className="animate-fade-up mt-10 flex flex-col items-center gap-4"
           style={{ animationDelay: '440ms' }}
-          aria-label="Site paths"
         >
-          {paths.map((path, i) => (
-            <span key={path.href} className="contents">
-              {i > 0 ? (
-                <span className="hidden text-white/25 sm:inline" aria-hidden>
-                  ·
-                </span>
-              ) : null}
-              {path.download ? (
-                <a
-                  href={path.href}
-                  className="hub-path rounded-full px-4 py-2 text-sm font-semibold tracking-wide text-white/90 transition hover:bg-white/10 hover:text-white"
-                >
-                  {path.label}
-                </a>
-              ) : (
-                <Link
-                  href={path.href}
-                  className="hub-path rounded-full px-4 py-2 text-sm font-semibold tracking-wide text-white/90 transition hover:bg-white/10 hover:text-white"
-                >
-                  {path.label}
-                </Link>
-              )}
-            </span>
-          ))}
-        </nav>
+          <div className="flex flex-wrap items-center justify-center gap-3">
+            <Link
+              href="#work"
+              className="rounded-full bg-white px-5 py-2.5 text-sm font-semibold text-forest transition hover:bg-mustard"
+            >
+              See the work
+            </Link>
+            <Link
+              href="#contact"
+              className="rounded-full border border-white/40 px-5 py-2.5 text-sm font-semibold text-white transition hover:border-white hover:bg-white/10"
+            >
+              Start a conversation
+            </Link>
+          </div>
+          <Link href="/background" className="text-sm font-medium text-white/70 underline decoration-white/30 underline-offset-4 transition hover:text-white">
+            Bio
+          </Link>
+        </div>
       </div>
     </section>
   );

@@ -6,14 +6,14 @@ import type { Project } from '@/lib/cms/types';
 import { PortfolioGrid } from '@/components/site/PortfolioGrid';
 
 export const metadata: Metadata = {
-  title: 'Portfolio',
+  title: 'Work',
   description:
-    'Selected learning experience design work — problem, approach, tools, and a sample.',
+    'Selected courses and simulations — what they were for, how they were built, and a sample.',
   alternates: { canonical: '/work' },
   openGraph: {
-    title: 'Portfolio | Dan Winter',
+    title: 'Work | Dan Winter',
     description:
-      'Selected learning experience design work — problem, approach, tools, and a sample.',
+      'Selected courses and simulations — what they were for, how they were built, and a sample.',
     url: '/work',
   },
 };
@@ -43,9 +43,9 @@ export default function WorkPage() {
 
       <div className="px-4 pt-10 sm:px-6 sm:pt-12">
         <div className="mx-auto max-w-5xl">
-          <h1 className="font-heading text-3xl font-bold tracking-wide text-forest sm:text-4xl">Portfolio</h1>
+          <h1 className="font-heading text-3xl font-bold tracking-wide text-forest sm:text-4xl">Work</h1>
           <p className="mt-2 max-w-xl text-sm text-ink-muted sm:text-base">
-            Selected learning experience design work. Role, problem, approach, results, and a sample.
+            Courses and simulations. Open a piece to see what it was for, how it was built, and a sample.
           </p>
           <div
             role="status"

@@ -43,10 +43,10 @@ export function ContactForm({ email }: { email: string }) {
   }
 
   return (
-    <Section id="contact" title="Contact" className="border-t border-forest/10 bg-paper pb-10 sm:pb-14" align="center">
+    <Section id="contact" title="Start a conversation" className="border-t border-forest/10 bg-paper pb-10 sm:pb-14" align="center">
       <div className="mx-auto flex max-w-md flex-col gap-8">
-        <p className="text-sm text-ink-muted">
-          Say hello —{' '}
+        <p className="text-sm leading-relaxed text-ink-muted">
+          If you have a course, a catalog, or a team that needs learning people can use on the job, tell me what you are trying to ship. Or email{' '}
           <a
             href={`mailto:${email}`}
             className="font-medium text-forest underline decoration-mint underline-offset-4 transition hover:decoration-forest"

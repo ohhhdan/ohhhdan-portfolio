@@ -2,7 +2,7 @@ import { getSingleton } from '@/lib/cms/db';
 import type { Profile } from '@/lib/cms/types';
 import { SITE_DESCRIPTION, SITE_NAME, SITE_URL } from '@/lib/site';
 
-/** Person + WebSite schema for hiring/search engines — invisible to visitors. */
+/** Person + WebSite schema for search engines — invisible to visitors. */
 export function JsonLd() {
   const data = {
     '@context': 'https://schema.org',

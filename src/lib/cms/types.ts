@@ -2,7 +2,7 @@ export interface Profile {
   name: string;
   tagline: string;
   headline: string;
-  /** Background and PDF summary. Plain first person. */
+  /** Short public summary. Plain first person. */
   summary: string;
   /** Optional short line under the homepage tagline (marketing tone). */
   heroIntro?: string;
