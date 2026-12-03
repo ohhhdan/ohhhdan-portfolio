@@ -6,12 +6,12 @@ import type { Profile } from '@/lib/cms/types';
 export const metadata: Metadata = {
   title: 'Bio',
   description:
-    'Dan Winter designs courses and simulations for customer and partner teams who have to do complicated work in a product.',
+    'Dan Winter is a learning experience design leader with fifteen years in customer education, known for scenario-based learning, in-course simulation, and scalable design standards.',
   alternates: { canonical: '/background' },
   openGraph: {
     title: 'Bio | Dan Winter',
     description:
-      'Dan Winter designs courses and simulations for customer and partner teams who have to do complicated work in a product.',
+      'Dan Winter is a learning experience design leader with fifteen years in customer education, known for scenario-based learning, in-course simulation, and scalable design standards.',
     url: '/background',
   },
 };

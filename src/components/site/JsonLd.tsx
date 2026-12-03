@@ -22,8 +22,12 @@ export function JsonLd() {
         },
         knowsAbout: [
           'Learning experience design',
+          'Instructional design',
           'Customer education',
+          'Learning strategy',
           'Scenario-based learning',
+          'Simulation design',
+          'Learning analytics',
           'Digital design',
           'AI-assisted course production',
         ],
