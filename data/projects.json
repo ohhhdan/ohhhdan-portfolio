@@ -9,19 +9,19 @@
     "featured": true,
     "engagementLabel": "work sample",
     "portfolioGroup": "platform",
-    "summary": "In-course simulations to improve course engagement and earned CEdMA's first Pinnacle Award for Innovation in 2025.",
+    "summary": "Simulation-based practice embedded in the course, driving a step change in catalog engagement. Winner of CEdMA's first Pinnacle Award for Innovation (2025).",
     "roleLine": "Staff Learning Experience Designer, 2025",
-    "context": "Customer Acceleration needed practice inside courses, not only slide-style content. Okta Learning needed a way to raise how much learners used the catalog without a matching rise in hosting cost.",
-    "problem": "Average course consumption was low, and practice lived outside the course experience. Lab environments are expensive and challenging to maintain, so I brought in the concept of real-life application within a course context to drive engagement and connect concepts to practice.",
+    "context": "Customer Acceleration wanted applied practice inside its courses rather than slide-style content alone, and Okta Learning needed to raise catalog engagement without a matching rise in hosting cost.",
+    "problem": "Course consumption was low, and hands-on practice lived in lab environments that were expensive to run, hard to maintain, and disconnected from the course. The opportunity was to bring realistic application into the course itself and connect concepts directly to practice.",
     "approach": [
       "[How simulation scenarios were chosen and designed].",
       "[How in-course simulations were built and where they sat in the course].",
       "[How video analytics connected views to learners and informed catalog decisions]."
     ],
     "results": [
-      "Won the CEdMA Pinnacle Award for Innovation in 2025, for implementing vibe coded simulations inside courses.",
-      "Raised average courses taken per learner from 2.2 to 8+ a year for 1,500+ learners by putting simulations in the course, without a matching increase in cost.",
-      "Grew course video views from 2,452 to 4,386 and connected viewership to in-product actions.."
+      "Won the 2025 CEdMA Pinnacle Award for Innovation for AI-built simulations embedded in courses.",
+      "Raised average courses taken per learner from 2.2 to 8+ a year across 1,500+ learners, without a matching increase in cost.",
+      "Grew course video views from 2,452 to 4,386 and connected viewership to in-product actions."
     ],
     "screenshots": [
       "/images/work/simulations-inside-the-course.jpg"
@@ -51,10 +51,10 @@
     "featured": true,
     "engagementLabel": "",
     "portfolioGroup": "platform",
-    "summary": "Scenario-based identity fundamentals for Okta Learning, consistent across a large catalog.",
+    "summary": "Scenario-based identity fundamentals for self-paced learners, built on a shared design system for catalog-wide consistency.",
     "roleLine": "[Lead designer / led a team of N], 2023 to present.",
-    "context": "Okta Learning needed identity fundamentals customers could finish on their own. The catalog also needed one consistent experience instead of a one-off look for every course.",
-    "problem": "Learners needed to build identity fundamentals on their own, and the catalog needed one consistent experience instead of a one-off look for every course.",
+    "context": "Okta Learning needed self-paced identity fundamentals for customers, and a catalog experience consistent enough that every course felt part of one program.",
+    "problem": "Customers new to identity needed a solid conceptual foundation without an instructor, while one-off course designs were fragmenting the learner experience across the catalog.",
     "approach": [
       "[Scenario design decision].",
       "[How AI was used for interactions and illustration, and what you reviewed by hand].",
@@ -92,10 +92,10 @@
     "featured": true,
     "engagementLabel": "",
     "portfolioGroup": "platform",
-    "summary": "Scenario-based ThreatInsight learning, with knowledge checks in realistic situations.",
+    "summary": "Scenario-based security training where knowledge checks mirror real threat-response decisions.",
     "roleLine": "[Role / team of N], 2023 to present.",
-    "context": "Customers needed ThreatInsight practice they could finish on their own. The course had to stay consistent with the broader Okta Learning catalog.",
-    "problem": "Customers needed to practice ThreatInsight decisions in realistic situations and show afterward that they could apply it.",
+    "context": "Customers needed self-paced ThreatInsight practice that stayed consistent with the broader Okta Learning catalog.",
+    "problem": "Using ThreatInsight well means making judgment calls in realistic conditions, so the course needed practice and assessment that measured application, not recall.",
     "approach": [
       "[How scenarios were chosen].",
       "[How knowledge checks map to real tasks].",
@@ -132,10 +132,10 @@
     "featured": true,
     "engagementLabel": "Freelance",
     "portfolioGroup": "platform",
-    "summary": "A three-level learning path for golf coaches, built to complete on their own.",
+    "summary": "A three-level, self-paced certification path for golf coaches, from foundations to capstone.",
     "roleLine": "Freelance instructional designer, 2018 to 2021.",
-    "context": "SuperSpeed needed a credential path coaches could finish without being in the room. The program had to cover three levels with practice and a capstone.",
-    "problem": "Coaches needed a structured credential path that didn't depend on being in the room.",
+    "context": "SuperSpeed needed a credential program coaches could complete remotely, spanning three levels with practice and a capstone.",
+    "problem": "Coaches needed a structured credential path that worked without an instructor in the room.",
     "approach": [
       "Structured the path as three progressive levels instead of a single long course.",
       "Combined video, Storyline interactions, and knowledge checks so coaches could practice between sessions.",
@@ -181,10 +181,10 @@
     "featured": false,
     "engagementLabel": "",
     "portfolioGroup": "platform",
-    "summary": "Shared Parta course blocks so new courses start from a template, not a blank page.",
+    "summary": "A reusable component library that gives every new course a consistent design foundation.",
     "roleLine": "[Role / team of N], [DATE].",
-    "context": "New courses were starting from a blank page. Customer Acceleration needed reusable Parta blocks that kept courses consistent.",
-    "problem": "New courses started from scratch instead of a shared production foundation.",
+    "context": "Customer Acceleration needed a shared production foundation in Parta that kept courses consistent from the first draft.",
+    "problem": "Every new course started from a blank page, which made consistency hard to hold across a growing catalog.",
     "approach": [
       "[How the block set was scoped].",
       "[What each block type covered].",
@@ -212,9 +212,9 @@
     "featured": false,
     "engagementLabel": "",
     "portfolioGroup": "sample",
-    "summary": "A Parta presentation — Me & Making AI Click — with a Learning NotebookLM path.",
+    "summary": "An interactive presentation on making AI click for enterprise teams, with a Learning NotebookLM path for follow-on practice.",
     "roleLine": "Lead Learning Experience Designer, Enterprise AI, March 2024.",
-    "context": "A Writer presentation introducing how learning experience design makes AI click for enterprise teams.",
+    "context": "A presentation for Writer on how learning experience design drives AI adoption across enterprise teams.",
     "problem": "[PROBLEM]",
     "approach": [
       "[How the presentation was structured].",
@@ -250,14 +250,14 @@
     "featured": false,
     "engagementLabel": "Freelance",
     "portfolioGroup": "platform",
-    "summary": "Self-paced learning, video, assessments, and an LMS move for a national certifying body.",
+    "summary": "A decade-plus partnership spanning self-paced learning, assessment, event media, and LMS migration for a national certifying body.",
     "roleLine": "Freelance instructional designer and media producer, 2014 to present.",
-    "context": "A national certifying organization needed reliable digital learning across many years and systems. Work spanned courses, assessments, Forum recordings, and an LMS move.",
-    "problem": "A national certifying organization needed reliable digital learning, assessments, and event media across many years and systems.",
+    "context": "A long-running partnership with a national certifying organization, covering courses, assessments, Forum recordings, and an LMS migration.",
+    "problem": "The organization needed digital learning, assessment, and event media that stayed reliable through years of changing systems.",
     "approach": [
-      "Built and maintained self-paced courses for members and certifying programs.",
+      "Designed and maintained self-paced courses for members and certifying programs.",
       "Produced Forum recordings and assessment workflows with Caveon and Cadmium.",
-      "Supported an LMS move across Moodle and VetBloom."
+      "Supported an LMS migration spanning Moodle and VetBloom."
     ],
     "results": [
       "[member or program outcomes]"
@@ -285,17 +285,17 @@
     "featured": false,
     "engagementLabel": "Freelance",
     "portfolioGroup": "platform",
-    "summary": "Soft-skills learning across 550+ pieces, held to one standard.",
+    "summary": "Quality and consistency at scale across a 550+ piece global soft-skills catalog.",
     "roleLine": "Freelance instructional designer, 2016 to 2019.",
-    "context": "id9 needed one quality bar across a global soft-skills catalog. Delivery had to hold at hundreds of modules, assessments, and job aids.",
-    "problem": "A global catalog needed one quality bar across hundreds of pieces.",
+    "context": "id9 needed a single quality standard across a global soft-skills catalog of hundreds of modules, assessments, and job aids.",
+    "problem": "Holding one standard is difficult when production spans hundreds of pieces and multiple formats.",
     "approach": [
-      "Built modules, assessments, and job aids from Catherine Mattiske's frameworks.",
-      "Held production to one quality bar across 550+ pieces.",
-      "Ran delivery QA at catalog scale."
+      "Developed modules, assessments, and job aids grounded in Catherine Mattiske's frameworks.",
+      "Applied one quality standard to production across 550+ pieces.",
+      "Led delivery QA at catalog scale."
     ],
     "results": [
-      "Shipped soft-skills learning across 550+ pieces."
+      "Delivered 550+ soft-skills learning assets to a single quality standard."
     ],
     "screenshots": [],
     "technologies": [
@@ -320,10 +320,10 @@
     "featured": false,
     "engagementLabel": "Freelance",
     "portfolioGroup": "platform",
-    "summary": "A certificate path from SME storyboards and raw video.",
+    "summary": "An end-to-end certificate program developed from SME storyboards and raw footage.",
     "roleLine": "Freelance instructional designer and media producer, 2014.",
-    "context": "SMEs had storyboards and footage, but no finished interactive certificate path. The Piano Technicians Guild track needed a complete course on LearnUpon.",
-    "problem": "SMEs had storyboards and footage, but no finished interactive certificate path for endorsement.",
+    "context": "Subject matter experts had storyboards and footage but no finished program. The Piano Technicians Guild track needed a complete interactive certificate course on LearnUpon.",
+    "problem": "Raw expert content needed to become a polished, interactive certificate path ready for Guild endorsement.",
     "approach": [
       "Turned SME storyboards into end-to-end Storyline courses.",
       "Produced media from raw video and audio.",
@@ -355,10 +355,10 @@
     "featured": false,
     "engagementLabel": "Freelance",
     "portfolioGroup": "sample",
-    "summary": "Interactive guide to heart rhythms on ECGs for domestic animals.",
+    "summary": "Interactive ECG rhythm-recognition practice for veterinary clinicians.",
     "roleLine": "Freelance instructional designer, 2018.",
-    "context": "Clinicians needed ECG pattern practice without waiting on live caseload. The module had to mirror the clinical task: identify the rhythm, confirm, move on.",
-    "problem": "Clinicians needed to rehearse ECG pattern recognition without waiting on live caseload.",
+    "context": "Clinicians needed ECG pattern practice independent of live caseload, structured to mirror the clinical task: identify the rhythm, confirm, move on.",
+    "problem": "Pattern recognition builds through repetition, but live cases arrive unpredictably.",
     "approach": [
       "Mirrored the clinical task with hotspots, narration, and video.",
       "Kept practice short so clinicians could rehearse pattern recognition on demand.",
@@ -400,13 +400,13 @@
     "featured": false,
     "engagementLabel": "Freelance",
     "portfolioGroup": "sample",
-    "summary": "A facilitated program rebuilt as a self-paced learning path.",
+    "summary": "A facilitated leadership program redesigned as a self-paced learning path.",
     "roleLine": "Freelance instructional designer, 2017.",
-    "context": "A facilitated virtual program for Australian educators needed an asynchronous path. The rebuild had to keep the feel of the original sessions.",
-    "problem": "A facilitated virtual program for Australian educators needed an asynchronous path that still felt like the original sessions.",
+    "context": "Circle Education needed an asynchronous version of a facilitated virtual program for Australian educators.",
+    "problem": "The challenge was moving facilitated sessions to self-paced learning without losing the character of the original program.",
     "approach": [
-      "Rebuilt live sessions as self-paced Storyline modules.",
-      "Kept readings, video, and interactives that carried the original session design.",
+      "Redesigned live sessions as self-paced Storyline modules.",
+      "Retained the readings, video, and interactives that carried the original session design.",
       "Deployed on MatrixONE LMS."
     ],
     "results": [
@@ -441,14 +441,14 @@
     "featured": false,
     "engagementLabel": "Freelance",
     "portfolioGroup": "sample",
-    "summary": "A yearly required course for agents, rebuilt so they could finish it.",
+    "summary": "An annual required course for agents, redesigned from legacy slides into an interactive, maintainable experience.",
     "roleLine": "Freelance instructional designer, 2016.",
-    "context": "Agents had to complete a yearly required course. Legacy slide decks made that course tedious and hard to update.",
-    "problem": "Legacy slide decks made the yearly required course tedious and hard to update.",
+    "context": "Agents complete this required course every year, and it had been delivered as legacy slide decks.",
+    "problem": "Static slides made a course agents repeat annually tedious to take and hard to update.",
     "approach": [
-      "Rebuilt the course in Adobe Captivate with interactions and media.",
+      "Redesigned the course in Adobe Captivate with interactions and media.",
       "Added knowledge checks built for repeat yearly completion.",
-      "Designed the experience so agents could finish the required course."
+      "Streamlined the experience for efficient annual completion."
     ],
     "results": [
       "[completion results]"
@@ -479,14 +479,14 @@
     "featured": false,
     "engagementLabel": "Freelance",
     "portfolioGroup": "sample",
-    "summary": "Industry learning for recruiters, with a glossary they can search.",
+    "summary": "Industry fluency training for recruiters, with a searchable glossary for on-the-job reference.",
     "roleLine": "Freelance instructional designer, 2015.",
-    "context": "Recruiters needed credible industry language for specialized client verticals. The modules had to stay searchable on the job.",
-    "problem": "Recruiters needed credible industry language for specialized client verticals.",
+    "context": "Recruiters placing candidates in specialized verticals needed credible industry language, with reference material available in the flow of work.",
+    "problem": "Credibility with clients in specialized verticals depends on fluency in their language.",
     "approach": [
-      "Built Rise modules with media and interactions for staffing teams.",
+      "Developed Rise modules with media and interactions for staffing teams.",
       "Added a searchable glossary recruiters could use while working.",
-      "Focused language on specialized client verticals."
+      "Tailored content to each specialized client vertical."
     ],
     "results": [
       "[completion or feedback]"
@@ -518,10 +518,10 @@
     "featured": false,
     "engagementLabel": "Freelance",
     "portfolioGroup": "sample",
-    "summary": "Instructional video from a 40+ video series.",
+    "summary": "A product explainer from a 40+ video technical training series.",
     "roleLine": "Freelance instructional designer and media producer, 2013.",
-    "context": "A technical audience needed short, clear explainers. This module was one piece in a series of 40+ videos.",
-    "problem": "A technical audience needed short, clear explainers across a series of 40+ videos.",
+    "context": "A technical audience needed short, clear product explainers. This module is one of a 40+ video series.",
+    "problem": "Technical product features needed to be explained clearly and briefly, consistently across a large series.",
     "approach": [
       "Scripted a tight motion-graphics explainer for one module.",
       "Edited for a technical audience that needed clarity over length.",
@@ -557,12 +557,12 @@
     "featured": false,
     "engagementLabel": "",
     "portfolioGroup": "sample",
-    "summary": "A short Rise sample covering blocks, navigation, and layout.",
+    "summary": "A compact Rise 360 reference demonstrating block types, navigation patterns, and responsive layout.",
     "roleLine": "Skills demo, 2024.",
-    "context": "Stakeholders needed a quick reference when evaluating Rise against Storyline for short lessons. The sample had to show blocks, navigation, and layout clearly.",
-    "problem": "Stakeholders needed a quick reference when evaluating Rise against Storyline for short lessons.",
+    "context": "A quick reference for stakeholders weighing Rise against Storyline for short-form lessons.",
+    "problem": "Stakeholders needed a clear view of Rise's strengths for short lessons before committing to a tool.",
     "approach": [
-      "Built a compact Rise sample covering block types.",
+      "Designed a compact Rise sample covering block types.",
       "Showed navigation patterns for short lessons.",
       "Demonstrated responsive layout choices."
     ],

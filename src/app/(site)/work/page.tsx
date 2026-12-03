@@ -8,12 +8,12 @@ import { PortfolioGrid } from '@/components/site/PortfolioGrid';
 export const metadata: Metadata = {
   title: 'Work',
   description:
-    'Selected courses and simulations — what they were for, how they were built, and a sample.',
+    'Selected case studies in customer education, scenario-based learning, simulation, and certification program design.',
   alternates: { canonical: '/work' },
   openGraph: {
     title: 'Work | Dan Winter',
     description:
-      'Selected courses and simulations — what they were for, how they were built, and a sample.',
+      'Selected case studies in customer education, scenario-based learning, simulation, and certification program design.',
     url: '/work',
   },
 };
@@ -45,7 +45,7 @@ export default function WorkPage() {
         <div className="mx-auto max-w-5xl">
           <h1 className="font-heading text-3xl font-bold tracking-wide text-forest sm:text-4xl">Work</h1>
           <p className="mt-2 max-w-xl text-sm text-ink-muted sm:text-base">
-            Courses and simulations. Open a piece to see what it was for, how it was built, and a sample.
+            Case studies in customer education, simulation, and certification. Each covers the challenge, the design approach, and a working sample.
           </p>
           <div
             role="status"

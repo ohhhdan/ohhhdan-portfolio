@@ -115,7 +115,7 @@ export default async function WorkProjectPage({ params }: PageProps) {
         </header>
 
         {project.roleLine?.trim() ? (
-          <CaseSection label="Role + team + timeframe">
+          <CaseSection label="Role">
             <p className="text-sm leading-relaxed text-ink">{project.roleLine}</p>
           </CaseSection>
         ) : null}
@@ -127,7 +127,7 @@ export default async function WorkProjectPage({ params }: PageProps) {
         ) : null}
 
         {project.problem?.trim() ? (
-          <CaseSection label="Problem">
+          <CaseSection label="Challenge">
             <p className="text-sm leading-relaxed text-ink">{project.problem}</p>
           </CaseSection>
         ) : null}
@@ -146,7 +146,7 @@ export default async function WorkProjectPage({ params }: PageProps) {
           </CaseSection>
         ) : null}
 
-        <CaseSection label="What I built">
+        <CaseSection label="The work">
           {heroImages.length ? (
             <ScreenshotCarousel images={heroImages} title={project.title} />
           ) : (

@@ -2,35 +2,39 @@
   {
     "id": "s1",
     "sortOrder": 0,
-    "name": "Design",
+    "name": "Learning strategy & design",
     "skills": [
+      "Instructional design",
       "Needs analysis and learner research",
-      "Curriculum and path design",
-      "Scenario-based practice",
-      "Measurement"
+      "Curriculum and learning path design",
+      "Scenario-based learning and simulation",
+      "Certification program design",
+      "Learning measurement and analytics"
     ]
   },
   {
     "id": "s2",
     "sortOrder": 1,
-    "name": "Build",
+    "name": "eLearning development",
     "skills": [
-      "Articulate 360",
+      "Articulate 360 (Storyline, Rise)",
+      "Adobe Captivate",
       "Parta",
-      "Figma, Illustrator, Photoshop",
-      "Video and audio",
-      "Simulations"
+      "Figma and Adobe Creative Cloud",
+      "Video and motion graphics",
+      "Interactive simulations"
     ]
   },
   {
     "id": "s3",
     "sortOrder": 2,
-    "name": "Systems",
+    "name": "Platforms, data & AI",
     "skills": [
-      "Learning platforms (Skilljar, Moodle)",
-      "AI-assisted production",
+      "LMS administration (Skilljar, Moodle)",
+      "AI-assisted course production",
       "Learner data (Salesforce, Gainsight, Jira)",
-      "Multi-language programs"
+      "Localization and multi-language programs",
+      "Design standards and component libraries"
     ]
   }
 ]
