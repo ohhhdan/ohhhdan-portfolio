@@ -1,16 +1,13 @@
 import type { MetadataRoute } from 'next';
-import { SITE_URL } from '@/lib/site';
 
+// Crawling stays allowed so search engines can see the noindex header and drop pages already indexed.
 export default function robots(): MetadataRoute.Robots {
   return {
     rules: [
       {
         userAgent: '*',
         allow: '/',
-        disallow: ['/admin', '/admin/', '/api/'],
       },
     ],
-    sitemap: `${SITE_URL}/sitemap.xml`,
-    host: SITE_URL,
   };
 }
