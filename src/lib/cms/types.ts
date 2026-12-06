@@ -108,6 +108,14 @@ export interface ProjectLink {
 
 export type ProjectPortfolioGroup = 'platform' | 'sample';
 
+export interface ProjectDecision {
+  title: string;
+  body: string;
+  /** Public path or absolute URL for a supporting artifact (storyboard, Figma frame, screen). */
+  image?: string;
+  caption?: string;
+}
+
 export interface Project {
   id: string;
   sortOrder: number;
@@ -137,6 +145,18 @@ export interface Project {
   approach?: string[];
   /** Results with existing numbers only. */
   results?: string[];
+  /** One-line goal shown under the title, e.g. "To raise engagement without raising hosting cost." */
+  goal?: string;
+  /** Headline metric for the top strip, e.g. "2.2 → 8+ courses per learner". Falls back to the first result. */
+  impact?: string;
+  /** The ask, in the stakeholder's voice. */
+  briefQuote?: string;
+  briefAttribution?: string;
+  /** 2–3 design decisions, each ideally with an artifact image. */
+  decisions?: ProjectDecision[];
+  /** Captioned walkthrough video (self-hosted .mp4/.webm path). */
+  walkthroughVideo?: string;
+  walkthroughCaptions?: string;
   /** Shown when no hero screenshot yet, e.g. [HERO MEDIA]. */
   builtNote?: string;
   /** Shown when View sample is not login-free yet. */
