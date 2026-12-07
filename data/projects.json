@@ -60,6 +60,64 @@
     ]
   },
   {
+    "id": "p-rollout-command",
+    "sortOrder": 0.5,
+    "slug": "rollout-command-phishing-resistance",
+    "title": "Rollout Command: phishing resistance",
+    "client": "Okta",
+    "featured": true,
+    "engagementLabel": "work sample",
+    "portfolioGroup": "platform",
+    "summary": "A strategy simulation for leading a customer to phishing-resistant sign-in: ten steps, a sprint budget, a skeptical CISO, and a red team testing every move.",
+    "goal": "To build the judgment to lead a phishing-resistance rollout, not just recite the steps.",
+    "context": "Moving a customer to phishing-resistant authentication is a ten-step program with real dependencies, licensing questions, and users who push back. Knowing the steps is the easy part.",
+    "problem": "A checklist could teach the ten steps, but not the judgment calls: what has to happen first, when to test, and how to answer a CISO who wants a quick win today.",
+    "decisions": [
+      {
+        "title": "Make the customer the constraint",
+        "body": "Learners pick one of three customers, and each brings a complication from the field: warehouse kiosk workers who share devices and rely on SMS, a contractor group that won't install a pushed client on personal devices, and a county that can't require staff to put Okta Verify on their phones. The ten steps stay the same, but the right moves change.",
+        "image": "/images/work/phish-start.webp",
+        "caption": "Three customers, three realistic constraints, two ways to play."
+      },
+      {
+        "title": "Make every choice cost something",
+        "body": "Every step is a question from the CISO with plausible wrong answers, and every deploy spends sprints from a fixed budget, even when the choice doesn't land. Trust rises and falls with each answer, so learners feel the trade-offs a real rollout forces.",
+        "image": "/images/work/phish-decision.webp",
+        "caption": "“We need a quick win. Where do we start?” Four answers, one sound plan."
+      },
+      {
+        "title": "Let learners attack their own work",
+        "body": "A red team tab runs five real attack patterns against the rollout as it stands, from phishing an administrator to downgrading a user to a weaker factor. Each attack replays stage by stage and names the step that would close the gap. Testing is free, so curiosity is never punished.",
+        "image": "/images/work/phish-redteam.webp",
+        "caption": "A red team replay shows exactly where the attack got through."
+      },
+      {
+        "title": "Coach first, then test",
+        "body": "Practice runs include hints that cross out a weak option, plus field notes. Mastery runs hide the gaps, and passing takes all ten steps plus a final drill at 80% accuracy."
+      }
+    ],
+    "approach": [],
+    "results": [],
+    "screenshots": [
+      "/images/work/phish-map.webp",
+      "/images/work/phish-feedback.webp"
+    ],
+    "technologies": [
+      "HTML",
+      "CSS",
+      "JavaScript"
+    ],
+    "links": [
+      {
+        "label": "Play the simulation",
+        "href": "https://s3.us-east-1.amazonaws.com/ohhhdan.com/portfolio/Phishing+Resistance+Simulation/index.html",
+        "kind": "external",
+        "embedOnSite": true
+      }
+    ],
+    "scormPackageId": null
+  },
+  {
     "id": "p2",
     "sortOrder": 1,
     "slug": "okta-explore-identity",
