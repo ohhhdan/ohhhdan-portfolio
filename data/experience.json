@@ -5,31 +5,31 @@
     "title": "Manager, Learning Experience and Digital Design",
     "company": "Okta",
     "period": "July 2023 to present",
-    "description": "Promoted twice in under three years, from Senior Curriculum Developer to Manager of Learning Experience and Digital Design.",
+    "description": "Promoted twice in under three years, from Senior Curriculum Developer to Manager, Learning Experience and Digital Design.",
     "highlights": [],
     "roles": [
       {
         "title": "Manager, Learning Experience and Digital Design",
         "period": "April 2026 to present",
-        "description": "Lead design and production of customer education for Okta Customer Acceleration, with a team of 3.",
+        "description": "Lead customer education design and production for Okta Customer Acceleration and manage a team of three.",
         "highlights": [
-          "Proposed Okta’s first customer-facing learning recommendation agent and pitched it to executive leadership. It shipped.",
-          "Content for Okta for AI Agents reached 1,500+ views and 155 logged-in customers in its first 2 weeks.",
-          "Designed a scalable learning approach for strategic business reviews that became the production standard for a video series serving 500+ customer success managers.",
-          "Designed and built Okta’s Oktane conference kiosk: a skill badge experience, and a gamified arcade-style learning moment."
+          "Conceived Okta’s first customer-facing learning recommendation agent and took it from executive pitch to launch.",
+          "Launched learning content for Okta for AI Agents that reached 1,500+ views and 155 logged-in customers in its first two weeks.",
+          "Designed a scalable learning approach for strategic business reviews, now the production standard for a video series serving 500+ customer success managers.",
+          "Designed Okta’s Oktane conference learning kiosk, pairing a skill badge experience with a gamified, arcade-style learning game."
         ]
       },
       {
         "title": "Staff Learning Experience Designer",
         "period": "July 2025 to April 2026",
-        "description": "Designed courses and simulations for Customer Acceleration.",
+        "description": "Led scenario-based course and simulation design for Customer Acceleration and set its design standard.",
         "highlights": [
-          "Won the CEdMA Pinnacle Award for Innovation, Okta’s first CEdMA recognition since 2017, for placing simulations inside courses.",
-          "Raised average courses taken per learner from 2.2 to 8+ a year for 1,500+ learners by putting simulations in the course, without a matching increase in cost.",
-          "Built a shared library of Parta course blocks so new courses start from a template, not a blank page.",
+          "Won the CEdMA Pinnacle Award for Innovation for in-course simulations, Okta’s first CEdMA recognition since 2017.",
+          "Raised average courses taken per learner from 2.2 to 8+ a year across 1,500+ learners by embedding simulations in courses, without a matching increase in cost.",
+          "Created a reusable Parta block library that gives every new course a consistent design foundation.",
           "Aligned Customer Acceleration’s learning platform, site, communities, and support content to a single design standard.",
-          "Grew course video views from 2,452 to 4,386 and connected viewership to learner activity, so we could see which views turned into learners.",
-          "Presented the Next Generation Learning webinar and led a hands-on CEdMA Austin session on shipping courses built with AI."
+          "Grew course video views from 2,452 to 4,386 and tied viewership to learner activity to show which content turned viewers into learners.",
+          "Presented the Next Generation Learning webinar and led a hands-on CEdMA Austin session on AI-assisted course production."
         ],
         "presentationLabel": "Watch \"Next Generation Learning\"",
         "presentationUrl": "https://youtu.be/IE3jG8aDrds?si=ER1Y9mrMdKf3Zv4q"
@@ -37,11 +37,11 @@
       {
         "title": "Senior Curriculum Developer",
         "period": "July 2023 to July 2025",
-        "description": "Built the catalog's feedback loop and added certification courses.",
+        "description": "Established catalog analytics and governance and expanded the certification portfolio.",
         "highlights": [
-          "Built Okta’s first feedback loop connecting learner feedback and video analytics to catalog decisions, and archived 247+ courses with little to no usage.",
-          "Added 10+ certification courses in 13 months.",
-          "Introduced AI into the team’s course production workflow, resulting in a 2 week savings in time to production."
+          "Built Okta’s first feedback loop linking learner feedback and video analytics to catalog decisions, and retired 247+ low-usage courses.",
+          "Launched 10+ certification courses in 13 months.",
+          "Introduced AI into the team’s course production workflow, cutting two weeks from time to production."
         ]
       }
     ]
@@ -52,11 +52,11 @@
     "title": "Learning Experience Designer",
     "company": "Envestnet",
     "period": "2022 to 2023",
-    "description": "Owned quarterly releases and QA for 300+ courses.",
+    "description": "Owned release management and quality for a 300+ course customer and employee catalog.",
     "highlights": [
-      "Shipped quarterly updates for customers and employees with video, simulations, and knowledge checks.",
+      "Delivered quarterly learning releases for customers and employees, combining video, simulations, and knowledge checks.",
       "Standardized the build process across 300+ courses, cutting QA time by 2.5 business days per release.",
-      "Built Jira workflows that saved the team about 20 hours a week.",
+      "Designed Jira workflows that saved the team about 20 hours a week.",
       "Launched a professional development program for the learning team."
     ]
   },
@@ -66,14 +66,14 @@
     "title": "LMS Analyst, Sales Enablement",
     "company": "Intermedia",
     "period": "2020 to 2022",
-    "description": "Ran a learning platform of 1,200+ courses in five languages, connected to Salesforce.",
+    "description": "Managed a 1,200+ course learning platform in five languages, integrated with Salesforce for employees and partners.",
     "highlights": [
-      "Localized the platform and the courses for five languages.",
-      "Kept employee and partner courses current across 1,200+ titles.",
+      "Led localization of the platform and catalog into five languages.",
+      "Kept 1,200+ employee and partner courses current and accurate.",
       "Standardized authoring practices for seven instructional designers.",
       "Raised completion of required courses from 70% to 95%.",
-      "Connected learner data to Salesforce so partners could see certifications.",
-      "Ran the required-course cycle from assignment through completion."
+      "Integrated learner data with Salesforce to give partners visibility into their certifications.",
+      "Owned the required training cycle from assignment through completion."
     ]
   },
   {

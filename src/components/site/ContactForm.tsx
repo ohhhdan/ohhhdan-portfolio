@@ -46,7 +46,7 @@ export function ContactForm({ email }: { email: string }) {
     <Section id="contact" title="Start a conversation" className="border-t border-forest/10 bg-paper pb-10 sm:pb-14" align="center">
       <div className="mx-auto flex max-w-md flex-col gap-8">
         <p className="text-sm leading-relaxed text-ink-muted">
-          If you have a course, a catalog, or a team that needs learning people can use on the job, tell me what you are trying to ship. Or email{' '}
+          Building a customer education program, scaling a learning catalog, or hiring for learning experience design? Send a note, or email{' '}
           <a
             href={`mailto:${email}`}
             className="font-medium text-forest underline decoration-mint underline-offset-4 transition hover:decoration-forest"
@@ -57,7 +57,7 @@ export function ContactForm({ email }: { email: string }) {
         {status === 'ok' ? (
           <p className="flex items-start justify-center gap-2 rounded-2xl bg-forest/5 px-4 py-4 text-left text-sm leading-relaxed text-forest">
             <CheckCircle size={16} className="mt-0.5 shrink-0" aria-hidden />
-            Got it. I’ll reply to the email you entered.
+            Thanks for reaching out. I’ll reply to the email you provided.
           </p>
         ) : (
           <form onSubmit={handleSubmit} className="w-full space-y-5 text-left">
