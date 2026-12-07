@@ -26,7 +26,7 @@
       "Grew course video views from 2,452 to 4,386 and connected viewership to in-product actions."
     ],
     "screenshots": [
-      "/images/work/simulations-inside-the-course.jpg"
+      "/images/work/threat-simulator.webp"
     ],
     "technologies": [
       "Parta.io",
@@ -35,13 +35,29 @@
     ],
     "links": [
       {
-        "label": "View in-course sample",
-        "href": "https://s3.us-east-1.amazonaws.com/ohhhdan.com/portfolio/Explore+Identity+and+Access+Management/index.html",
+        "label": "Try the attack simulator",
+        "href": "https://s3.us-east-1.amazonaws.com/ohhhdan.com/portfolio/Mitigate+Threats+Using+ThreatInsight/index.html",
         "kind": "external",
         "embedOnSite": true
       }
     ],
-    "scormPackageId": null
+    "scormPackageId": null,
+    "decisions": [
+      {
+        "title": "Put the practice inside the course",
+        "body": "Instead of sending learners out to a lab environment, the simulation runs right on the page, next to the concept it teaches. Learners pick an attack scenario, run it, and watch the activity log show what the product does about it. There's no lab to provision and nothing to tear down."
+      },
+      {
+        "title": "Give the practice a story worth caring about",
+        "body": "Every simulation sits inside a realistic incident. Here, a credential-stuffing attack on a fictional retailer unfolds hour by hour before the learner gets hands-on, so the practice answers a question they already have: how would I have stopped that?",
+        "image": "/images/work/threat-incident.webp",
+        "caption": "An hour-by-hour incident timeline sets up the simulation that follows."
+      },
+      {
+        "title": "Use AI to make custom interactions the default",
+        "body": "Claude drafted the code for each simulation, which made a custom, product-specific interaction cheap enough to build for every course rather than one showcase piece. I owned the scenarios, the learning logic, and the final review."
+      }
+    ]
   },
   {
     "id": "p2",
@@ -66,7 +82,8 @@
       "[courses shipped, completion, consumption, build time saved]"
     ],
     "screenshots": [
-      "/images/work/okta-explore-identity.jpg"
+      "/images/work/okta-explore-identity.jpg",
+      "/images/work/explore-activity.webp"
     ],
     "technologies": [
       "Parta.io",
@@ -82,7 +99,27 @@
         "embedOnSite": true
       }
     ],
-    "scormPackageId": null
+    "scormPackageId": null,
+    "decisions": [
+      {
+        "title": "Practice right after every concept",
+        "body": "Learners never read more than a screen or two before they do something with it. Right after authentication factors are introduced, they sort real examples like facial recognition into knowledge, possession, or biometrics.",
+        "image": "/images/work/explore-factor-sort.webp",
+        "caption": "A drag-and-sort check sits directly under the concept it practices."
+      },
+      {
+        "title": "Show identity in places people recognize",
+        "body": "Identity is abstract, so the visuals ground it: photos of people at work with product interface layered on top. A governance concept becomes someone assigning workspace access, which is a task customers actually do.",
+        "image": "/images/work/explore-governance.webp",
+        "caption": "Photography plus product UI turns a framework into a familiar task."
+      },
+      {
+        "title": "Let learners choose their depth",
+        "body": "Tabs and a before/during/after stepper keep each section scannable for experienced admins, while newer learners can open every layer. It's one course that works for both audiences.",
+        "image": "/images/work/explore-tabs-fabric.webp",
+        "caption": "Tabbed explanations and a step-through of the identity security fabric."
+      }
+    ]
   },
   {
     "id": "p3",
@@ -94,7 +131,7 @@
     "featured": true,
     "engagementLabel": "",
     "portfolioGroup": "platform",
-    "summary": "Scenario-based security training where knowledge checks mirror real threat-response decisions.",
+    "summary": "Story-driven security training: a realistic attack, a hands-on simulator, and the product steps to stop it.",
     "roleLine": "[Role / team of N], 2023 to present.",
     "context": "Customers needed self-paced ThreatInsight practice that stayed consistent with the broader Okta Learning catalog.",
     "problem": "Using ThreatInsight well means making judgment calls in realistic conditions, so the course needed practice and assessment that measured application, not recall.",
@@ -107,7 +144,8 @@
       "[completion, scores, or customer feedback]"
     ],
     "screenshots": [
-      "/images/work/okta-threatinsight.jpg"
+      "/images/work/okta-threatinsight.jpg",
+      "/images/work/threat-simulator.webp"
     ],
     "technologies": [
       "Parta.io",
@@ -122,7 +160,25 @@
         "embedOnSite": true
       }
     ],
-    "scormPackageId": null
+    "scormPackageId": null,
+    "decisions": [
+      {
+        "title": "Open with an incident, not a definition",
+        "body": "The course starts on a Monday morning when login attempts spike from 5,000 an hour to 25,000 in fifteen minutes. By the time ThreatInsight is introduced, learners already know the problem it solves and why it matters.",
+        "image": "/images/work/threat-incident.webp",
+        "caption": "The incident timeline and traffic chart open the course."
+      },
+      {
+        "title": "Show the payoff in a customer’s words",
+        "body": "Results land as four simple stat cards and a quote from the security lead who lived through the attack. It's the outcome a customer is buying, told the way they'd tell it.",
+        "image": "/images/work/threat-story-results.webp",
+        "caption": "The story closes with outcomes and a customer voice."
+      },
+      {
+        "title": "Hand off to the real task",
+        "body": "The story ends with a short tutorial on enabling ThreatInsight in your own Okta org, so the last thing learners do is the first thing they will need to do at work."
+      }
+    ]
   },
   {
     "id": "p5",
@@ -171,7 +227,25 @@
         "embedOnSite": true
       }
     ],
-    "scormPackageId": null
+    "scormPackageId": null,
+    "decisions": [
+      {
+        "title": "Follow the coach’s job, not the product catalog",
+        "body": "Level 1 moves in the order a coach needs it: the science of overspeed training, then the equipment, safety, coaching protocols, and finally how to run and price a six-week speed clinic. Certification ends with coaches ready to earn from it.",
+        "image": "/images/work/superspeed-business.webp",
+        "caption": "Lesson 5 turns the method into a business plan coaches can run."
+      },
+      {
+        "title": "Practice the drill before teaching it",
+        "body": "Coaches put each drill in order themselves before learning the common errors and best practices, the same sequence they will walk their players through.",
+        "image": "/images/work/superspeed-step-drill.webp",
+        "caption": "A sequencing interaction for the step drill."
+      },
+      {
+        "title": "Send coaches home with the tools",
+        "body": "Level 1 ships with what a coach uses on the range: protocol packets, record-keeping sheets, a clinic layout, and the dynamic warm-up as a visual sheet."
+      }
+    ]
   },
   {
     "id": "p-parta-blocks",

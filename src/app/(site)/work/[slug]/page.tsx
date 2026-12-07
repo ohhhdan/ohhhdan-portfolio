@@ -73,7 +73,7 @@ function Figure({ src, alt, caption }: { src: string; alt: string; caption?: str
 function Decision({ decision, index }: { decision: ProjectDecision; index: number }) {
   const hasImage = Boolean(decision.image?.trim());
   return (
-    <li className={hasImage ? 'grid gap-6 sm:grid-cols-2 sm:items-center' : ''}>
+    <li className={hasImage ? 'grid gap-6 sm:grid-cols-2 sm:items-center' : 'mx-auto max-w-3xl'}>
       <div className={hasImage && index % 2 === 1 ? 'sm:order-2' : ''}>
         <p className="font-heading text-sm font-bold uppercase tracking-[0.16em] text-teal">
           {String(index + 1).padStart(2, '0')}
