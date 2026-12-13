@@ -1,12 +1,11 @@
 import Link from 'next/link';
-import { Mail, Linkedin } from 'lucide-react';
+import { Linkedin } from 'lucide-react';
 import { getSingleton } from '@/lib/cms/db';
 import type { Profile } from '@/lib/cms/types';
 import { BowTieLogo } from './BowTieLogo';
 
 export async function Footer() {
   const profile = getSingleton<Profile>('profile');
-  const email = profile?.email ?? 'daniel.c.winter@live.com';
   const name = profile?.name ?? 'Dan Winter';
 
   return (
@@ -22,12 +21,6 @@ export async function Footer() {
           <span className="font-heading text-sm font-bold uppercase tracking-[0.14em]">{name}</span>
         </Link>
         <div className="flex flex-col gap-3 sm:items-end">
-          <a
-            href={`mailto:${email}`}
-            className="flex items-center gap-2 text-sm text-white/90 transition hover:translate-x-0.5 hover:text-mustard motion-reduce:hover:translate-x-0"
-          >
-            <Mail size={18} className="text-mustard" /> {email}
-          </a>
           <a
             href="https://www.linkedin.com/in/ohhhdan"
             target="_blank"
