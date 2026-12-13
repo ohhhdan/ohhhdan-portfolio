@@ -16,7 +16,7 @@ export function Header() {
           href="/"
           className="group flex items-center gap-3 text-forest transition hover:text-pine-600"
         >
-          <BowTieLogo size="sm" className="!h-10 !w-10 shadow-md" />
+          <BowTieLogo size="sm" />
           <span className="font-heading text-sm font-bold uppercase tracking-[0.12em]">Dan Winter</span>
         </Link>
         <div className="hidden items-center gap-x-1 md:flex">
