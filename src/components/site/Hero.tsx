@@ -55,24 +55,25 @@ export function Hero({ profile }: { profile: Profile }) {
         ) : null}
 
         <div
-          className="animate-fade-up mt-10 flex flex-col items-center gap-4"
+          className="animate-fade-up mt-10 flex flex-wrap items-center justify-center gap-3"
           style={{ animationDelay: '440ms' }}
         >
-          <div className="flex flex-wrap items-center justify-center gap-3">
-            <Link
-              href="#work"
-              className="rounded-full bg-white px-5 py-2.5 text-sm font-semibold text-forest transition hover:bg-mustard"
-            >
-              See the work
-            </Link>
-            <Link
-              href="#contact"
-              className="rounded-full border border-white/40 px-5 py-2.5 text-sm font-semibold text-white transition hover:border-white hover:bg-white/10"
-            >
-              Get in touch
-            </Link>
-          </div>
-          <Link href="/background" className="text-sm font-medium text-white/70 underline decoration-white/30 underline-offset-4 transition hover:text-white">
+          <Link
+            href="#work"
+            className="rounded-full bg-white px-5 py-2.5 text-sm font-semibold text-forest transition hover:bg-mustard"
+          >
+            See the work
+          </Link>
+          <Link
+            href="#contact"
+            className="rounded-full border border-white/40 px-5 py-2.5 text-sm font-semibold text-white transition hover:border-white hover:bg-white/10"
+          >
+            Get in touch
+          </Link>
+          <Link
+            href="/background"
+            className="rounded-full border border-white/40 px-5 py-2.5 text-sm font-semibold text-white transition hover:border-white hover:bg-white/10"
+          >
             Bio
           </Link>
         </div>
