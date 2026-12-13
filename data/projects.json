@@ -291,28 +291,59 @@
   },
   {
     "id": "p-parta-blocks",
-    "sortOrder": 4,
-    "slug": "parta-block-library",
-    "title": "Parta block library",
+    "sortOrder": 0.75,
+    "slug": "ascentia-design-system",
+    "title": "Ascentia: a design system for learning content",
     "client": "Okta",
-    "period": "[DATE]",
-    "featured": false,
-    "engagementLabel": "",
+    "period": "",
+    "featured": true,
+    "engagementLabel": "design system",
     "portfolioGroup": "platform",
-    "summary": "A reusable component library that gives every new course a consistent design foundation.",
-    "roleLine": "[Role / team of N], [DATE].",
-    "context": "Customer Acceleration needed a shared production foundation in Parta that kept courses consistent from the first draft.",
-    "problem": "Every new course started from a blank page, which made consistency hard to hold across a growing catalog.",
+    "summary": "A design system where learning patterns, not buttons, are the tokens. Three designers and zero engineers turned an off-the-shelf authoring platform into guardrails for courses that reach thousands of Okta and Auth0 customers.",
+    "roleLine": "Team lead on a team of three designers",
+    "context": "Okta's learning experience and digital design team builds customer education for Okta and Auth0 inside an off-the-shelf authoring platform. The people building with the system aren't front-end developers. They're curriculum developers writing courses.",
+    "problem": "Most design systems stop at buttons, nav bars, and inputs. In a course, the content is the interface, and authors fighting a rigid tool were producing one-off, off-brand layouts. We needed enterprise-grade brand consistency and teaching quality with no custom code and no engineers.",
     "approach": [],
-    "results": [],
-    "builtNote": "[HERO MEDIA]",
-    "screenshots": [],
+    "results": [
+      "Learning tokens are live in the design system file, with primitive, semantic, and brand and theme layers.",
+      "Every component is rebuilt with auto layout and variants, ready to publish to both brands."
+    ],
+    "screenshots": [
+      "/images/work/ascentia-tokens.svg"
+    ],
     "technologies": [
-      "Parta"
+      "Figma",
+      "Figma variables",
+      "MCP",
+      "Parta.io"
     ],
     "links": [],
-    "sampleNote": "No public sample; internal Okta Learning template library.",
-    "scormPackageId": null
+    "sampleNote": "Internal design system; no public sample.",
+    "scormPackageId": null,
+    "goal": "To make it nearly impossible to build a broken or off-brand course, without writing a line of code.",
+    "impact": "Three designers, zero engineers, two brands",
+    "decisions": [
+      {
+        "title": "Tokenize the learning, not just the chrome",
+        "body": "Instead of starting from UI parts, we named tokens for what the learner is doing: getting feedback, tracking progress, noticing a key idea, taking an action. Even spacing became a teaching decision. The 644px reading width became learning/measure/reading, and the gaps between blocks became pacing/chunk and pacing/transition."
+      },
+      {
+        "title": "Treat platform limits as guardrails",
+        "body": "The authoring platform blocks arbitrary layouts, so instead of hacking around it, we designed to it. Figma auto layout mirrors the platform's structural and responsive rules, and authors drop their lesson into blocks where spacing, styling, and teaching patterns are already locked in."
+      },
+      {
+        "title": "One source of truth, two brands",
+        "body": "Each block is one component set in Figma, with a two-mode variable collection for Okta and Auth0. The platform needs a separate block per brand, so every component publishes twice from the same source. Two parallel component sets would have doubled the maintenance and let the brands drift apart.",
+        "image": "/images/work/ascentia-mapping.svg",
+        "caption": "One teaching pattern, one Figma component, one token set, two published blocks."
+      },
+      {
+        "title": "Govern with Figma and MCP, not code",
+        "body": "We treat the Figma files like a queryable database. Plain-language prompts over MCP catalog every spacing, padding, gap, and radius value, flag outliers like 14, 18, or 22px, and convert frames to auto layout so they map cleanly to platform fields. Updates ship to the authoring platform without engineering support.",
+        "image": "/images/work/ascentia-mcp-audit.svg",
+        "caption": "An example audit prompt and the kind of drift it catches."
+      }
+    ]
   },
   {
     "id": "p-me-making-ai-click",
@@ -324,10 +355,10 @@
     "featured": false,
     "engagementLabel": "",
     "portfolioGroup": "sample",
-    "summary": "An interactive presentation on making AI click for enterprise teams, with a Learning NotebookLM path for follow-on practice.",
-    "roleLine": "Lead Learning Experience Designer, Enterprise AI, March 2024.",
-    "context": "A presentation for Writer on how learning experience design drives AI adoption across enterprise teams.",
-    "problem": "[PROBLEM]",
+    "summary": "A personal brand presentation for an interview loop: how I make AI click for teams, built as an interactive course with a NotebookLM follow-up.",
+    "roleLine": "Designer and presenter",
+    "context": "A presentation built for an interview loop, introducing who I am and how I help teams adopt AI.",
+    "problem": "Interview presentations usually tell. This one needed to show the craft too, so the presentation itself is an interactive learning experience.",
     "approach": [],
     "results": [],
     "screenshots": [
