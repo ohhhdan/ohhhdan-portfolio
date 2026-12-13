@@ -12,9 +12,10 @@ function CardVisual({ project }: { project: Project }) {
   const src = project.screenshots?.find((s) => s.trim());
   if (!src) {
     return (
-      <div className="flex h-full w-full items-center justify-center bg-paper px-4 text-center">
-        <p className="text-xs font-medium uppercase tracking-[0.12em] text-ink-muted">
-          {project.builtNote?.trim() || '[HERO MEDIA]'}
+      <div className="relative flex h-full w-full items-center justify-center overflow-hidden bg-forest px-6 text-center">
+        <div className="pointer-events-none absolute inset-0 opacity-80 hero-cover-mesh" aria-hidden />
+        <p className="relative font-heading text-lg font-bold uppercase leading-tight tracking-[0.08em] text-white/90">
+          {project.client}
         </p>
       </div>
     );

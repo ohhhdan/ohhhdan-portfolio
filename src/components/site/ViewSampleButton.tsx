@@ -35,7 +35,7 @@ export function ViewSampleButton({
     if (primary) return null;
     return (
       <p className="text-sm text-ink-muted">
-        {project.sampleNote?.trim() || '[SCREEN RECORDING]'}
+        {project.sampleNote?.trim() || 'Sample available on request.'}
       </p>
     );
   }

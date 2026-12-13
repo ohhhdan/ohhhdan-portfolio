@@ -200,11 +200,7 @@ export default async function WorkProjectPage({ params }: PageProps) {
             </figure>
           ) : heroImage ? (
             <Figure src={heroImage} alt={`${project.title}, main screen`} />
-          ) : (
-            <div className="flex aspect-[16/9] items-center justify-center rounded-xl border border-dashed border-forest/20 bg-surface px-6 text-center">
-              <p className="text-sm font-medium text-ink-muted">{project.builtNote?.trim() || '[HERO MEDIA]'}</p>
-            </div>
-          )}
+          ) : null}
         </div>
 
         <div className="mx-auto max-w-3xl">

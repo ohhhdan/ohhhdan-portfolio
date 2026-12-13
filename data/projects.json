@@ -318,7 +318,7 @@
       "Parta.io"
     ],
     "links": [],
-    "sampleNote": "Internal design system; no public sample.",
+    "sampleNote": "Internal design system, so no public sample.",
     "scormPackageId": null,
     "goal": "Customers judge a company by everything it puts in front of them, courses included. Consistent design and teaching patterns build trust in the training and in the product. The goal was to make that consistency the default for every Okta and Auth0 course, with no code required.",
     "impact": "One component set per block, replacing six separate copies",
@@ -442,7 +442,7 @@
       "Moodle"
     ],
     "links": [],
-    "sampleNote": "Historical Articulate Review sample requires login; no public host found.",
+    "sampleNote": "Built for a client; no public sample.",
     "scormPackageId": null
   },
   {
@@ -475,7 +475,7 @@
       "LearnUpon"
     ],
     "links": [],
-    "sampleNote": "Historical host (elearningandtraining.com) no longer resolves.",
+    "sampleNote": "Built for a client; no public sample.",
     "scormPackageId": null
   },
   {
@@ -510,15 +510,8 @@
         "href": "https://danwinterportfoliodemo.s3.amazonaws.com/portfolio/ECG%20Interpretation/story_html5.html",
         "kind": "external",
         "embedOnSite": true
-      },
-      {
-        "label": "7 Core Communication Skills (Rise)",
-        "href": "https://rise.articulate.com/share/NDntOY62g7g_XzD1jC1V1NmfEju0EzMD",
-        "kind": "external",
-        "embedOnSite": true
       }
     ],
-    "sampleNote": "Storyline media assets on S3 return Access Denied; Rise share remains available.",
     "scormPackageId": null
   },
   {
