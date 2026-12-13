@@ -9,12 +9,12 @@
     "featured": true,
     "engagementLabel": "work sample",
     "portfolioGroup": "platform",
-    "summary": "Simulation-based practice embedded in the course, driving a step change in catalog engagement. Winner of CEdMA's first Pinnacle Award for Innovation (2025).",
+    "summary": "Hands-on simulations built right into the course, which helped learners take far more courses. Won CEdMA's first Pinnacle Award for Innovation (2025).",
     "goal": "To bring realistic practice into the course itself and raise engagement without raising hosting costs.",
-    "impact": "2.2 → 8+ courses per learner a year",
+    "impact": "2.2 to 8+ courses per learner a year",
     "roleLine": "Staff Learning Experience Designer, 2025",
-    "context": "Customer Acceleration wanted applied practice inside its courses rather than slide-style content alone, and Okta Learning needed to raise catalog engagement without a matching rise in hosting cost.",
-    "problem": "Course consumption was low, and hands-on practice lived in lab environments that were expensive to run, hard to maintain, and disconnected from the course. The opportunity was to bring realistic application into the course itself and connect concepts directly to practice.",
+    "context": "Customer Acceleration wanted hands-on practice in its courses instead of mostly slide-style content, and Okta Learning needed more learners taking courses without hosting costs going up with them.",
+    "problem": "Not many people were taking courses, and the hands-on practice lived in lab environments that were expensive to run, hard to maintain, and separate from the course. We wanted to bring that practice into the course itself, right next to the concepts.",
     "approach": [],
     "results": [
       "Won the 2025 CEdMA Pinnacle Award for Innovation for AI-built simulations embedded in courses.",
@@ -41,17 +41,17 @@
     "decisions": [
       {
         "title": "Put the practice inside the course",
-        "body": "Instead of sending learners out to a lab environment, the simulation runs right on the page, next to the concept it teaches. Learners pick an attack scenario, run it, and watch the activity log show what the product does about it. There's no lab to provision and nothing to tear down."
+        "body": "Instead of sending learners out to a lab environment, the simulation runs right on the page, next to the concept it teaches. Learners pick an attack scenario, run it, and watch the activity log show what the product does about it. We don't have to set up or maintain a lab."
       },
       {
         "title": "Give the practice a story worth caring about",
-        "body": "Every simulation sits inside a realistic incident. Here, a credential-stuffing attack on a fictional retailer unfolds hour by hour before the learner gets hands-on, so the practice answers a question they already have: how would I have stopped that?",
+        "body": "Every simulation sits inside a realistic incident. Here, a credential-stuffing attack on a fictional retailer plays out hour by hour before the learner gets hands-on, so by the time they practice they're already wondering how they would have stopped it.",
         "image": "/images/work/threat-incident.webp",
         "caption": "An hour-by-hour incident timeline sets up the simulation that follows."
       },
       {
         "title": "Use AI to make custom interactions the default",
-        "body": "Claude drafted the code for each simulation, which made a custom, product-specific interaction cheap enough to build for every course rather than one showcase piece. I owned the scenarios, the learning logic, and the final review."
+        "body": "Claude drafted the code for each simulation. That made a custom, product-specific interaction cheap enough to build for every course instead of just one showcase piece. I owned the scenarios, the learning logic, and the final review."
       }
     ]
   },
@@ -65,25 +65,25 @@
     "engagementLabel": "work sample",
     "portfolioGroup": "platform",
     "summary": "A strategy simulation for leading a customer to phishing-resistant sign-in: ten steps, a sprint budget, a skeptical CISO, and a red team testing every move.",
-    "goal": "To build the judgment to lead a phishing-resistance rollout, not just recite the steps.",
-    "context": "Moving a customer to phishing-resistant authentication is a ten-step program with real dependencies, licensing questions, and users who push back. Knowing the steps is the easy part.",
-    "problem": "A checklist could teach the ten steps, but not the judgment calls: what has to happen first, when to test, and how to answer a CISO who wants a quick win today.",
+    "goal": "To practice the judgment calls of leading a phishing-resistance rollout, beyond memorizing the steps.",
+    "context": "Moving a customer to phishing-resistant authentication is a ten-step program with real dependencies, licensing questions, and users who push back. Learning the steps is the easy part.",
+    "problem": "A checklist could teach the ten steps, but it couldn't teach the judgment calls: what has to happen first, when to test, and how to answer a CISO who wants a quick win today.",
     "decisions": [
       {
         "title": "Make the customer the constraint",
         "body": "Learners pick one of three customers, and each brings a complication from the field: warehouse kiosk workers who share devices and rely on SMS, a contractor group that won't install a pushed client on personal devices, and a county that can't require staff to put Okta Verify on their phones. The ten steps stay the same, but the right moves change.",
         "image": "/images/work/phish-start.webp",
-        "caption": "Three customers, three realistic constraints, two ways to play."
+        "caption": "Learners pick a customer and a mode before they start."
       },
       {
         "title": "Make every choice cost something",
-        "body": "Every step is a question from the CISO with plausible wrong answers, and every deploy spends sprints from a fixed budget, even when the choice doesn't land. Trust rises and falls with each answer, so learners feel the trade-offs a real rollout forces.",
+        "body": "Every step is a question from the CISO with plausible wrong answers, and every deploy spends sprints from a fixed budget, even when the choice doesn't work out. Trust goes up and down with each answer, so learners feel the trade-offs a real rollout forces.",
         "image": "/images/work/phish-decision.webp",
-        "caption": "“We need a quick win. Where do we start?” Four answers, one sound plan."
+        "caption": "The CISO asks where to start. Only one answer holds up."
       },
       {
         "title": "Let learners attack their own work",
-        "body": "A red team tab runs five real attack patterns against the rollout as it stands, from phishing an administrator to downgrading a user to a weaker factor. Each attack replays stage by stage and names the step that would close the gap. Testing is free, so curiosity is never punished.",
+        "body": "A red team tab runs five real attack patterns against the rollout as it stands, from phishing an administrator to downgrading a user to a weaker factor. Each attack replays stage by stage and names the step that would close the gap. Running the red team doesn't cost anything, so learners can test as often as they want.",
         "image": "/images/work/phish-redteam.webp",
         "caption": "A red team replay shows exactly where the attack got through."
       },
@@ -125,7 +125,7 @@
     "featured": true,
     "engagementLabel": "",
     "portfolioGroup": "platform",
-    "summary": "Scenario-based identity fundamentals for self-paced learners, built on a shared design system for catalog-wide consistency.",
+    "summary": "Scenario-based identity fundamentals for self-paced learners, built on a shared design system so it matches the rest of the catalog.",
     "roleLine": "Lead designer; designed and built the course",
     "context": "Okta Learning needed self-paced identity fundamentals for customers, and a catalog experience consistent enough that every course felt part of one program.",
     "problem": "Customers new to identity needed a solid conceptual foundation without an instructor, while one-off course designs were fragmenting the learner experience across the catalog.",
@@ -159,13 +159,13 @@
       },
       {
         "title": "Show identity in places people recognize",
-        "body": "Identity is abstract, so the visuals ground it: photos of people at work with product interface layered on top. A governance concept becomes someone assigning workspace access, which is a task customers actually do.",
+        "body": "Identity is abstract, so the visuals ground it in photos of people at work with product interface layered on top. A governance concept shows up as someone assigning workspace access, which is something customers actually do.",
         "image": "/images/work/explore-governance.webp",
-        "caption": "Photography plus product UI turns a framework into a familiar task."
+        "caption": "Photos with product UI layered on top."
       },
       {
         "title": "Let learners choose their depth",
-        "body": "Tabs and a before/during/after stepper keep each section scannable for experienced admins, while newer learners can open every layer. It's one course that works for both audiences.",
+        "body": "Tabs and a before/during/after stepper keep each section easy to scan for experienced admins, and newer learners can open every layer.",
         "image": "/images/work/explore-tabs-fabric.webp",
         "caption": "Tabbed explanations and a step-through of the identity security fabric."
       }
@@ -184,7 +184,7 @@
     "summary": "Story-driven security training: a realistic attack, a hands-on simulator, and the product steps to stop it.",
     "roleLine": "Lead designer; designed and built the course",
     "context": "Customers needed self-paced ThreatInsight practice that stayed consistent with the broader Okta Learning catalog.",
-    "problem": "Using ThreatInsight well means making judgment calls in realistic conditions, so the course needed practice and assessment that measured application, not recall.",
+    "problem": "Using ThreatInsight well means making judgment calls in realistic conditions, so the course needed practice and assessment that asked learners to apply what they learned.",
     "approach": [],
     "results": [],
     "screenshots": [
@@ -207,20 +207,20 @@
     "scormPackageId": null,
     "decisions": [
       {
-        "title": "Open with an incident, not a definition",
+        "title": "Open with an incident",
         "body": "The course starts on a Monday morning when login attempts spike from 5,000 an hour to 25,000 in fifteen minutes. By the time ThreatInsight is introduced, learners already know the problem it solves and why it matters.",
         "image": "/images/work/threat-incident.webp",
         "caption": "The incident timeline and traffic chart open the course."
       },
       {
         "title": "Show the payoff in a customer’s words",
-        "body": "Results land as four simple stat cards and a quote from the security lead who lived through the attack. It's the outcome a customer is buying, told the way they'd tell it.",
+        "body": "Results show up as four simple stat cards and a quote from the security lead who lived through the attack, so learners hear the outcome from a customer's point of view.",
         "image": "/images/work/threat-story-results.webp",
         "caption": "The story closes with outcomes and a customer voice."
       },
       {
         "title": "Hand off to the real task",
-        "body": "The story ends with a short tutorial on enabling ThreatInsight in your own Okta org, so the last thing learners do is the first thing they will need to do at work."
+        "body": "The story ends with a short tutorial on turning on ThreatInsight in your own Okta org, so learners finish ready to do it at work."
       }
     ]
   },
@@ -272,8 +272,8 @@
     "scormPackageId": null,
     "decisions": [
       {
-        "title": "Follow the coach’s job, not the product catalog",
-        "body": "Level 1 moves in the order a coach needs it: the science of overspeed training, then the equipment, safety, coaching protocols, and finally how to run and price a six-week speed clinic. Certification ends with coaches ready to earn from it.",
+        "title": "Follow the coach's job",
+        "body": "Level 1 follows the order a coach needs it: the science of overspeed training, then the equipment, safety, coaching protocols, and finally how to run and price a six-week speed clinic. By the end, coaches know how to turn the certification into paid work.",
         "image": "/images/work/superspeed-business.webp",
         "caption": "Lesson 5 turns the method into a business plan coaches can run."
       },
@@ -299,10 +299,10 @@
     "featured": true,
     "engagementLabel": "design system",
     "portfolioGroup": "platform",
-    "summary": "A design system where learning patterns, not buttons, are the tokens. Three designers and zero engineers turned an off-the-shelf authoring platform into guardrails for courses that reach thousands of Okta and Auth0 customers.",
+    "summary": "A design system built around learning patterns instead of UI parts. Three designers and zero engineers turned an off-the-shelf authoring platform into guardrails for courses that reach thousands of Okta and Auth0 customers.",
     "roleLine": "Team lead and manager, team of three designers",
     "context": "Okta's learning experience and digital design team builds customer education for Okta and Auth0 inside an off-the-shelf authoring platform. The people building with the system aren't front-end developers. They're curriculum developers writing courses.",
-    "problem": "Most design systems stop at buttons, nav bars, and inputs. In a course, the content is the interface, and authors fighting a rigid tool were producing one-off, off-brand layouts. We needed enterprise-grade brand consistency and teaching quality with no custom code and no engineers.",
+    "problem": "Most design systems cover buttons, nav bars, and inputs. In a course, the content is the interface, and authors working around a rigid tool were producing one-off, off-brand layouts. We needed consistent branding and solid teaching patterns with no custom code and no engineers.",
     "approach": [],
     "results": [
       "Learning tokens are live in the design system file, with primitive, semantic, and brand and theme layers.",
@@ -320,25 +320,25 @@
     "links": [],
     "sampleNote": "Internal design system; no public sample.",
     "scormPackageId": null,
-    "goal": "To make it nearly impossible to build a broken or off-brand course, without writing a line of code.",
+    "goal": "To make it really hard to build a broken or off-brand course, without anyone writing code.",
     "impact": "Three designers, zero engineers, two brands",
     "decisions": [
       {
-        "title": "Tokenize the learning, not just the chrome",
-        "body": "Instead of starting from UI parts, we named tokens for what the learner is doing: getting feedback, tracking progress, noticing a key idea, taking an action. Even spacing became a teaching decision. The 644px reading width became learning/measure/reading, and the gaps between blocks became pacing/chunk and pacing/transition."
+        "title": "Name tokens for learning moments",
+        "body": "Instead of starting from UI parts, we named tokens for what the learner is doing: getting feedback, tracking progress, noticing a key idea, taking an action. We treated spacing the same way. The 644px reading width became learning/measure/reading, and the gaps between blocks became pacing/chunk and pacing/transition."
       },
       {
         "title": "Treat platform limits as guardrails",
-        "body": "The authoring platform blocks arbitrary layouts, so instead of hacking around it, we designed to it. Figma auto layout mirrors the platform's structural and responsive rules, and authors drop their lesson into blocks where spacing, styling, and teaching patterns are already locked in."
+        "body": "The authoring platform blocks arbitrary layouts, so we designed around that instead of hacking it. Figma auto layout mirrors the platform's structural and responsive rules, and authors drop their lesson into blocks where spacing, styling, and teaching patterns are already set."
       },
       {
         "title": "One source of truth, two brands",
         "body": "Each block is one component set in Figma, with a two-mode variable collection for Okta and Auth0. The platform needs a separate block per brand, so every component publishes twice from the same source. Two parallel component sets would have doubled the maintenance and let the brands drift apart.",
         "image": "/images/work/ascentia-mapping.svg",
-        "caption": "One teaching pattern, one Figma component, one token set, two published blocks."
+        "caption": "How one teaching pattern becomes a block for each brand."
       },
       {
-        "title": "Govern with Figma and MCP, not code",
+        "title": "Check the system with Figma and MCP",
         "body": "We treat the Figma files like a queryable database. Plain-language prompts over MCP catalog every spacing, padding, gap, and radius value, flag outliers like 14, 18, or 22px, and convert frames to auto layout so they map cleanly to platform fields. Updates ship to the authoring platform without engineering support.",
         "image": "/images/work/ascentia-mcp-audit.svg",
         "caption": "An example audit prompt and the kind of drift it catches."
@@ -358,7 +358,7 @@
     "summary": "A personal brand presentation for an interview loop: how I make AI click for teams, built as an interactive course with a NotebookLM follow-up.",
     "roleLine": "Designer and presenter",
     "context": "A presentation built for an interview loop, introducing who I am and how I help teams adopt AI.",
-    "problem": "Interview presentations usually tell. This one needed to show the craft too, so the presentation itself is an interactive learning experience.",
+    "problem": "I wanted the presentation to show my design work while I talked about it, so I built it as an interactive learning experience.",
     "approach": [],
     "results": [],
     "screenshots": [
@@ -387,7 +387,7 @@
     "featured": false,
     "engagementLabel": "Freelance",
     "portfolioGroup": "platform",
-    "summary": "A decade-plus partnership spanning self-paced learning, assessment, event media, and LMS migration for a national certifying body.",
+    "summary": "More than ten years of work with a national certifying body: self-paced learning, assessments, event media, and an LMS migration.",
     "roleLine": "Freelance instructional designer and media producer, 2014 to present.",
     "context": "A long-running partnership with a national certifying organization, covering courses, assessments, Forum recordings, and an LMS migration.",
     "problem": "The organization needed digital learning, assessment, and event media that stayed reliable through years of changing systems.",
@@ -420,10 +420,10 @@
     "featured": false,
     "engagementLabel": "Freelance",
     "portfolioGroup": "platform",
-    "summary": "Quality and consistency at scale across a 550+ piece global soft-skills catalog.",
+    "summary": "Keeping 550+ soft-skills modules, assessments, and job aids consistent across a global catalog.",
     "roleLine": "Freelance instructional designer, 2016 to 2019.",
     "context": "id9 needed a single quality standard across a global soft-skills catalog of hundreds of modules, assessments, and job aids.",
-    "problem": "Holding one standard is difficult when production spans hundreds of pieces and multiple formats.",
+    "problem": "Keeping one standard is hard when production spans hundreds of pieces in several formats.",
     "approach": [
       "Developed modules, assessments, and job aids grounded in Catherine Mattiske's frameworks.",
       "Applied one quality standard to production across 550+ pieces.",
@@ -576,8 +576,8 @@
     "problem": "Static slides made a course agents repeat annually tedious to take and hard to update.",
     "approach": [
       "Redesigned the course in Adobe Captivate with interactions and media.",
-      "Added knowledge checks built for repeat yearly completion.",
-      "Streamlined the experience for efficient annual completion."
+      "Added knowledge checks that still work for people taking the course every year.",
+      "Cut the course down so agents can get through it quickly."
     ],
     "results": [],
     "screenshots": [
@@ -608,8 +608,8 @@
     "portfolioGroup": "sample",
     "summary": "Industry fluency training for recruiters, with a searchable glossary for on-the-job reference.",
     "roleLine": "Freelance instructional designer, 2015.",
-    "context": "Recruiters placing candidates in specialized verticals needed credible industry language, with reference material available in the flow of work.",
-    "problem": "Credibility with clients in specialized verticals depends on fluency in their language.",
+    "context": "Recruiters placing candidates in specialized fields needed to speak their clients' language, with reference material they could pull up while working.",
+    "problem": "Recruiters lose credibility with clients when they don't know the industry's language.",
     "approach": [
       "Developed Rise modules with media and interactions for staffing teams.",
       "Added a searchable glossary recruiters could use while working.",

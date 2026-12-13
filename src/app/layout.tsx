@@ -42,7 +42,7 @@ export const metadata: Metadata = {
     type: 'website',
     locale: 'en_US',
     url: SITE_URL,
-    siteName: `${SITE_NAME} — Portfolio`,
+    siteName: `${SITE_NAME} | Portfolio`,
     title: SITE_TITLE,
     description: SITE_DESCRIPTION,
   },

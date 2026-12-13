@@ -122,7 +122,7 @@ export interface Project {
   slug: string;
   title: string;
   client: string;
-  /** e.g. "2023 to present" — shown in platform-style headings. */
+  /** e.g. "2023 to present", shown in platform-style headings. */
   period?: string;
   /** Featured section on /work when true. */
   featured?: boolean;
@@ -152,7 +152,7 @@ export interface Project {
   /** The ask, in the stakeholder's voice. */
   briefQuote?: string;
   briefAttribution?: string;
-  /** 2–3 design decisions, each ideally with an artifact image. */
+  /** 2 or 3 design decisions, each ideally with an artifact image. */
   decisions?: ProjectDecision[];
   /** Captioned walkthrough video (self-hosted .mp4/.webm path). */
   walkthroughVideo?: string;

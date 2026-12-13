@@ -38,7 +38,7 @@ export function ScreenshotCarousel({
         {/* eslint-disable-next-line @next/next/no-img-element */}
         <img
           src={current}
-          alt={`${title} — screenshot ${index + 1} of ${slides.length}`}
+          alt={`${title}, screenshot ${index + 1} of ${slides.length}`}
           className="h-full w-full object-cover object-top"
         />
         {multi ? (

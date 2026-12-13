@@ -7,12 +7,12 @@ export const COLLECTION_FIELDS: Record<string, FieldDef[]> = {
   experience: [
     { type: 'text', key: 'title', label: 'Title', required: true },
     { type: 'text', key: 'company', label: 'Company', required: true },
-    { type: 'text', key: 'period', label: 'Period', required: true, placeholder: '2023 – Present' },
+    { type: 'text', key: 'period', label: 'Period', required: true, placeholder: '2023 to present' },
     {
       type: 'text',
       key: 'roleProgression',
       label: 'Role progression (optional)',
-      placeholder: 'Staff LXD (2025–2026) · Senior Curriculum Developer (2023–2025)',
+      placeholder: 'Staff LXD (2025 to 2026) · Senior Curriculum Developer (2023 to 2025)',
     },
     { type: 'textarea', key: 'description', label: 'Description' },
     { type: 'string-array', key: 'highlights', label: 'Highlights' },

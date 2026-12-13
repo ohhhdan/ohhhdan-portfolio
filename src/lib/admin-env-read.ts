@@ -1,5 +1,5 @@
 /**
- * Normalize how we read admin env vars — fixes common .env mistakes (quotes, line breaks in hash).
+ * Normalize how we read admin env vars; fixes common .env mistakes (quotes, line breaks in hash).
  */
 
 function stripOuterQuotes(s: string): string {

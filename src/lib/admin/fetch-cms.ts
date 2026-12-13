@@ -9,7 +9,7 @@ export async function cmsErrorFromResponse(res: Response, fallback: string): Pro
   } catch {
     /* ignore */
   }
-  if (res.status === 401) return 'Session expired—sign in again from /admin/login.';
+  if (res.status === 401) return 'Session expired. Sign in again from /admin/login.';
   if (res.status === 503) {
     return `${fallback}\n\nIf this mentions CMS_SECRET, add it to .env (16+ characters), restart the dev server, or set env vars on your host and redeploy.`;
   }

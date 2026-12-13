@@ -25,7 +25,7 @@ export async function generateMetadata({ params }: PageProps): Promise<Metadata>
   const description =
     project.summary ||
     [project.problem, project.context].filter(Boolean).join(' ') ||
-    `${project.title} — case study by ${SITE_NAME}`;
+    `${project.title}, a case study by ${SITE_NAME}`;
 
   return {
     title: project.title,
