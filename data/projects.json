@@ -115,7 +115,9 @@
         "embedOnSite": true
       }
     ],
-    "scormPackageId": null
+    "scormPackageId": null,
+    "roleLine": "Designer and developer",
+    "period": "2026"
   },
   {
     "id": "p2",
@@ -128,17 +130,11 @@
     "engagementLabel": "",
     "portfolioGroup": "platform",
     "summary": "Scenario-based identity fundamentals for self-paced learners, built on a shared design system for catalog-wide consistency.",
-    "roleLine": "[Lead designer / led a team of N], 2023 to present.",
+    "roleLine": "Lead designer; designed and built the course",
     "context": "Okta Learning needed self-paced identity fundamentals for customers, and a catalog experience consistent enough that every course felt part of one program.",
     "problem": "Customers new to identity needed a solid conceptual foundation without an instructor, while one-off course designs were fragmenting the learner experience across the catalog.",
-    "approach": [
-      "[Scenario design decision].",
-      "[How AI was used for interactions and illustration, and what you reviewed by hand].",
-      "[How the Parta block library kept courses consistent]."
-    ],
-    "results": [
-      "[courses shipped, completion, consumption, build time saved]"
-    ],
+    "approach": [],
+    "results": [],
     "screenshots": [
       "/images/work/okta-explore-identity.jpg",
       "/images/work/explore-activity.webp"
@@ -190,17 +186,11 @@
     "engagementLabel": "",
     "portfolioGroup": "platform",
     "summary": "Story-driven security training: a realistic attack, a hands-on simulator, and the product steps to stop it.",
-    "roleLine": "[Role / team of N], 2023 to present.",
+    "roleLine": "Lead designer; designed and built the course",
     "context": "Customers needed self-paced ThreatInsight practice that stayed consistent with the broader Okta Learning catalog.",
     "problem": "Using ThreatInsight well means making judgment calls in realistic conditions, so the course needed practice and assessment that measured application, not recall.",
-    "approach": [
-      "[How scenarios were chosen].",
-      "[How knowledge checks map to real tasks].",
-      "[Where the visuals came from]."
-    ],
-    "results": [
-      "[completion, scores, or customer feedback]"
-    ],
+    "approach": [],
+    "results": [],
     "screenshots": [
       "/images/work/okta-threatinsight.jpg",
       "/images/work/threat-simulator.webp"
