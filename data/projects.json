@@ -15,11 +15,7 @@
     "roleLine": "Staff Learning Experience Designer, 2025",
     "context": "Customer Acceleration wanted applied practice inside its courses rather than slide-style content alone, and Okta Learning needed to raise catalog engagement without a matching rise in hosting cost.",
     "problem": "Course consumption was low, and hands-on practice lived in lab environments that were expensive to run, hard to maintain, and disconnected from the course. The opportunity was to bring realistic application into the course itself and connect concepts directly to practice.",
-    "approach": [
-      "[How simulation scenarios were chosen and designed].",
-      "[How in-course simulations were built and where they sat in the course].",
-      "[How video analytics connected views to learners and informed catalog decisions]."
-    ],
+    "approach": [],
     "results": [
       "Won the 2025 CEdMA Pinnacle Award for Innovation for AI-built simulations embedded in courses.",
       "Raised average courses taken per learner from 2.2 to 8+ a year across 1,500+ learners, without a matching increase in cost.",
@@ -247,9 +243,7 @@
       "Combined video, Storyline interactions, and knowledge checks so coaches could practice between sessions.",
       "Closed the path with a capstone on a virtual platform."
     ],
-    "results": [
-      "[completion or enrollment results]"
-    ],
+    "results": [],
     "screenshots": [
       "/images/work/superspeed-certified.jpg"
     ],
@@ -309,14 +303,8 @@
     "roleLine": "[Role / team of N], [DATE].",
     "context": "Customer Acceleration needed a shared production foundation in Parta that kept courses consistent from the first draft.",
     "problem": "Every new course started from a blank page, which made consistency hard to hold across a growing catalog.",
-    "approach": [
-      "[How the block set was scoped].",
-      "[What each block type covered].",
-      "[How teams adopted the library]."
-    ],
-    "results": [
-      "[reuse, build time, or course volume]"
-    ],
+    "approach": [],
+    "results": [],
     "builtNote": "[HERO MEDIA]",
     "screenshots": [],
     "technologies": [
@@ -340,14 +328,8 @@
     "roleLine": "Lead Learning Experience Designer, Enterprise AI, March 2024.",
     "context": "A presentation for Writer on how learning experience design drives AI adoption across enterprise teams.",
     "problem": "[PROBLEM]",
-    "approach": [
-      "[How the presentation was structured].",
-      "[How mission, vision, and habits were framed].",
-      "[How Learning NotebookLM connected as follow-on practice]."
-    ],
-    "results": [
-      "[DEMO — no outcome metrics]"
-    ],
+    "approach": [],
+    "results": [],
     "screenshots": [
       "/images/work/me-and-making-ai-click.jpg"
     ],
@@ -383,9 +365,7 @@
       "Produced Forum recordings and assessment workflows with Caveon and Cadmium.",
       "Supported an LMS migration spanning Moodle and VetBloom."
     ],
-    "results": [
-      "[member or program outcomes]"
-    ],
+    "results": [],
     "screenshots": [],
     "technologies": [
       "Articulate 360",
@@ -453,9 +433,7 @@
       "Produced media from raw video and audio.",
       "Deployed the path on LearnUpon for the Piano Technicians Guild track."
     ],
-    "results": [
-      "[endorsement or completion results]"
-    ],
+    "results": [],
     "screenshots": [],
     "technologies": [
       "Articulate 360",
@@ -488,9 +466,7 @@
       "Kept practice short so clinicians could rehearse pattern recognition on demand.",
       "Built in Articulate Rise and Storyline with supporting media."
     ],
-    "results": [
-      "[completion or feedback]"
-    ],
+    "results": [],
     "screenshots": [],
     "technologies": [
       "Articulate Rise & Storyline",
@@ -533,9 +509,7 @@
       "Retained the readings, video, and interactives that carried the original session design.",
       "Deployed on MatrixONE LMS."
     ],
-    "results": [
-      "[completion or feedback]"
-    ],
+    "results": [],
     "screenshots": [
       "/images/work/circle-education-leadership.jpg"
     ],
@@ -574,9 +548,7 @@
       "Added knowledge checks built for repeat yearly completion.",
       "Streamlined the experience for efficient annual completion."
     ],
-    "results": [
-      "[completion results]"
-    ],
+    "results": [],
     "screenshots": [
       "/images/work/new-york-life-annuity.jpg"
     ],
@@ -612,9 +584,7 @@
       "Added a searchable glossary recruiters could use while working.",
       "Tailored content to each specialized client vertical."
     ],
-    "results": [
-      "[completion or feedback]"
-    ],
+    "results": [],
     "screenshots": [
       "/images/work/randstad-singapore.jpg"
     ],
@@ -651,9 +621,7 @@
       "Edited for a technical audience that needed clarity over length.",
       "Delivered the piece as part of a 40+ video library."
     ],
-    "results": [
-      "[view or series outcomes]"
-    ],
+    "results": [],
     "screenshots": [
       "/images/work/city-targeting-hasoffers.jpg"
     ],
@@ -690,9 +658,7 @@
       "Showed navigation patterns for short lessons.",
       "Demonstrated responsive layout choices."
     ],
-    "results": [
-      "[DEMO — no outcome metrics]"
-    ],
+    "results": [],
     "screenshots": [
       "/images/work/rise-for-dummies.jpg"
     ],
