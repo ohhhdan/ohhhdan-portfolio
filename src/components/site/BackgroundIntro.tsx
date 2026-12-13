@@ -1,5 +1,5 @@
 import Link from 'next/link';
-import { ArrowLeft } from 'lucide-react';
+import { ArrowLeft, Download } from 'lucide-react';
 import type { Profile } from '@/lib/cms/types';
 
 export function BackgroundIntro({ profile }: { profile: Profile }) {
@@ -12,8 +12,8 @@ export function BackgroundIntro({ profile }: { profile: Profile }) {
 
   return (
     <>
-      <div className="border-b border-forest/10 bg-paper px-4 py-4 sm:px-6">
-        <div className="mx-auto max-w-5xl">
+      <div className="no-print border-b border-forest/10 bg-paper px-4 py-4 sm:px-6">
+        <div className="mx-auto flex max-w-5xl flex-col gap-4 sm:flex-row sm:items-center sm:justify-between">
           <Link
             href="/"
             className="inline-flex items-center gap-1 text-sm font-semibold text-forest transition hover:text-mustard"
@@ -21,12 +21,19 @@ export function BackgroundIntro({ profile }: { profile: Profile }) {
             <ArrowLeft size={16} aria-hidden />
             Back to home
           </Link>
+          <a
+            href="/background/resume"
+            className="inline-flex w-fit items-center gap-2 rounded-full border border-forest/15 bg-surface px-4 py-2 text-sm font-semibold text-forest transition hover:border-forest/35 hover:bg-white"
+          >
+            <Download size={15} aria-hidden />
+            Download PDF
+          </a>
         </div>
       </div>
 
-      <div className="border-b border-forest/10 bg-surface px-4 py-10 sm:px-6 sm:py-14">
+      <div className="print-resume-header border-b border-forest/10 bg-surface px-4 py-10 sm:px-6 sm:py-14">
         <div className="mx-auto max-w-5xl">
-          <p className="font-heading text-xs font-bold uppercase tracking-[0.2em] text-teal">Bio</p>
+          <p className="font-heading text-xs font-bold uppercase tracking-[0.2em] text-teal">Bio &amp; resume</p>
           <h1 className="font-heading mt-2 text-3xl font-bold uppercase tracking-wide text-forest sm:text-4xl">
             {profile.name}
           </h1>
@@ -48,12 +55,12 @@ export function BackgroundIntro({ profile }: { profile: Profile }) {
               </a>
             </li>
             {profile.location ? <li>{profile.location}</li> : null}
-            <li>
+            <li className="no-print">
               <Link href="/work" className="font-medium text-forest underline decoration-mint underline-offset-2">
                 See the work
               </Link>
             </li>
-            <li>
+            <li className="no-print">
               <Link href="/#contact" className="font-medium text-forest underline decoration-mint underline-offset-2">
                 Get in touch
               </Link>

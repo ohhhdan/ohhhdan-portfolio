@@ -33,7 +33,7 @@ export async function Footer() {
             Work
           </Link>
           <Link href="/background" className="text-sm font-medium text-mint transition hover:text-white">
-            Bio
+            Resume
           </Link>
           <Link href="/#contact" className="text-sm font-medium text-mint transition hover:text-white">
             Contact

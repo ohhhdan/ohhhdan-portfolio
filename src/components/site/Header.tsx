@@ -4,7 +4,7 @@ import { BowTieLogo } from './BowTieLogo';
 
 const nav = [
   { href: '/work', label: 'Work' },
-  { href: '/background', label: 'Bio' },
+  { href: '/background', label: 'Resume' },
   { href: '/#contact', label: 'Contact' },
 ];
 

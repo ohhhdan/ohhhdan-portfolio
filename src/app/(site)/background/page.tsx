@@ -1,17 +1,30 @@
 import type { Metadata } from 'next';
 import { BackgroundIntro } from '@/components/site/BackgroundIntro';
-import { getSingleton } from '@/lib/cms/db';
-import type { Profile } from '@/lib/cms/types';
+import { ExperienceBlock } from '@/components/site/ExperienceBlock';
+import { SkillsBlock } from '@/components/site/SkillsBlock';
+import { EducationBlock } from '@/components/site/EducationBlock';
+import { AwardsBlock } from '@/components/site/AwardsBlock';
+import { getCollection, getSingleton } from '@/lib/cms/db';
+import type {
+  Profile,
+  ExperienceItem,
+  SkillCategory,
+  EducationItem,
+  CredentialItem,
+  AwardItem,
+  EngagementItem,
+  TalkItem,
+} from '@/lib/cms/types';
 
 export const metadata: Metadata = {
-  title: 'Bio',
+  title: 'Bio & resume',
   description:
-    'Dan Winter is a learning experience design leader with fifteen years in customer education, known for scenario-based learning, in-course simulation, and scalable design standards.',
+    'Dan Winter is a learning experience design leader with fifteen years in customer education. Experience, skills, education, and awards.',
   alternates: { canonical: '/background' },
   openGraph: {
-    title: 'Bio | Dan Winter',
+    title: 'Bio & resume | Dan Winter',
     description:
-      'Dan Winter is a learning experience design leader with fifteen years in customer education, known for scenario-based learning, in-course simulation, and scalable design standards.',
+      'Dan Winter is a learning experience design leader with fifteen years in customer education. Experience, skills, education, and awards.',
     url: '/background',
   },
 };
@@ -26,9 +39,21 @@ export default function BackgroundPage() {
     );
   }
 
+  const experience = getCollection<ExperienceItem>('experience');
+  const skills = getCollection<SkillCategory>('skills');
+  const education = getCollection<EducationItem>('education');
+  const credentials = getCollection<CredentialItem>('credentials');
+  const awards = getCollection<AwardItem>('awards');
+  const talks = getCollection<TalkItem>('presentations');
+  const engagements = getCollection<EngagementItem>('engagements');
+
   return (
-    <div className="bg-paper pb-16 sm:pb-20">
+    <div className="print-resume bg-paper pb-10 sm:pb-12">
       <BackgroundIntro profile={profile} />
+      <ExperienceBlock items={experience} />
+      <SkillsBlock categories={skills} />
+      <EducationBlock education={education} credentials={credentials} />
+      <AwardsBlock awards={awards} talks={talks} engagements={engagements} />
     </div>
   );
 }

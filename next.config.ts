@@ -11,9 +11,6 @@ const nextConfig: NextConfig = {
       { source: '/learn/:path*', headers: noindex },
     ];
   },
-  async redirects() {
-    return [{ source: '/background/resume', destination: '/background', permanent: false }];
-  },
   images: {
     formats: ['image/avif', 'image/webp'],
   },

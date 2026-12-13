@@ -74,7 +74,7 @@ export function Hero({ profile }: { profile: Profile }) {
             href="/background"
             className="rounded-full border border-white/40 px-5 py-2.5 text-sm font-semibold text-white transition hover:border-white hover:bg-white/10"
           >
-            Bio
+            Resume
           </Link>
         </div>
       </div>
