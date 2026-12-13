@@ -424,11 +424,7 @@
     "roleLine": "Freelance instructional designer, 2016 to 2019.",
     "context": "id9 needed a single quality standard across a global soft-skills catalog of hundreds of modules, assessments, and job aids.",
     "problem": "Keeping one standard is hard when production spans hundreds of pieces in several formats.",
-    "approach": [
-      "Developed modules, assessments, and job aids grounded in Catherine Mattiske's frameworks.",
-      "Applied one quality standard to production across 550+ pieces.",
-      "Led delivery QA at catalog scale."
-    ],
+    "approach": [],
     "results": [
       "Delivered 550+ soft-skills learning assets to a single quality standard."
     ],
@@ -443,7 +439,21 @@
     ],
     "links": [],
     "sampleNote": "Built for a client; no public sample.",
-    "scormPackageId": null
+    "scormPackageId": null,
+    "decisions": [
+      {
+        "title": "Build every piece from the same teaching model",
+        "body": "Modules, assessments, and job aids all followed one soft-skills framework, so a learner who finished one piece could pick up the next without learning a new structure. That kept the catalog coherent even as dozens of writers and designers contributed over three years."
+      },
+      {
+        "title": "Write the quality bar once, then enforce it everywhere",
+        "body": "Instead of reviewing each asset as a one-off, I defined a shared standard for structure, interaction, media, and assessment quality, then applied it across 550+ pieces in multiple formats. New work had to clear that bar before it shipped."
+      },
+      {
+        "title": "Treat QA as a delivery system, not a final check",
+        "body": "At that volume, last-minute review collapses. I ran delivery QA as an ongoing process: spot-checking early, catching drift before it spread, and keeping a global catalog consistent without slowing the schedule."
+      }
+    ]
   },
   {
     "id": "p7",
