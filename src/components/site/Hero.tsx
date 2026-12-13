@@ -69,7 +69,7 @@ export function Hero({ profile }: { profile: Profile }) {
               href="#contact"
               className="rounded-full border border-white/40 px-5 py-2.5 text-sm font-semibold text-white transition hover:border-white hover:bg-white/10"
             >
-              Start a conversation
+              Get in touch
             </Link>
           </div>
           <Link href="/background" className="text-sm font-medium text-white/70 underline decoration-white/30 underline-offset-4 transition hover:text-white">

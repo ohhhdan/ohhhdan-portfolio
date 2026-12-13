@@ -7,7 +7,7 @@
     "client": "Okta",
     "period": "2025 to 2026",
     "featured": true,
-    "engagementLabel": "work sample",
+    "engagementLabel": "simulation",
     "portfolioGroup": "platform",
     "summary": "Hands-on simulations built right into the course, which helped learners take far more courses. Won CEdMA's first Pinnacle Award for Innovation (2025).",
     "goal": "To bring realistic practice into the course itself and raise engagement without raising hosting costs.",
@@ -44,7 +44,7 @@
         "body": "Instead of sending learners out to a lab environment, the simulation runs right on the page, next to the concept it teaches. Learners pick an attack scenario, run it, and watch the activity log show what the product does about it. We don't have to set up or maintain a lab."
       },
       {
-        "title": "Give the practice a story worth caring about",
+        "title": "Set the practice inside a real incident",
         "body": "Every simulation sits inside a realistic incident. Here, a credential-stuffing attack on a fictional retailer plays out hour by hour before the learner gets hands-on, so by the time they practice they're already wondering how they would have stopped it.",
         "image": "/images/work/threat-incident.webp",
         "caption": "An hour-by-hour incident timeline sets up the simulation that follows."
@@ -62,7 +62,7 @@
     "title": "Rollout Command: phishing resistance",
     "client": "Okta",
     "featured": true,
-    "engagementLabel": "work sample",
+    "engagementLabel": "simulation",
     "portfolioGroup": "platform",
     "summary": "A strategy simulation for leading a customer to phishing-resistant sign-in: ten steps, a sprint budget, a skeptical CISO, and a red team testing every move.",
     "goal": "To practice the judgment calls of leading a phishing-resistance rollout, beyond memorizing the steps.",
@@ -213,7 +213,7 @@
         "caption": "The incident timeline and traffic chart open the course."
       },
       {
-        "title": "Show the payoff in a customer’s words",
+        "title": "End with the customer's results",
         "body": "Results show up as four simple stat cards and a quote from the security lead who lived through the attack, so learners hear the outcome from a customer's point of view.",
         "image": "/images/work/threat-story-results.webp",
         "caption": "The story closes with outcomes and a customer voice."
@@ -320,7 +320,7 @@
     "links": [],
     "sampleNote": "Internal design system; no public sample.",
     "scormPackageId": null,
-    "goal": "Every course is a promise from the brand. When the look, voice, and teaching patterns stay consistent, customers trust what they're learning and the company behind it. The goal was to make that consistency the default for every Okta and Auth0 course, with no code required.",
+    "goal": "Customers judge a company by everything it puts in front of them, courses included. Consistent design and teaching patterns build trust in the training and in the product. The goal was to make that consistency the default for every Okta and Auth0 course, with no code required.",
     "impact": "One component set per block, replacing six separate copies",
     "decisions": [
       {

@@ -55,7 +55,7 @@ export function BackgroundIntro({ profile }: { profile: Profile }) {
             </li>
             <li>
               <Link href="/#contact" className="font-medium text-forest underline decoration-mint underline-offset-2">
-                Start a conversation
+                Get in touch
               </Link>
             </li>
           </ul>

@@ -43,7 +43,7 @@ export function ContactForm({ email }: { email: string }) {
   }
 
   return (
-    <Section id="contact" title="Start a conversation" className="border-t border-forest/10 bg-paper pb-10 sm:pb-14" align="center">
+    <Section id="contact" title="Get in touch" className="border-t border-forest/10 bg-paper pb-10 sm:pb-14" align="center">
       <div className="mx-auto flex max-w-md flex-col gap-8">
         <p className="text-sm leading-relaxed text-ink-muted">
           Building a customer education program, scaling a learning catalog, or hiring for learning experience design? Send a note, or email{' '}
