@@ -46,13 +46,8 @@ export function ContactForm({ email, formEnabled = true }: { email: string; form
     <Section id="contact" title="Get in touch" className="border-t border-forest/10 bg-paper pb-10 sm:pb-14" align="center">
       <div className="mx-auto flex max-w-md flex-col gap-8">
         <p className="text-sm leading-relaxed text-ink-muted">
-          Working on customer education, growing a learning team, or hiring a learning experience designer? I'm always up for talking shop. {formEnabled ? 'Send a note, or email' : 'Email me at'}{' '}
-          <a
-            href={`mailto:${email}`}
-            className="font-medium text-forest underline decoration-mint underline-offset-4 transition hover:decoration-forest"
-          >
-            {email}
-          </a>
+          Working on customer education, growing a learning team, or hiring a learning experience designer? I&apos;m
+          always up for talking shop.
         </p>
         {!formEnabled ? (
           <a
