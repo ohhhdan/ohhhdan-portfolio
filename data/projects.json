@@ -320,8 +320,8 @@
     "links": [],
     "sampleNote": "Internal design system; no public sample.",
     "scormPackageId": null,
-    "goal": "To make it really hard to build a broken or off-brand course, without anyone writing code.",
-    "impact": "Three designers, zero engineers, two brands",
+    "goal": "Every course is a promise from the brand. When the look, voice, and teaching patterns stay consistent, customers trust what they're learning and the company behind it. The goal was to make that consistency the default for every Okta and Auth0 course, with no code required.",
+    "impact": "One component set per block, replacing six separate copies",
     "decisions": [
       {
         "title": "Name tokens for learning moments",
