@@ -1,6 +1,6 @@
 @import "tailwindcss";
 
-/* Brand: brand.html — Deep Forest, Mint, Charcoal, Mustard, Teal, WCAG-conscious pairings */
+/* Brand: brand.html: Deep Forest, Mint, Charcoal, Mustard, Teal, WCAG-conscious pairings */
 @theme {
   --font-sans: var(--font-dm-sans), ui-sans-serif, system-ui, sans-serif;
   --font-heading: var(--font-display), 'Arial Narrow', 'Helvetica Neue', sans-serif;
@@ -57,7 +57,7 @@ body {
     linear-gradient(180deg, #f5f9f7 0%, #fafcfb 100%);
 }
 
-/* Cover intro beat (homepage hub — forest field, quiet light) */
+/* Cover intro beat (homepage hub: forest field, quiet light) */
 .hero-cover-mesh {
   background:
     radial-gradient(ellipse 70% 55% at 50% 0%, rgba(105, 188, 146, 0.22), transparent 60%),
@@ -258,7 +258,7 @@ body {
   100% { opacity: 1; }
 }
 
-/* Print: background / CV page — hide chrome, plain paper */
+/* Print: background / CV page: hide chrome, plain paper */
 @media print {
   .no-print {
     display: none !important;

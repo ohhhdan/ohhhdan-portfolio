@@ -139,7 +139,7 @@ export default function CollectionAdminPage() {
         <div className="rounded-xl border border-dashed border-pine-300 bg-white px-6 py-10 text-center">
           <p className="text-sm font-medium text-pine-800">No entries yet</p>
           <p className="mt-2 text-sm text-ink-muted">
-            Use <strong>Add</strong> to create one—same idea as a new post in WordPress.
+            Use <strong>Add</strong> to create one. It's the same idea as a new post in WordPress.
           </p>
         </div>
       ) : (

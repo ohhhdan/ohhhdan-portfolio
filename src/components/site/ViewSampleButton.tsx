@@ -6,13 +6,20 @@ import type { Project } from '@/lib/cms/types';
 import { buildProjectSamples, getFirstEmbeddableSampleIndex } from '@/lib/playback';
 import { SampleViewerModal } from './SampleViewerModal';
 
-/** Secondary action: open interactive sample (lightbox or external). */
+const LINK_CLASS =
+  'inline-flex items-center gap-2 text-sm font-semibold text-forest underline decoration-mint/60 underline-offset-4 transition hover:text-pine-700';
+const PRIMARY_CLASS =
+  'inline-flex items-center gap-2 rounded-full bg-forest px-5 py-2.5 text-sm font-semibold text-white shadow-sm transition hover:bg-pine-700 focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-mint';
+
+/** Opens the interactive sample (lightbox or external). `primary` renders a pill button and hides itself when there is no sample. */
 export function ViewSampleButton({
   project,
   hasLocalScorm,
+  variant = 'link',
 }: {
   project: Project;
   hasLocalScorm: boolean;
+  variant?: 'link' | 'primary';
 }) {
   const [open, setOpen] = useState(false);
   const samples = useMemo(
@@ -20,8 +27,12 @@ export function ViewSampleButton({
     [project, hasLocalScorm],
   );
   const launchIndex = useMemo(() => getFirstEmbeddableSampleIndex(samples), [samples]);
+  const primary = variant === 'primary';
+  const className = primary ? PRIMARY_CLASS : LINK_CLASS;
+  const label = primary ? 'Try it' : 'View sample';
 
   if (samples.length === 0) {
+    if (primary) return null;
     return (
       <p className="text-sm text-ink-muted">
         {project.sampleNote?.trim() || '[SCREEN RECORDING]'}
@@ -34,26 +45,17 @@ export function ViewSampleButton({
 
   if (preferExternal && first) {
     return (
-      <a
-        href={first.externalUrl}
-        target="_blank"
-        rel="noreferrer"
-        className="inline-flex items-center gap-2 text-sm font-semibold text-forest underline decoration-mint/60 underline-offset-4 transition hover:text-pine-700"
-      >
-        View sample. <ExternalLink size={14} />
+      <a href={first.externalUrl} target="_blank" rel="noreferrer" className={className}>
+        {label} <ExternalLink size={14} />
       </a>
     );
   }
 
   return (
     <>
-      <button
-        type="button"
-        onClick={() => setOpen(true)}
-        className="inline-flex items-center gap-2 text-sm font-semibold text-forest underline decoration-mint/60 underline-offset-4 transition hover:text-pine-700"
-      >
+      <button type="button" onClick={() => setOpen(true)} className={className}>
         <Play size={14} strokeWidth={2.25} />
-        View sample.
+        {label}
       </button>
       <SampleViewerModal
         samples={samples}

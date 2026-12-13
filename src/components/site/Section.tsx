@@ -15,7 +15,7 @@ export function Section({
   children: React.ReactNode;
   className?: string;
   action?: React.ReactNode;
-  /** `center` — homepage / landing-style blocks. `start` — long-form pages (e.g. background). */
+  /** `center`: homepage / landing-style blocks. `start`: long-form pages (e.g. background). */
   align?: 'start' | 'center';
 }) {
   const centered = align === 'center';

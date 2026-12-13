@@ -1,0 +1,33 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1600 1000" font-family="Helvetica, Arial, sans-serif">
+  <title>A plain-language MCP query audits Figma for off-scale spacing values</title>
+  <rect width="1600" height="1000" fill="#f5f9f7"/>
+  <text x="90" y="110" font-size="22" font-weight="700" letter-spacing="4" fill="#2a9d8f">GOVERNANCE WITHOUT CODE</text>
+  <text x="90" y="166" font-size="42" font-weight="700" fill="#1b4a38">Figma as a queryable database</text>
+
+  <rect x="90" y="230" width="1420" height="190" rx="24" fill="#ffffff" stroke="#1b4a38" stroke-opacity="0.15"/>
+  <text x="130" y="285" font-size="18" font-weight="700" letter-spacing="2" fill="#1b4a38" fill-opacity="0.6">PROMPT</text>
+  <text x="130" y="335" font-size="28" fill="#2d2b2a">Catalog every spacing, padding, gap, and radius value in use across the frames</text>
+  <text x="130" y="378" font-size="28" fill="#2d2b2a">and blocks, and flag the outliers.</text>
+
+  <rect x="90" y="450" width="1420" height="460" rx="24" fill="#1b4a38"/>
+  <text x="130" y="505" font-size="18" font-weight="700" letter-spacing="2" fill="#69bc92">RESULT</text>
+  <g font-family="Consolas, Menlo, monospace" font-size="26">
+    <g transform="translate(0,570)">
+      <text x="130" y="0" fill="#ffffff">8 · 16 · 24 · 32 · 64</text>
+      <text x="720" y="0" fill="#69bc92">✓ on the spacing scale</text>
+    </g>
+    <g transform="translate(0,640)">
+      <text x="130" y="0" fill="#ffffff">14px</text>
+      <text x="720" y="0" fill="#e69f00">⚠ off-scale · snap to 16</text>
+    </g>
+    <g transform="translate(0,710)">
+      <text x="130" y="0" fill="#ffffff">18px</text>
+      <text x="720" y="0" fill="#e69f00">⚠ off-scale · snap to 16</text>
+    </g>
+    <g transform="translate(0,780)">
+      <text x="130" y="0" fill="#ffffff">22px</text>
+      <text x="720" y="0" fill="#e69f00">⚠ off-scale · snap to 24</text>
+    </g>
+  </g>
+  <text x="130" y="865" font-size="22" fill="#ffffff" fill-opacity="0.75">Next prompt: convert frames to auto layout with spacing tokens so they map cleanly to Parta fields.</text>
+</svg>
