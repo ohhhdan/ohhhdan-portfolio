@@ -7,7 +7,7 @@ import { Section } from './Section';
 const fieldClass =
   'mt-2 w-full rounded-2xl bg-paper px-4 py-3 text-base text-ink outline-none ring-1 ring-forest/10 transition placeholder:text-ink-muted/45 focus:bg-surface focus:ring-2 focus:ring-forest/25';
 
-export function ContactForm({ email }: { email: string }) {
+export function ContactForm({ email, formEnabled = true }: { email: string; formEnabled?: boolean }) {
   const [status, setStatus] = useState<'idle' | 'sending' | 'ok' | 'err'>('idle');
   const [message, setMessage] = useState('');
 
@@ -46,7 +46,7 @@ export function ContactForm({ email }: { email: string }) {
     <Section id="contact" title="Get in touch" className="border-t border-forest/10 bg-paper pb-10 sm:pb-14" align="center">
       <div className="mx-auto flex max-w-md flex-col gap-8">
         <p className="text-sm leading-relaxed text-ink-muted">
-          Building a customer education program, scaling a learning catalog, or hiring for learning experience design? Send a note, or email{' '}
+          Building a customer education program, scaling a learning catalog, or hiring for learning experience design? {formEnabled ? 'Send a note, or email' : 'Email me at'}{' '}
           <a
             href={`mailto:${email}`}
             className="font-medium text-forest underline decoration-mint underline-offset-4 transition hover:decoration-forest"
@@ -54,7 +54,15 @@ export function ContactForm({ email }: { email: string }) {
             {email}
           </a>
         </p>
-        {status === 'ok' ? (
+        {!formEnabled ? (
+          <a
+            href={`mailto:${email}`}
+            className="inline-flex w-full items-center justify-center gap-2 rounded-full bg-forest px-5 py-3 text-sm font-semibold text-white transition hover:bg-pine-600"
+          >
+            Email me
+            <ArrowUpRight size={16} aria-hidden />
+          </a>
+        ) : status === 'ok' ? (
           <p className="flex items-start justify-center gap-2 rounded-2xl bg-forest/5 px-4 py-4 text-left text-sm leading-relaxed text-forest">
             <CheckCircle size={16} className="mt-0.5 shrink-0" aria-hidden />
             Thanks for reaching out. I’ll reply to the email you provided.

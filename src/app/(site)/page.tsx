@@ -45,7 +45,10 @@ export default function HomePage() {
           </div>
         </section>
       ) : null}
-      <ContactForm email={profile.email} />
+      <ContactForm
+        email={profile.email}
+        formEnabled={Boolean(process.env.SMTP_HOST && process.env.CONTACT_TO_EMAIL)}
+      />
     </>
   );
 }
