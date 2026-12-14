@@ -25,7 +25,7 @@ export function getCollection<T>(name: string): T[] {
   return items.sort((a, b) => (a.sortOrder ?? 0) - (b.sortOrder ?? 0)) as T[];
 }
 
-export function writeCollection<T>(name: string, data: T[]): void {
+function writeCollection<T>(name: string, data: T[]): void {
   ensureDir();
   const fp = filePath(name);
   const tmp = `${fp}.tmp`;
@@ -60,7 +60,7 @@ export function getSingleton<T>(name: string): T | null {
   return JSON.parse(raw) as T;
 }
 
-export function writeSingleton<T>(name: string, data: T): void {
+function writeSingleton<T>(name: string, data: T): void {
   ensureDir();
   const fp = filePath(name);
   const tmp = `${fp}.tmp`;

@@ -1,17 +1,16 @@
 @import "tailwindcss";
 
-/* Brand: brand.html: Deep Forest, Mint, Charcoal, Mustard, Teal, WCAG-conscious pairings */
+/* Brand: Deep Forest, Mint, Charcoal, Mustard, Teal */
 @theme {
   --font-sans: var(--font-dm-sans), ui-sans-serif, system-ui, sans-serif;
   --font-heading: var(--font-display), 'Arial Narrow', 'Helvetica Neue', sans-serif;
 
-  /* Core */
   --color-paper: #f5f9f7;
   --color-surface: #ffffff;
   --color-ink: #2d2b2a;
   --color-ink-muted: #5c5856;
 
-  /* Greens (keep pine-* as forest scale for compatibility) */
+  /* pine-* kept as forest scale for compatibility */
   --color-pine-50: #f0f7f3;
   --color-pine-100: #d1e8da;
   --color-pine-200: #a3d1b5;
@@ -48,7 +47,6 @@ body {
   @apply bg-mint/35 text-ink;
 }
 
-/* Hero ambient mesh (subtle motion) */
 .hero-mesh {
   background:
     radial-gradient(ellipse 80% 60% at 20% 20%, rgba(105, 188, 146, 0.22), transparent 55%),
@@ -57,7 +55,6 @@ body {
     linear-gradient(180deg, #f5f9f7 0%, #fafcfb 100%);
 }
 
-/* Cover intro beat (homepage hub: forest field, quiet light) */
 .hero-cover-mesh {
   background:
     radial-gradient(ellipse 70% 55% at 50% 0%, rgba(105, 188, 146, 0.22), transparent 60%),
@@ -67,31 +64,12 @@ body {
 }
 
 @media (prefers-reduced-motion: no-preference) {
-  .hero-mesh-animated {
-    animation: mesh-breathe 14s ease-in-out infinite alternate;
-  }
-
   .hero-cover-mesh-animated {
     animation: cover-breathe 16s ease-in-out infinite alternate;
   }
 
   .animate-fade-up {
     animation: fade-up 0.75s cubic-bezier(0.22, 1, 0.36, 1) backwards;
-  }
-
-  .animate-float-soft {
-    animation: float-soft 7s ease-in-out infinite;
-  }
-
-  .hub-path {
-    transition:
-      background-color 0.3s ease,
-      color 0.3s ease,
-      transform 0.35s cubic-bezier(0.22, 1, 0.36, 1);
-  }
-
-  .hub-path:hover {
-    transform: translateY(-2px);
   }
 
   .link-underline-grow {
@@ -118,14 +96,8 @@ body {
 
 @media (prefers-reduced-motion: reduce) {
   .animate-fade-up,
-  .animate-float-soft,
-  .hero-mesh-animated,
   .hero-cover-mesh-animated {
     animation: none !important;
-  }
-
-  .hub-path:hover {
-    transform: none;
   }
 
   .link-underline-grow::after {
@@ -145,17 +117,6 @@ body {
   }
 }
 
-@keyframes mesh-breathe {
-  0% {
-    filter: hue-rotate(0deg) saturate(1);
-    transform: scale(1) translate(0, 0);
-  }
-  100% {
-    filter: hue-rotate(4deg) saturate(1.05);
-    transform: scale(1.03) translate(-1%, 0.5%);
-  }
-}
-
 @keyframes cover-breathe {
   0% {
     opacity: 0.88;
@@ -167,98 +128,7 @@ body {
   }
 }
 
-@keyframes float-soft {
-  0%,
-  100% {
-    transform: rotate(-3deg) translateY(0);
-  }
-  50% {
-    transform: rotate(-4deg) translateY(-6px);
-  }
-}
-
-/* ── Dark sections (Impact Strip, etc.) ───────────────────── */
-.section-dark {
-  @apply bg-pine-900 text-pine-100;
-}
-
-.section-dark .metric-value {
-  @apply font-heading text-4xl font-bold tracking-tight text-white sm:text-5xl;
-}
-
-.section-dark .metric-label {
-  @apply mt-1 text-xs font-medium uppercase tracking-[0.18em] text-mint/80 sm:text-sm;
-}
-
-/* ── Gradient text accent ─────────────────────────────────── */
-.text-gradient {
-  background: linear-gradient(135deg, var(--color-mint), var(--color-teal), var(--color-mustard));
-  -webkit-background-clip: text;
-  -webkit-text-fill-color: transparent;
-  background-clip: text;
-}
-
-/* ── Hero mesh (enhanced) ─────────────────────────────────── */
-.hero-mesh-bold {
-  background:
-    radial-gradient(ellipse 90% 70% at 15% 25%, rgba(105, 188, 146, 0.28), transparent 55%),
-    radial-gradient(ellipse 80% 55% at 90% 10%, rgba(230, 159, 0, 0.18), transparent 50%),
-    radial-gradient(ellipse 55% 45% at 65% 85%, rgba(42, 157, 143, 0.16), transparent 45%),
-    radial-gradient(ellipse 40% 35% at 50% 50%, rgba(27, 74, 56, 0.06), transparent 50%),
-    linear-gradient(180deg, #f5f9f7 0%, #f0f5f2 100%);
-}
-
-/* ── Photo ring gradient ──────────────────────────────────── */
-.photo-ring {
-  background: conic-gradient(
-    from 45deg,
-    var(--color-forest),
-    var(--color-mint),
-    var(--color-teal),
-    var(--color-mustard),
-    var(--color-forest)
-  );
-}
-
-/* ── Client logo strip ────────────────────────────────────── */
-.logo-text {
-  @apply text-sm font-bold uppercase tracking-[0.14em] text-ink-muted/50 transition-colors duration-300;
-}
-.logo-text:hover {
-  @apply text-forest;
-}
-
-/* ── Staggered card entrance ──────────────────────────────── */
-@media (prefers-reduced-motion: no-preference) {
-  .animate-slide-up {
-    animation: slide-up 0.65s cubic-bezier(0.22, 1, 0.36, 1) backwards;
-  }
-}
-
-@keyframes slide-up {
-  from {
-    opacity: 0;
-    transform: translateY(28px) scale(0.97);
-  }
-  to {
-    opacity: 1;
-    transform: translateY(0) scale(1);
-  }
-}
-
-/* ── Subtle shimmer for section accents ───────────────────── */
-@media (prefers-reduced-motion: no-preference) {
-  .animate-shimmer {
-    animation: shimmer 3s ease-in-out infinite alternate;
-  }
-}
-
-@keyframes shimmer {
-  0% { opacity: 0.7; }
-  100% { opacity: 1; }
-}
-
-/* Print: background / CV page: hide chrome, plain paper */
+/* Print: background / CV page */
 @media print {
   .no-print {
     display: none !important;

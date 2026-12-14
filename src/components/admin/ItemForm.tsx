@@ -27,7 +27,7 @@ export default function ItemForm({ collection, fields, initial, onSave, onCancel
         empty.title = '';
         empty.client = '';
         empty.summary = '';
-        empty.body = '';
+        empty.featured = false;
         empty.technologies = [];
       } else if (collection === 'skills') {
         empty.skills = [];
@@ -68,6 +68,7 @@ export default function ItemForm({ collection, fields, initial, onSave, onCancel
         }
         const sid = String(out.scormPackageId ?? '').trim();
         out.scormPackageId = sid === '' ? null : sid;
+        out.featured = Boolean(out.featured);
       }
       await onSave(out);
     } catch (e) {
@@ -107,7 +108,7 @@ export default function ItemForm({ collection, fields, initial, onSave, onCancel
                 value={String(data[field.key] ?? '')}
                 onChange={(e) => setField(field.key, e.target.value)}
                 placeholder={field.placeholder}
-                rows={field.key === 'body' || field.key === 'description' ? 6 : 3}
+                rows={field.key === 'description' || field.key === 'summary' ? 6 : 3}
                 className="mt-1 w-full rounded-lg border border-pine-200 px-3 py-2 text-sm outline-none focus:ring-2 focus:ring-pine-300"
               />
             </div>
@@ -122,6 +123,22 @@ export default function ItemForm({ collection, fields, initial, onSave, onCancel
               onChange={(v) => setField(field.key, v)}
               placeholder={field.placeholder}
             />
+          );
+        }
+        if (field.type === 'boolean') {
+          return (
+            <label key={field.key} className="flex items-start gap-3 text-sm text-pine-800">
+              <input
+                type="checkbox"
+                checked={Boolean(data[field.key])}
+                onChange={(e) => setField(field.key, e.target.checked)}
+                className="mt-0.5 h-4 w-4 rounded border-pine-300 text-pine-600 focus:ring-pine-300"
+              />
+              <span>
+                <span className="font-medium">{field.label}</span>
+                {field.hint ? <span className="mt-0.5 block text-xs text-ink-muted">{field.hint}</span> : null}
+              </span>
+            </label>
           );
         }
         return null;

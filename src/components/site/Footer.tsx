@@ -4,7 +4,7 @@ import { getSingleton } from '@/lib/cms/db';
 import type { Profile } from '@/lib/cms/types';
 import { BowTieLogo } from './BowTieLogo';
 
-export async function Footer() {
+export function Footer() {
   const profile = getSingleton<Profile>('profile');
   const name = profile?.name ?? 'Dan Winter';
 

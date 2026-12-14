@@ -1,7 +1,8 @@
 export type FieldDef =
   | { type: 'text'; key: string; label: string; required?: boolean; placeholder?: string }
   | { type: 'textarea'; key: string; label: string; placeholder?: string }
-  | { type: 'string-array'; key: string; label: string; placeholder?: string };
+  | { type: 'string-array'; key: string; label: string; placeholder?: string }
+  | { type: 'boolean'; key: string; label: string; hint?: string };
 
 export const COLLECTION_FIELDS: Record<string, FieldDef[]> = {
   experience: [
@@ -28,8 +29,8 @@ export const COLLECTION_FIELDS: Record<string, FieldDef[]> = {
     { type: 'text', key: 'presentationUrl', label: 'Media URL', placeholder: 'https://…' },
   ],
   projects: [
-    { type: 'text', key: 'slug', label: 'Slug', required: true, placeholder: 'my-project' },
     { type: 'text', key: 'title', label: 'Title', required: true },
+    { type: 'text', key: 'slug', label: 'Slug', required: true, placeholder: 'my-project' },
     { type: 'text', key: 'client', label: 'Client / org' },
     {
       type: 'text',
@@ -38,10 +39,9 @@ export const COLLECTION_FIELDS: Record<string, FieldDef[]> = {
       placeholder: '2023 to present',
     },
     {
-      type: 'text',
+      type: 'boolean',
       key: 'featured',
-      label: 'Featured (true/false)',
-      placeholder: 'true',
+      label: 'Featured on homepage and Work',
     },
     {
       type: 'text',
@@ -55,20 +55,19 @@ export const COLLECTION_FIELDS: Record<string, FieldDef[]> = {
       label: 'Portfolio group',
       placeholder: 'platform or sample',
     },
-    { type: 'textarea', key: 'summary', label: 'Summary (one line)' },
-    { type: 'text', key: 'goal', label: 'Goal line', placeholder: 'To raise engagement without raising hosting cost.' },
+    { type: 'textarea', key: 'summary', label: 'Summary (card + case study lead)' },
+    { type: 'textarea', key: 'goal', label: 'Goal (shown in The brief)' },
     { type: 'text', key: 'impact', label: 'Headline impact', placeholder: '2.2 → 8+ courses per learner' },
     { type: 'textarea', key: 'briefQuote', label: 'The brief (stakeholder quote)' },
     { type: 'text', key: 'briefAttribution', label: 'Brief attribution', placeholder: 'Director, Customer Acceleration' },
     { type: 'text', key: 'walkthroughVideo', label: 'Walkthrough video path', placeholder: '/video/work/project-walkthrough.mp4' },
     { type: 'text', key: 'walkthroughCaptions', label: 'Walkthrough captions (.vtt path)', placeholder: '/video/work/project-walkthrough.vtt' },
-    { type: 'textarea', key: 'roleLine', label: 'Role' },
+    { type: 'textarea', key: 'roleLine', label: 'Role (optional)' },
     { type: 'textarea', key: 'context', label: 'Context (2 sentences)' },
     { type: 'textarea', key: 'problem', label: 'Problem', placeholder: 'What needed to change?' },
-    { type: 'string-array', key: 'approach', label: 'Approach (3 bullets)' },
+    { type: 'string-array', key: 'approach', label: 'Approach (bullets)' },
     { type: 'string-array', key: 'results', label: 'Results' },
-    { type: 'textarea', key: 'builtNote', label: 'Built note / hero placeholder', placeholder: '[HERO MEDIA]' },
-    { type: 'textarea', key: 'sampleNote', label: 'Sample note when no public link', placeholder: '[SCREEN RECORDING]' },
+    { type: 'textarea', key: 'sampleNote', label: 'Sample note when no public link', placeholder: 'Samples available on request.' },
     {
       type: 'string-array',
       key: 'screenshots',
@@ -107,11 +106,6 @@ export const COLLECTION_FIELDS: Record<string, FieldDef[]> = {
     { type: 'textarea', key: 'description', label: 'Description' },
     { type: 'text', key: 'url', label: 'URL' },
   ],
-  engagements: [
-    { type: 'text', key: 'name', label: 'Organization', required: true },
-    { type: 'text', key: 'role', label: 'Role', required: true },
-    { type: 'textarea', key: 'description', label: 'Description' },
-  ],
   skills: [
     { type: 'text', key: 'name', label: 'Category name', required: true },
     { type: 'string-array', key: 'skills', label: 'Skills' },
@@ -125,13 +119,26 @@ export const COLLECTION_LABELS: Record<string, string> = {
   credentials: 'Credentials',
   awards: 'Awards',
   presentations: 'Presentations',
-  engagements: 'Engagements',
   skills: 'Skills',
 };
 
 export const COLLECTIONS = Object.keys(COLLECTION_LABELS);
 
+const LABEL_KEYS: Record<string, string> = {
+  projects: 'title',
+  experience: 'title',
+  education: 'degree',
+  credentials: 'name',
+  awards: 'name',
+  presentations: 'name',
+  skills: 'name',
+};
+
 export function getItemLabel(collection: string, item: Record<string, unknown>): string {
+  const key = LABEL_KEYS[collection];
+  if (key && item[key] != null && String(item[key]).trim()) {
+    return String(item[key]);
+  }
   const fields = COLLECTION_FIELDS[collection] ?? [];
   const first = fields.find((f) => f.type === 'text');
   if (!first) return String(item.id ?? 'Item');

@@ -9,8 +9,8 @@
     "featured": true,
     "engagementLabel": "simulation",
     "portfolioGroup": "platform",
-    "summary": "Hands-on simulations built right into the course, which helped learners take far more courses. Won CEdMA's first Pinnacle Award for Innovation (2025).",
-    "goal": "To bring realistic practice into the course itself and raise engagement without raising hosting costs.",
+    "summary": "Story-driven ThreatInsight simulations built right into the course helped learners take far more courses. Won CEdMA's first Pinnacle Award for Innovation (2025).",
+    "goal": "Realistic practice lives inside the course itself, which raised engagement without raising hosting costs.",
     "impact": "2.2 to 8+ courses per learner a year",
     "roleLine": "Staff Learning Experience Designer, 2025",
     "context": "Customer Acceleration wanted hands-on practice in its courses instead of mostly slide-style content, and Okta Learning needed more learners taking courses without hosting costs going up with them.",
@@ -22,12 +22,16 @@
       "Grew course video views from 2,452 to 4,386 and connected viewership to in-product actions."
     ],
     "screenshots": [
-      "/images/work/threat-simulator.webp"
+      "/images/work/okta-threatinsight.jpg",
+      "/images/work/threat-incident.webp",
+      "/images/work/threat-simulator.webp",
+      "/images/work/threat-story-results.webp"
     ],
     "technologies": [
       "Parta.io",
       "Claude",
-      "Figma"
+      "Figma",
+      "Adobe Creative Suite"
     ],
     "links": [
       {
@@ -52,6 +56,16 @@
       {
         "title": "Use AI to make custom interactions the default",
         "body": "Claude drafted the code for each simulation. That made a custom, product-specific interaction cheap enough to build for every course instead of just one showcase piece. I owned the scenarios, the learning logic, and the final review."
+      },
+      {
+        "title": "End with the customer's results",
+        "body": "Results show up as four simple stat cards and a quote from the security lead who lived through the attack, so learners hear the outcome from a customer's point of view.",
+        "image": "/images/work/threat-story-results.webp",
+        "caption": "The story closes with outcomes and a customer voice."
+      },
+      {
+        "title": "Hand off to the real task",
+        "body": "The story ends with a short tutorial on turning on ThreatInsight in your own Okta org, so learners finish ready to do it at work."
       }
     ]
   },
@@ -65,7 +79,7 @@
     "engagementLabel": "simulation",
     "portfolioGroup": "platform",
     "summary": "A strategy simulation for leading a customer to phishing-resistant sign-in: ten steps, a sprint budget, a skeptical CISO, and a red team testing every move.",
-    "goal": "To practice the judgment calls of leading a phishing-resistance rollout, beyond memorizing the steps.",
+    "goal": "Learners rehearse the judgment calls of leading a phishing-resistance rollout, not just memorizing the steps.",
     "context": "Moving a customer to phishing-resistant authentication is a ten-step program with real dependencies, licensing questions, and users who push back. Learning the steps is the easy part.",
     "problem": "A checklist could teach the ten steps, but it couldn't teach the judgment calls: what has to happen first, when to test, and how to answer a CISO who wants a quick win today.",
     "decisions": [
@@ -95,8 +109,11 @@
     "approach": [],
     "results": [],
     "screenshots": [
+      "/images/work/phish-start.webp",
       "/images/work/phish-map.webp",
-      "/images/work/phish-feedback.webp"
+      "/images/work/phish-decision.webp",
+      "/images/work/phish-feedback.webp",
+      "/images/work/phish-redteam.webp"
     ],
     "technologies": [
       "HTML",
@@ -133,7 +150,10 @@
     "results": [],
     "screenshots": [
       "/images/work/okta-explore-identity.jpg",
-      "/images/work/explore-activity.webp"
+      "/images/work/explore-activity.webp",
+      "/images/work/explore-factor-sort.webp",
+      "/images/work/explore-governance.webp",
+      "/images/work/explore-tabs-fabric.webp"
     ],
     "technologies": [
       "Parta.io",
@@ -172,59 +192,6 @@
     ]
   },
   {
-    "id": "p3",
-    "sortOrder": 2,
-    "slug": "okta-threatinsight",
-    "title": "Mitigate Threats Using ThreatInsight",
-    "client": "Okta",
-    "period": "2023 to present",
-    "featured": true,
-    "engagementLabel": "",
-    "portfolioGroup": "platform",
-    "summary": "Story-driven security training: a realistic attack, a hands-on simulator, and the product steps to stop it.",
-    "roleLine": "Lead designer; designed and built the course",
-    "context": "Customers needed self-paced ThreatInsight practice that stayed consistent with the broader Okta Learning catalog.",
-    "problem": "Using ThreatInsight well means making judgment calls in realistic conditions, so the course needed practice and assessment that asked learners to apply what they learned.",
-    "approach": [],
-    "results": [],
-    "screenshots": [
-      "/images/work/okta-threatinsight.jpg",
-      "/images/work/threat-simulator.webp"
-    ],
-    "technologies": [
-      "Parta.io",
-      "Adobe Creative Suite",
-      "AI tooling"
-    ],
-    "links": [
-      {
-        "label": "View sample",
-        "href": "https://s3.us-east-1.amazonaws.com/ohhhdan.com/portfolio/Mitigate+Threats+Using+ThreatInsight/index.html",
-        "kind": "external",
-        "embedOnSite": true
-      }
-    ],
-    "scormPackageId": null,
-    "decisions": [
-      {
-        "title": "Open with an incident",
-        "body": "The course starts on a Monday morning when login attempts spike from 5,000 an hour to 25,000 in fifteen minutes. By the time ThreatInsight is introduced, learners already know the problem it solves and why it matters.",
-        "image": "/images/work/threat-incident.webp",
-        "caption": "The incident timeline and traffic chart open the course."
-      },
-      {
-        "title": "End with the customer's results",
-        "body": "Results show up as four simple stat cards and a quote from the security lead who lived through the attack, so learners hear the outcome from a customer's point of view.",
-        "image": "/images/work/threat-story-results.webp",
-        "caption": "The story closes with outcomes and a customer voice."
-      },
-      {
-        "title": "Hand off to the real task",
-        "body": "The story ends with a short tutorial on turning on ThreatInsight in your own Okta org, so learners finish ready to do it at work."
-      }
-    ]
-  },
-  {
     "id": "p5",
     "sortOrder": 3,
     "slug": "superspeed-certified",
@@ -245,7 +212,9 @@
     ],
     "results": [],
     "screenshots": [
-      "/images/work/superspeed-certified.jpg"
+      "/images/work/superspeed-certified.jpg",
+      "/images/work/superspeed-business.webp",
+      "/images/work/superspeed-step-drill.webp"
     ],
     "technologies": [
       "Articulate 360",
@@ -304,13 +273,8 @@
     "context": "Okta's learning experience and digital design team builds customer education for Okta and Auth0 inside an off-the-shelf authoring platform. The people building with the system aren't front-end developers. They're curriculum developers writing courses.",
     "problem": "Most design systems cover buttons, nav bars, and inputs. In a course, the content is the interface, and authors working around a rigid tool were producing one-off, off-brand layouts. We needed consistent branding and solid teaching patterns with no custom code and no engineers.",
     "approach": [],
-    "results": [
-      "Learning tokens are live in the design system file, with primitive, semantic, and brand and theme layers.",
-      "Every component is rebuilt with auto layout and variants, ready to publish to both brands."
-    ],
-    "screenshots": [
-      "/images/work/ascentia-tokens.svg"
-    ],
+    "results": [],
+    "screenshots": [],
     "technologies": [
       "Figma",
       "Figma variables",

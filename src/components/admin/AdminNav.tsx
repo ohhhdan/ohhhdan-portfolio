@@ -5,7 +5,6 @@ import {
   GraduationCap,
   Award,
   Mic,
-  Users,
   Layers,
   UserCircle,
   ScrollText,
@@ -19,7 +18,6 @@ const icons: Record<string, React.ReactNode> = {
   credentials: <ScrollText size={18} />,
   awards: <Award size={18} />,
   presentations: <Mic size={18} />,
-  engagements: <Users size={18} />,
   skills: <Layers size={18} />,
 };
 

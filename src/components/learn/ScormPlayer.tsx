@@ -1,6 +1,6 @@
 'use client';
 
-import { useEffect, useRef, useState } from 'react';
+import { useEffect, useState } from 'react';
 import { Scorm12Api } from '@/lib/scorm/api-1.2';
 import { Scorm2004Api } from '@/lib/scorm/api-2004';
 import type { ScormVersion } from '@/lib/scorm/types';
@@ -15,7 +15,6 @@ interface ScormPlayerProps {
 }
 
 export function ScormPlayer({ packageId, launchUrl, title, version }: ScormPlayerProps) {
-  const iframeRef = useRef<HTMLIFrameElement>(null);
   const [loading, setLoading] = useState(true);
 
   useEffect(() => {
@@ -57,7 +56,6 @@ export function ScormPlayer({ packageId, launchUrl, title, version }: ScormPlaye
           </div>
         )}
         <iframe
-          ref={iframeRef}
           src={iframeSrc}
           className="h-full w-full border-0"
           title={title}

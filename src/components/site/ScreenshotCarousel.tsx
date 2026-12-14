@@ -15,7 +15,7 @@ export function ScreenshotCarousel({
 
   if (slides.length === 0) {
     return (
-      <div className="flex aspect-[16/10] w-full items-center justify-center rounded-xl border border-forest/10 bg-gradient-to-br from-forest/85 via-pine-700 to-teal/75">
+      <div className="flex aspect-video w-full items-center justify-center rounded-xl border border-forest/10 bg-gradient-to-br from-forest/85 via-pine-700 to-teal/75">
         <p className="px-6 text-center text-sm text-white/75">Screenshots coming soon</p>
       </div>
     );
@@ -33,29 +33,29 @@ export function ScreenshotCarousel({
   }
 
   return (
-    <div className="overflow-hidden rounded-xl border border-forest/10 bg-surface">
-      <div className="relative aspect-[16/10] bg-paper">
+    <div className="overflow-hidden rounded-xl border border-forest/10 bg-surface shadow-sm">
+      <div className="relative aspect-video bg-paper">
         {/* eslint-disable-next-line @next/next/no-img-element */}
         <img
           src={current}
-          alt={`${title}, screenshot ${index + 1} of ${slides.length}`}
-          className="h-full w-full object-cover object-top"
+          alt={`${title}, screen ${index + 1} of ${slides.length}`}
+          className="h-full w-full object-contain object-center"
         />
         {multi ? (
           <>
             <button
               type="button"
               onClick={prev}
-              className="absolute left-3 top-1/2 -translate-y-1/2 rounded-full border border-forest/15 bg-surface/95 p-2 text-forest shadow-sm transition hover:bg-paper"
-              aria-label="Previous screenshot"
+              className="absolute left-2 top-1/2 -translate-y-1/2 rounded-full border border-forest/15 bg-surface/95 p-2 text-forest shadow-sm transition hover:bg-paper sm:left-3"
+              aria-label="Previous screen"
             >
               <ChevronLeft size={18} />
             </button>
             <button
               type="button"
               onClick={next}
-              className="absolute right-3 top-1/2 -translate-y-1/2 rounded-full border border-forest/15 bg-surface/95 p-2 text-forest shadow-sm transition hover:bg-paper"
-              aria-label="Next screenshot"
+              className="absolute right-2 top-1/2 -translate-y-1/2 rounded-full border border-forest/15 bg-surface/95 p-2 text-forest shadow-sm transition hover:bg-paper sm:right-3"
+              aria-label="Next screen"
             >
               <ChevronRight size={18} />
             </button>
@@ -73,7 +73,7 @@ export function ScreenshotCarousel({
                 key={slides[i]}
                 type="button"
                 onClick={() => setIndex(i)}
-                aria-label={`Go to screenshot ${i + 1}`}
+                aria-label={`Go to screen ${i + 1}`}
                 className={`h-1.5 w-1.5 rounded-full transition ${
                   i === index ? 'bg-forest' : 'bg-forest/25 hover:bg-forest/40'
                 }`}

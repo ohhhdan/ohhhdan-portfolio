@@ -1,7 +1,7 @@
 import type { Project, ProjectLink } from '@/lib/cms/types';
 
 /** HTTPS-only: mixed content blocks http iframes on an https site. */
-export function isEmbeddablePlaybackUrl(href: string): boolean {
+function isEmbeddablePlaybackUrl(href: string): boolean {
   try {
     return new URL(href).protocol === 'https:';
   } catch {
@@ -9,7 +9,7 @@ export function isEmbeddablePlaybackUrl(href: string): boolean {
   }
 }
 
-export function youtubeEmbedUrl(href: string): string | null {
+function youtubeEmbedUrl(href: string): string | null {
   try {
     const url = new URL(href);
     if (url.hostname.includes('youtube.com')) {
@@ -27,7 +27,7 @@ export function youtubeEmbedUrl(href: string): string | null {
 }
 
 /** Articulate Review and similar hosts block iframe embedding. */
-export function isBlockedEmbedHost(href: string): boolean {
+function isBlockedEmbedHost(href: string): boolean {
   try {
     const url = new URL(href);
     if (url.hostname === '360.articulate.com') return true;
@@ -38,7 +38,7 @@ export function isBlockedEmbedHost(href: string): boolean {
   return false;
 }
 
-export function resolveEmbedUrl(href: string, kind?: ProjectLink['kind']): string | null {
+function resolveEmbedUrl(href: string, kind?: ProjectLink['kind']): string | null {
   const youtube = youtubeEmbedUrl(href);
   if (youtube) return youtube;
   if (kind === 'articulate' || isBlockedEmbedHost(href)) return null;
@@ -46,25 +46,16 @@ export function resolveEmbedUrl(href: string, kind?: ProjectLink['kind']): strin
   return null;
 }
 
-export function canEmbedProjectLink(link: ProjectLink): boolean {
+function canEmbedProjectLink(link: ProjectLink): boolean {
   if (link.kind === 'articulate' || isBlockedEmbedHost(link.href)) return false;
   if (link.embedOnSite) return resolveEmbedUrl(link.href, link.kind) !== null;
   if (link.kind === 'video') return youtubeEmbedUrl(link.href) !== null;
   return false;
 }
 
-export function getEmbedUrlForLink(link: ProjectLink): string | null {
+function getEmbedUrlForLink(link: ProjectLink): string | null {
   if (!canEmbedProjectLink(link)) return null;
   return resolveEmbedUrl(link.href, link.kind);
-}
-
-export function getEmbeddableLinks(links: ProjectLink[]): ProjectLink[] {
-  return links.filter(canEmbedProjectLink);
-}
-
-export function getPrimaryExternalLink(project: Project): ProjectLink | null {
-  const links = project.links ?? [];
-  return getEmbeddableLinks(links)[0] ?? links[0] ?? null;
 }
 
 export interface ProjectSample {

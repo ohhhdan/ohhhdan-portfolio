@@ -11,9 +11,17 @@
   {
     "id": "t2",
     "sortOrder": 1,
-    "name": "Shipping courses built with AI",
+    "name": "Beyond Clicks: Designing Simulations to Build Real-World Skills",
     "event": "CEdMA Austin",
     "year": "2026",
     "description": "Hands-on workshop on AI-assisted course production."
+  },
+  {
+    "sortOrder": 0,
+    "name": "Build Your Fluency: Every AI Term You Keep Hearing, Explained in CE Terms",
+    "event": "Gainsight's Customer Education summer series",
+    "year": "2026",
+    "description": "Every Customer Education team is talking about AI tools. Far fewer can explain what they actually do. MCPs. Agents. APIs. Vibe coding.\n\nYou've nodded along in enough meetings to know these terms matter. But when someone asks you to connect them to your academy, your learners, or your day-to-day workflow, most people go quiet. That's the gap Session 2 of our Customer Education summer series is designed to close.\n\nWe're breaking down every major AI tool type in plain CE language and showing how they can benefit your work today. No theory. No fluff.  Just concrete examples, real use cases, and a tool map you can layer directly onto your workflows.",
+    "id": "1ee0c4b2-603b-48d0-a81f-51e004dbdfcf"
   }
 ]

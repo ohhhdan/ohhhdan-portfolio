@@ -2,6 +2,7 @@ import type { Metadata } from 'next';
 import Link from 'next/link';
 import { ArrowLeft } from 'lucide-react';
 import { getCollection } from '@/lib/cms/db';
+import { getEarlierProjects, getFeaturedProjects } from '@/lib/cms/projects';
 import type { Project } from '@/lib/cms/types';
 import { PortfolioGrid } from '@/components/site/PortfolioGrid';
 
@@ -18,14 +19,10 @@ export const metadata: Metadata = {
   },
 };
 
-function bySort(a: Project, b: Project) {
-  return (a.sortOrder ?? 0) - (b.sortOrder ?? 0);
-}
-
 export default function WorkPage() {
   const projects = getCollection<Project>('projects');
-  const featured = projects.filter((p) => p.featured).sort(bySort);
-  const earlier = projects.filter((p) => !p.featured).sort(bySort);
+  const featured = getFeaturedProjects(projects);
+  const earlier = getEarlierProjects(projects);
 
   return (
     <div className="bg-paper pb-16 sm:pb-20">

@@ -2,15 +2,12 @@
   "name": "Dan Winter",
   "tagline": "",
   "headline": "Learning experience design leader",
-  "summary": "Learning experience design leader with fifteen years in customer education. I focus on scenario-based learning, simulations built into courses, shared design standards, and using AI to speed up production. I lead learning experience and digital design at Okta. CEdMA Pinnacle Award for Innovation, 2025.",
-  "heroIntro": "",
+  "summary": "Learning experience design leader with fifteen years in customer education. I focus on scenario-based learning, simulations built into courses, shared design standards, and using AI to speed up production.",
   "location": "Seattle, WA",
   "email": "daniel.c.winter@live.com",
-  "rolesLine": "Learning experience design · Customer education · Learning strategy",
+  "rolesLine": "Learning experience design · Customer education · Design strategy",
   "bioParagraphs": [
-    "I'm Dan, and I make hard things learnable. For fifteen years I've helped people get confident with complex software, at startups, global enterprises, and everywhere in between.",
-    "I design practice that feels like the real job: simulations people run right inside the course, scenarios built on real incidents, and design systems that keep a whole catalog consistent. Lately I've been using AI to build custom interactions that used to be too expensive to make, and that work won CEdMA's first Pinnacle Award for Innovation.",
+    "I'm Dan. I build meaningful learning experiences that matter, designed with intention and to meet learners where they're at.",
     "I lead with curiosity and a sense of humor, and I'm at my best guiding a team through the messy middle of something new. If you need someone who can set the direction and still get hands-on with the build, let's talk."
-  ],
-  "heroImageUrl": ""
+  ]
 }

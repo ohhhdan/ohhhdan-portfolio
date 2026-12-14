@@ -2,21 +2,20 @@ import { NextRequest, NextResponse } from 'next/server';
 import { randomUUID } from 'crypto';
 import { requireAdmin } from '@/lib/auth';
 import { getCollection, tryWriteCollection } from '@/lib/cms/db';
-import { COLLECTIONS } from '@/lib/cms/fields';
-
-const VALID = new Set(COLLECTIONS);
+import { normalizeProjectFields } from '@/lib/cms/projects';
+import { isValidCollection } from '@/lib/cms/validate-collection';
 
 type Item = { id: string; sortOrder: number } & Record<string, unknown>;
 
 export async function GET(
   request: NextRequest,
-  { params }: { params: Promise<{ collection: string }> }
+  { params }: { params: Promise<{ collection: string }> },
 ) {
   const deny = await requireAdmin(request);
   if (deny) return deny;
 
   const { collection } = await params;
-  if (!VALID.has(collection)) {
+  if (!isValidCollection(collection)) {
     return NextResponse.json({ error: 'Invalid collection' }, { status: 400 });
   }
 
@@ -25,13 +24,13 @@ export async function GET(
 
 export async function POST(
   request: NextRequest,
-  { params }: { params: Promise<{ collection: string }> }
+  { params }: { params: Promise<{ collection: string }> },
 ) {
   const deny = await requireAdmin(request);
   if (deny) return deny;
 
   const { collection } = await params;
-  if (!VALID.has(collection)) {
+  if (!isValidCollection(collection)) {
     return NextResponse.json({ error: 'Invalid collection' }, { status: 400 });
   }
 
@@ -46,16 +45,7 @@ export async function POST(
   };
 
   if (collection === 'projects') {
-    if (!newItem.links || !Array.isArray(newItem.links)) {
-      newItem.links = [];
-    }
-    if (newItem.scormPackageId === undefined) {
-      newItem.scormPackageId = null;
-    }
-    const sid = newItem.scormPackageId;
-    if (typeof sid === 'string' && sid.trim() === '') {
-      newItem.scormPackageId = null;
-    }
+    normalizeProjectFields(newItem);
   }
 
   const w = tryWriteCollection(collection, [...items, newItem]);

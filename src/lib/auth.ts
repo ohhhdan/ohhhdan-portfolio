@@ -1,8 +1,9 @@
 import { NextRequest, NextResponse } from 'next/server';
 import { jwtVerify } from 'jose';
 import { readCmsSecretRaw } from './admin-env-read';
+import { CMS_COOKIE } from './cms-session';
 
-export const CMS_COOKIE = 'cms_session';
+export { CMS_COOKIE };
 
 function secretKey() {
   const s = readCmsSecretRaw();

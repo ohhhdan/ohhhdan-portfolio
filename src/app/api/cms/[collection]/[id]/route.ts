@@ -1,20 +1,20 @@
 import { NextRequest, NextResponse } from 'next/server';
 import { requireAdmin } from '@/lib/auth';
 import { getCollection, tryWriteCollection } from '@/lib/cms/db';
-import { COLLECTIONS } from '@/lib/cms/fields';
+import { normalizeProjectFields } from '@/lib/cms/projects';
+import { isValidCollection } from '@/lib/cms/validate-collection';
 
-const VALID = new Set(COLLECTIONS);
 type Item = { id: string; sortOrder: number } & Record<string, unknown>;
 
 export async function PUT(
   request: NextRequest,
-  { params }: { params: Promise<{ collection: string; id: string }> }
+  { params }: { params: Promise<{ collection: string; id: string }> },
 ) {
   const deny = await requireAdmin(request);
   if (deny) return deny;
 
   const { collection, id } = await params;
-  if (!VALID.has(collection)) {
+  if (!isValidCollection(collection)) {
     return NextResponse.json({ error: 'Invalid collection' }, { status: 400 });
   }
 
@@ -35,10 +35,7 @@ export async function PUT(
     if (!Array.isArray(updated.links)) {
       updated.links = (items[index].links as unknown[]) ?? [];
     }
-    const sid = updated.scormPackageId;
-    if (typeof sid === 'string' && sid.trim() === '') {
-      updated.scormPackageId = null;
-    }
+    normalizeProjectFields(updated);
   }
 
   items[index] = updated;
@@ -51,13 +48,13 @@ export async function PUT(
 
 export async function DELETE(
   request: NextRequest,
-  { params }: { params: Promise<{ collection: string; id: string }> }
+  { params }: { params: Promise<{ collection: string; id: string }> },
 ) {
   const deny = await requireAdmin(request);
   if (deny) return deny;
 
   const { collection, id } = await params;
-  if (!VALID.has(collection)) {
+  if (!isValidCollection(collection)) {
     return NextResponse.json({ error: 'Invalid collection' }, { status: 400 });
   }
 

@@ -1,7 +1,7 @@
 import type { Metadata } from 'next';
 import Link from 'next/link';
 import { notFound } from 'next/navigation';
-import { ArrowLeft, ArrowRight } from 'lucide-react';
+import { ArrowLeft } from 'lucide-react';
 import { getCollection } from '@/lib/cms/db';
 import type { Project, ProjectDecision } from '@/lib/cms/types';
 import { scormPackageExists } from '@/lib/scorm/package-root';
@@ -58,69 +58,58 @@ function StripItem({ label, value }: { label: string; value?: string }) {
   );
 }
 
-function Figure({ src, alt, caption }: { src: string; alt: string; caption?: string }) {
-  return (
-    <figure>
-      <div className="overflow-hidden rounded-xl border border-forest/10 bg-surface shadow-sm">
-        {/* eslint-disable-next-line @next/next/no-img-element */}
-        <img src={src} alt={alt} className="w-full object-cover object-top" />
-      </div>
-      {caption?.trim() ? <figcaption className="mt-2 text-sm text-ink-muted">{caption}</figcaption> : null}
-    </figure>
-  );
-}
-
 function Decision({ decision, index }: { decision: ProjectDecision; index: number }) {
-  const hasImage = Boolean(decision.image?.trim());
   return (
-    <li className={hasImage ? 'grid gap-6 sm:grid-cols-2 sm:items-center' : 'mx-auto max-w-3xl'}>
-      <div className={hasImage && index % 2 === 1 ? 'sm:order-2' : ''}>
-        <p className="font-heading text-sm font-bold uppercase tracking-[0.16em] text-teal">
-          {String(index + 1).padStart(2, '0')}
-        </p>
-        {decision.title.trim() ? (
-          <h3 className="mt-1 text-lg font-semibold text-forest">{decision.title}</h3>
-        ) : null}
-        {decision.body.trim() ? <p className="mt-2 leading-relaxed text-ink">{decision.body}</p> : null}
-      </div>
-      {hasImage ? (
-        <Figure src={decision.image!} alt={decision.title} caption={decision.caption} />
+    <li className="mx-auto max-w-3xl">
+      <p className="font-heading text-sm font-bold uppercase tracking-[0.16em] text-teal">
+        {String(index + 1).padStart(2, '0')}
+      </p>
+      {decision.title.trim() ? (
+        <h3 className="mt-1 text-lg font-semibold text-forest">{decision.title}</h3>
       ) : null}
+      {decision.body.trim() ? <p className="mt-2 leading-relaxed text-ink">{decision.body}</p> : null}
     </li>
   );
 }
 
-function nextProject(projects: Project[], current: Project): Project | undefined {
-  const peers = projects
-    .filter((p) => Boolean(p.featured) === Boolean(current.featured))
-    .sort((a, b) => (a.sortOrder ?? 0) - (b.sortOrder ?? 0));
-  if (peers.length < 2) return undefined;
-  const i = peers.findIndex((p) => p.slug === current.slug);
-  return peers[(i + 1) % peers.length];
-}
-
 export default async function WorkProjectPage({ params }: PageProps) {
   const { slug } = await params;
-  const projects = getCollection<Project>('projects');
-  const project = projects.find((p) => p.slug === slug);
+  const project = getCollection<Project>('projects').find((p) => p.slug === slug);
   if (!project) notFound();
 
   const hasLocalScorm = Boolean(project.scormPackageId && scormPackageExists(project.scormPackageId));
   const pageUrl = `${SITE_URL}/work/${project.slug}`;
-  const screenshots = (project.screenshots ?? []).filter((s) => s.trim());
+  // Preview carousel uses screenshots in the order defined in data/projects.json.
+  const previewImages = (project.screenshots ?? []).map((s) => s.trim()).filter(Boolean);
   const tools = (project.technologies ?? []).filter((t) => t.trim());
   const approach = (project.approach ?? []).filter((a) => a.trim());
   const results = (project.results ?? []).filter((r) => r.trim());
   const authored = (project.decisions ?? []).filter((d) => d.title?.trim() || d.body?.trim());
-  const decisions: ProjectDecision[] = authored.length
-    ? authored.map((d) => ({ ...d, title: d.title ?? '', body: d.body ?? '' }))
-    : approach.map((a) => ({ title: '', body: a }));
+  const decisions: ProjectDecision[] = authored.map((d) => ({
+    ...d,
+    title: d.title ?? '',
+    body: d.body ?? '',
+  }));
+  const titledDecisions = decisions.filter((d) => d.title.trim());
+  // Prefer titled decisions as "Key decisions". Approach bullets (and untitled decision bodies)
+  // never get that label — they render under "Approach".
+  const approachItems =
+    titledDecisions.length === 0
+      ? decisions.length
+        ? decisions
+        : approach.map((a) => ({ title: '', body: a }))
+      : [];
+  const processItems = titledDecisions.length ? titledDecisions : approachItems;
+  const processHeading = titledDecisions.length
+    ? 'Key decisions'
+    : approachItems.length
+      ? 'Approach'
+      : '';
+  const showApproachSection = titledDecisions.length > 0 && approach.length > 0;
   const video = project.walkthroughVideo?.trim();
-  const heroImage = video ? undefined : screenshots[0];
-  const galleryImages = video ? screenshots : screenshots.slice(1);
   const impact = project.impact?.trim() || results[0];
   const challenge = [project.context, project.problem].filter((s) => s?.trim());
-  const next = nextProject(projects, project);
+  const goal = project.goal?.trim();
 
   const creativeWorkLd = {
     '@context': 'https://schema.org',
@@ -145,7 +134,7 @@ export default async function WorkProjectPage({ params }: PageProps) {
       />
 
       <header className="hero-mesh border-b border-forest/10 px-4 pb-10 pt-8 sm:px-6 sm:pb-14">
-        <div className="mx-auto max-w-5xl">
+        <div className="mx-auto max-w-3xl">
           <Link
             href="/work"
             className="inline-flex items-center gap-1 text-sm font-medium text-forest/80 transition hover:text-forest"
@@ -161,52 +150,50 @@ export default async function WorkProjectPage({ params }: PageProps) {
               </span>
             ) : null}
           </div>
-          <h1 className="mt-2 max-w-3xl font-heading text-4xl font-bold uppercase tracking-[0.03em] text-forest sm:text-5xl">
+          <h1 className="mt-2 font-heading text-4xl font-bold uppercase tracking-[0.03em] text-forest sm:text-5xl">
             {project.title}
           </h1>
-          <p className="mt-4 max-w-2xl text-lg leading-relaxed text-ink-muted sm:text-xl">
-            {project.goal?.trim() || project.summary}
-          </p>
+          <p className="mt-4 text-lg leading-relaxed text-ink-muted sm:text-xl">{project.summary}</p>
 
-          <div className="mt-8 grid gap-5 sm:grid-cols-3">
-            <StripItem label="Role" value={project.roleLine} />
-            <StripItem label="Timeline" value={project.period} />
+          <div className="mt-8 grid gap-5 sm:grid-cols-2">
             <StripItem label="Impact" value={impact} />
+            <StripItem label="Built with" value={tools.join(', ')} />
           </div>
 
-          <div className="mt-8">
+          <div className="mt-8 flex flex-wrap items-center gap-3">
             <ViewSampleButton project={project} hasLocalScorm={hasLocalScorm} variant="primary" />
           </div>
         </div>
       </header>
 
       <div className="px-4 sm:px-6">
-        <div className="mx-auto max-w-5xl pt-10 sm:pt-12">
-          {video ? (
+        {video ? (
+          <div className="mx-auto max-w-3xl pt-10 sm:pt-12">
             <figure>
-              <video
-                controls
-                playsInline
-                preload="metadata"
-                poster={screenshots[0]}
-                className="w-full rounded-xl border border-forest/10 bg-ink shadow-md"
-              >
-                <source src={video} />
-                {project.walkthroughCaptions?.trim() ? (
-                  <track kind="captions" src={project.walkthroughCaptions} srcLang="en" label="English" default />
-                ) : null}
-              </video>
+              <div className="aspect-video overflow-hidden rounded-xl border border-forest/10 bg-ink shadow-sm">
+                <video
+                  controls
+                  playsInline
+                  preload="metadata"
+                  poster={previewImages[0]}
+                  className="h-full w-full object-contain"
+                >
+                  <source src={video} />
+                  {project.walkthroughCaptions?.trim() ? (
+                    <track kind="captions" src={project.walkthroughCaptions} srcLang="en" label="English" default />
+                  ) : null}
+                </video>
+              </div>
               <figcaption className="mt-2 text-sm text-ink-muted">Walkthrough</figcaption>
             </figure>
-          ) : heroImage ? (
-            <Figure src={heroImage} alt={`${project.title}, main screen`} />
-          ) : null}
-        </div>
+          </div>
+        ) : null}
 
         <div className="mx-auto max-w-3xl">
-          {project.briefQuote?.trim() || challenge.length ? (
+          {goal || project.briefQuote?.trim() || challenge.length ? (
             <section className="mt-14">
               <SectionHeading>The brief</SectionHeading>
+              {goal ? <p className="mt-5 leading-relaxed text-ink">{goal}</p> : null}
               {project.briefQuote?.trim() ? (
                 <blockquote className="mt-5 border-l-4 border-mustard pl-5">
                   <p className="font-heading text-2xl leading-snug text-forest sm:text-3xl">
@@ -224,41 +211,13 @@ export default async function WorkProjectPage({ params }: PageProps) {
               ))}
             </section>
           ) : null}
-        </div>
 
-        {decisions.length ? (
-          <section className="mx-auto mt-14 max-w-5xl">
-            <div className="mx-auto max-w-3xl">
-              <SectionHeading>Key decisions</SectionHeading>
-            </div>
-            <ol
-              className={`mt-6 space-y-12 ${decisions.some((d) => d.image?.trim()) ? '' : 'mx-auto max-w-3xl'}`}
-            >
-              {decisions.map((d, i) => (
-                <Decision key={`${i}-${d.title || d.body.slice(0, 40)}`} decision={d} index={i} />
-              ))}
-            </ol>
-          </section>
-        ) : null}
-
-        {galleryImages.length ? (
-          <section className="mx-auto mt-14 max-w-5xl">
-            <div className="mx-auto max-w-3xl">
-              <SectionHeading>More screens</SectionHeading>
-            </div>
-            <div className="mt-6">
-              <ScreenshotCarousel images={galleryImages} title={project.title} />
-            </div>
-          </section>
-        ) : null}
-
-        <div className="mx-auto max-w-3xl">
-          {results.length ? (
-            <section className="mt-14 rounded-2xl bg-forest px-6 py-8 text-white sm:px-8">
-              <h2 className="font-heading text-2xl font-bold uppercase tracking-[0.04em] sm:text-3xl">Results</h2>
+          {showApproachSection ? (
+            <section className="mt-14">
+              <SectionHeading>Approach</SectionHeading>
               <ul className="mt-5 space-y-3">
-                {results.map((item) => (
-                  <li key={item} className="flex gap-3 leading-relaxed text-white/90">
+                {approach.map((item) => (
+                  <li key={item} className="flex gap-3 leading-relaxed text-ink">
                     <span aria-hidden className="mt-2.5 h-1.5 w-1.5 shrink-0 rounded-full bg-mint" />
                     {item}
                   </li>
@@ -266,26 +225,27 @@ export default async function WorkProjectPage({ params }: PageProps) {
               </ul>
             </section>
           ) : null}
-
-          {tools.length ? (
-            <p className="mt-8 text-sm text-ink-muted">
-              <span className="font-semibold text-forest">Built with</span> {tools.join(', ')}
-            </p>
-          ) : null}
-
-          <div className="mt-10 flex flex-wrap items-center justify-between gap-4 border-t border-forest/10 pt-8">
-            <ViewSampleButton project={project} hasLocalScorm={hasLocalScorm} variant="primary" />
-            {next ? (
-              <Link
-                href={`/work/${next.slug}`}
-                className="group ml-auto inline-flex items-center gap-2 text-sm font-semibold text-forest transition hover:text-pine-700"
-              >
-                <span className="text-ink-muted">Next:</span> {next.title}
-                <ArrowRight size={16} className="transition group-hover:translate-x-0.5" />
-              </Link>
-            ) : null}
-          </div>
         </div>
+
+        {processItems.length && processHeading ? (
+          <section className="mx-auto mt-14 max-w-3xl">
+            <SectionHeading>{processHeading}</SectionHeading>
+            <ol className="mt-6 space-y-10">
+              {processItems.map((d, i) => (
+                <Decision key={`${i}-${d.title || d.body.slice(0, 40)}`} decision={d} index={i} />
+              ))}
+            </ol>
+          </section>
+        ) : null}
+
+        {!video && previewImages.length ? (
+          <section className="mx-auto mt-14 max-w-3xl">
+            <SectionHeading>Preview</SectionHeading>
+            <div className="mt-6">
+              <ScreenshotCarousel images={previewImages} title={project.title} />
+            </div>
+          </section>
+        ) : null}
       </div>
     </article>
   );

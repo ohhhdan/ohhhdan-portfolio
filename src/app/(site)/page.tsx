@@ -3,6 +3,7 @@ import { Hero } from '@/components/site/Hero';
 import { ContactForm } from '@/components/site/ContactForm';
 import { PortfolioGrid } from '@/components/site/PortfolioGrid';
 import { getCollection, getSingleton } from '@/lib/cms/db';
+import { getFeaturedProjects } from '@/lib/cms/projects';
 import type { Profile, Project } from '@/lib/cms/types';
 
 export default function HomePage() {
@@ -15,9 +16,7 @@ export default function HomePage() {
     );
   }
 
-  const featured = getCollection<Project>('projects')
-    .filter((project) => project.featured)
-    .sort((a, b) => (a.sortOrder ?? 0) - (b.sortOrder ?? 0));
+  const featured = getFeaturedProjects(getCollection<Project>('projects'));
 
   return (
     <>

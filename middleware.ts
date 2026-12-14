@@ -2,8 +2,7 @@ import { NextResponse } from 'next/server';
 import type { NextRequest } from 'next/server';
 import { jwtVerify } from 'jose';
 import { readCmsSecretRaw } from '@/lib/admin-env-read';
-
-const COOKIE = 'cms_session';
+import { CMS_COOKIE } from '@/lib/cms-session';
 
 function getSecret() {
   const s = readCmsSecretRaw();
@@ -64,7 +63,7 @@ export async function middleware(request: NextRequest) {
 
   if (pathname.startsWith('/admin') && !pathname.startsWith('/admin/login')) {
     const secret = getSecret();
-    const token = request.cookies.get(COOKIE)?.value;
+    const token = request.cookies.get(CMS_COOKIE)?.value;
     if (!secret || !token) {
       return NextResponse.redirect(new URL('/admin/login', request.url));
     }
@@ -72,7 +71,7 @@ export async function middleware(request: NextRequest) {
       await jwtVerify(token, secret);
     } catch {
       const res = NextResponse.redirect(new URL('/admin/login', request.url));
-      res.cookies.delete(COOKIE);
+      res.cookies.delete(CMS_COOKIE);
       return res;
     }
   }

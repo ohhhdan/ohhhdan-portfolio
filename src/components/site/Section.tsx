@@ -1,5 +1,3 @@
-import { Reveal } from './Reveal';
-
 export function Section({
   id,
   eyebrow,
@@ -26,15 +24,14 @@ export function Section({
       className={`scroll-mt-24 px-4 py-8 sm:px-6 sm:py-10 ${centered ? 'text-center' : ''} ${className}`}
     >
       <div className="mx-auto max-w-5xl">
-        <Reveal>
-          <div
-            className={`flex flex-wrap items-end gap-4 ${centered ? 'justify-center' : 'justify-between'}`}
-          >
+        <div
+          className={`flex flex-wrap items-end gap-4 ${centered ? 'justify-center' : 'justify-between'}`}
+        >
           <header
             className={
               centered
                 ? 'mx-auto max-w-2xl'
-                : 'border-l-4 border-mint pl-4 sm:pl-5 text-left'
+                : 'border-l-4 border-mint pl-4 text-left sm:pl-5'
             }
           >
             {centered ? (
@@ -44,18 +41,21 @@ export function Section({
               />
             ) : null}
             {eyebrow ? (
-              <p className="font-heading text-xs font-bold uppercase tracking-[0.22em] text-forest/80">{eyebrow}</p>
+              <p className="font-heading text-xs font-bold uppercase tracking-[0.22em] text-forest/80">
+                {eyebrow}
+              </p>
             ) : null}
-            <h2 className={`font-heading text-2xl font-bold uppercase tracking-[0.04em] text-forest sm:text-3xl ${eyebrow ? 'mt-2' : ''}`}>
+            <h2
+              className={`font-heading text-2xl font-bold uppercase tracking-[0.04em] text-forest sm:text-3xl ${
+                eyebrow ? 'mt-2' : ''
+              }`}
+            >
               {title}
             </h2>
           </header>
           {action}
-          </div>
-        </Reveal>
-        <Reveal delayMs={90} className={`mt-6 ${centered ? 'mx-auto max-w-3xl' : ''}`}>
-          {children}
-        </Reveal>
+        </div>
+        <div className={`mt-6 ${centered ? 'mx-auto max-w-3xl' : ''}`}>{children}</div>
       </div>
     </section>
   );
