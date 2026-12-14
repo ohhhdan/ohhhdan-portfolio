@@ -8,16 +8,32 @@
     "description": "In the award’s first year, for embedding simulations inside courses. Okta’s first CEdMA recognition since 2017."
   },
   {
-    "id": "a3",
+    "id": "a-okta-collab",
     "sortOrder": 1,
-    "name": "Internal awards",
+    "name": "Collaboration Award",
+    "org": "Okta Global Customer Acceleration & Support",
+    "year": "2024",
+    "description": "Peer-nominated for helping others resolve issues and meet customer needs."
+  },
+  {
+    "id": "a-okta-drive",
+    "sortOrder": 2,
+    "name": "Drive What’s Next Award",
+    "org": "Okta Global Customer Acceleration & Support",
+    "year": "2025",
+    "description": "Peer-nominated for going above and beyond for customers and teammates."
+  },
+  {
+    "id": "a-okta-founder",
+    "sortOrder": 3,
+    "name": "Founder’s Award nomination",
     "org": "Okta",
     "year": "2026",
-    "description": "Recognized for bringing AI into customer education, cross-team collaboration, and customer-first work."
+    "description": "Nominated for setting a new Parta content and design standard for enablement."
   },
   {
     "id": "a6",
-    "sortOrder": 2,
+    "sortOrder": 4,
     "name": "One to Watch",
     "org": "ATD",
     "year": "2015",

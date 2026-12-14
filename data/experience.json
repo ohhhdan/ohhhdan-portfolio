@@ -5,8 +5,10 @@
     "title": "Manager, Learning Experience and Digital Design",
     "company": "Okta",
     "period": "July 2023 to present",
-    "description": "",
-    "highlights": [],
+    "description": "Lead Okta's Customer Acceleration learning experience and digital design team, responsible for creating meaningful, branded experiences for all customer-facing properties that build trust and guide users.",
+    "highlights": [
+      "CEdMA Pinnacle Award Winner for Innovation (2025)"
+    ],
     "roles": [
       {
         "title": "Manager, Learning Experience and Digital Design",
@@ -25,6 +27,8 @@
         "description": "Led scenario-based course and simulation design for Customer Acceleration and set its design standard.",
         "highlights": [
           "Won the inaugural CEdMA Pinnacle Award for Innovation for in-course simulations, Okta’s first CEdMA recognition since 2017.",
+          "Peer-nominated Drive What’s Next Award from Global Customer Acceleration & Support (Q1 FY26) for going above and beyond for customers and teammates.",
+          "Nominated for Okta’s Founder’s Award for setting a new Parta content and design standard for enablement.",
           "Raised average courses taken per learner from 2.2 to 8+ a year across 1,500+ learners by embedding simulations in courses, without a matching increase in cost.",
           "Created a reusable Parta block library that gives every new course a consistent design foundation.",
           "Aligned Customer Acceleration’s learning platform, site, communities, and support content to a single design standard.",
@@ -39,12 +43,14 @@
         "period": "July 2023 to July 2025",
         "description": "Established catalog analytics and governance and expanded the certification portfolio.",
         "highlights": [
+          "Peer-nominated Collaboration Award from Global Customer Acceleration & Support (FY25) for helping others resolve issues and meet customer needs.",
           "Built Okta’s first feedback loop linking learner feedback and video analytics to catalog decisions, and retired 247+ low-usage courses.",
           "Launched 10+ certification courses in 13 months.",
           "Introduced AI into the team’s course production workflow, cutting two weeks from time to production."
         ]
       }
-    ]
+    ],
+    "roleProgression": "Staff LXD (2025-2026)  ·  Senior Curriculum Developer (2023-2025)"
   },
   {
     "id": "e3",
