@@ -11,11 +11,19 @@ export const COLLECTION_FIELDS: Record<string, FieldDef[]> = {
     {
       type: 'text',
       key: 'roleProgression',
-      label: 'Role progression (optional)',
+      label: 'Role progression (optional, only if you are not using nested Roles below)',
       placeholder: 'Staff LXD (2025 to 2026) · Senior Curriculum Developer (2023 to 2025)',
     },
-    { type: 'textarea', key: 'description', label: 'Description' },
-    { type: 'string-array', key: 'highlights', label: 'Highlights' },
+    {
+      type: 'textarea',
+      key: 'description',
+      label: 'Company overview (optional if nested Roles are filled in)',
+    },
+    {
+      type: 'string-array',
+      key: 'highlights',
+      label: 'Company-level highlights (optional if nested Roles have their own)',
+    },
     { type: 'text', key: 'presentationLabel', label: 'Media link label', placeholder: 'Watch presentation' },
     { type: 'text', key: 'presentationUrl', label: 'Media URL', placeholder: 'https://…' },
   ],

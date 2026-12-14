@@ -3,6 +3,7 @@
 import { useState } from 'react';
 import type { FieldDef } from '@/lib/cms/fields';
 import StringArrayInput from './StringArrayInput';
+import { ExperienceRolesEditor, type RoleDraft } from './ExperienceRolesEditor';
 
 type Item = Record<string, unknown>;
 
@@ -32,6 +33,7 @@ export default function ItemForm({ collection, fields, initial, onSave, onCancel
         empty.skills = [];
       } else if (collection === 'experience') {
         empty.highlights = [];
+        empty.roles = [];
       }
       return empty;
     }
@@ -40,6 +42,9 @@ export default function ItemForm({ collection, fields, initial, onSave, onCancel
       if (!base.links) base.links = [];
       base._linksJson = JSON.stringify(base.links ?? [], null, 2);
       if (base.scormPackageId == null) base.scormPackageId = '';
+    }
+    if (collection === 'experience' && !Array.isArray(base.roles)) {
+      base.roles = [];
     }
     return base;
   });
@@ -137,6 +142,13 @@ export default function ItemForm({ collection, fields, initial, onSave, onCancel
             className="mt-1 w-full rounded-lg border border-pine-200 px-3 py-2 font-mono text-xs outline-none focus:ring-2 focus:ring-pine-300"
           />
         </div>
+      ) : null}
+
+      {collection === 'experience' ? (
+        <ExperienceRolesEditor
+          roles={(data.roles as RoleDraft[]) ?? []}
+          onChange={(roles) => setField('roles', roles)}
+        />
       ) : null}
 
       {err ? <p className="text-sm text-red-600">{err}</p> : null}
