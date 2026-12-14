@@ -1,21 +1,16 @@
-import { HeartHandshake, Mic, Trophy, Users } from 'lucide-react';
-import type { AwardItem, EngagementItem, TalkItem } from '@/lib/cms/types';
+import { Mic, Trophy } from 'lucide-react';
+import type { AwardItem, TalkItem } from '@/lib/cms/types';
 import { Section } from './Section';
 
 export function AwardsBlock({
   awards,
   talks,
-  engagements,
 }: {
   awards: AwardItem[];
   talks: TalkItem[];
-  engagements: EngagementItem[];
 }) {
-  const members = engagements.filter((g) => g.role.toLowerCase() !== 'volunteer');
-  const volunteers = engagements.filter((g) => g.role.toLowerCase() === 'volunteer');
-
   return (
-    <Section id="awards" eyebrow="Recognition" title="Awards, talks, and memberships">
+    <Section id="awards" eyebrow="Recognition" title="Awards and talks">
       <div className="grid gap-10 lg:grid-cols-2">
         <div className="rounded-2xl border border-forest/10 bg-surface p-6 shadow-sm">
           <h3 className="flex items-center gap-2 font-heading text-sm font-bold uppercase tracking-wide text-forest">
@@ -65,39 +60,6 @@ export function AwardsBlock({
           </ul>
         </div>
       </div>
-      {members.length ? (
-        <div className="mt-10 rounded-2xl border border-forest/10 bg-surface p-6 shadow-sm">
-          <h3 className="flex items-center gap-2 font-heading text-sm font-bold uppercase tracking-wide text-forest">
-            <Users size={20} className="text-mint" strokeWidth={2} /> Memberships
-          </h3>
-          <ul className="mt-4 grid gap-4 sm:grid-cols-2">
-            {members.map((g) => (
-              <li key={g.id}>
-                <p className="font-semibold text-ink">{g.name}</p>
-                <p className="text-sm text-pine-700">
-                  {g.role}
-                  {g.description ? ` · ${g.description}` : ''}
-                </p>
-              </li>
-            ))}
-          </ul>
-        </div>
-      ) : null}
-      {volunteers.length ? (
-        <div className="mt-10 rounded-2xl border border-forest/10 bg-surface p-6 shadow-sm">
-          <h3 className="flex items-center gap-2 font-heading text-sm font-bold uppercase tracking-wide text-forest">
-            <HeartHandshake size={20} className="text-mint" strokeWidth={2} /> Volunteer
-          </h3>
-          <ul className="mt-4 grid gap-4 sm:grid-cols-2">
-            {volunteers.map((g) => (
-              <li key={g.id}>
-                <p className="font-semibold text-ink">{g.name}</p>
-                <p className="text-sm text-pine-700">{g.description || g.role}</p>
-              </li>
-            ))}
-          </ul>
-        </div>
-      ) : null}
     </Section>
   );
 }

@@ -3,7 +3,6 @@ import { getCollection, getSingleton } from '@/lib/cms/db';
 import type {
   AwardItem,
   EducationItem,
-  EngagementItem,
   ExperienceItem,
   Profile,
   SkillCategory,
@@ -48,7 +47,6 @@ export function buildResumePdf(): Promise<Buffer> {
   const education = getCollection<EducationItem>('education');
   const awards = getCollection<AwardItem>('awards');
   const talks = getCollection<TalkItem>('presentations');
-  const engagements = getCollection<EngagementItem>('engagements');
 
   const doc = new PDFDocument({
     size: 'LETTER',
@@ -109,7 +107,7 @@ export function buildResumePdf(): Promise<Buffer> {
   const cursor: Cursor = { page: 0, y: afterHeader };
   const start: Cursor = { page: cursor.page, y: cursor.y };
   const side: Cursor = { page: start.page, y: start.y };
-  drawSidebar(doc, side, skills, education, awards, talks, engagements);
+  drawSidebar(doc, side, skills, education, awards, talks);
 
   const main: Cursor = { page: start.page, y: start.y };
   sectionRule(doc, main, 'Experience', leftBox);
@@ -230,7 +228,6 @@ function drawSidebar(
   education: EducationItem[],
   awards: AwardItem[],
   talks: TalkItem[],
-  engagements: EngagementItem[],
 ) {
   if (skills.length) {
     sideHead(doc, cursor, 'Skills');
@@ -276,15 +273,6 @@ function drawSidebar(
       reserve(doc, cursor, [plain(talk.name), plain(when)], [8, 7.5]);
       write(doc, cursor, plain(talk.name), { font: 'Helvetica-Bold', size: 8, color: INK, gap: 1 }, rightBox);
       write(doc, cursor, plain(when), { font: 'Helvetica', size: 7.5, color: MUTED, gap: 4 }, rightBox);
-    }
-  }
-  if (engagements.length) {
-    sideHead(doc, cursor, 'Engagement');
-    for (const item of engagements) {
-      const meta = `${item.role}${item.description ? `, ${item.description}` : ''}`;
-      reserve(doc, cursor, [plain(item.name), plain(meta)], [8, 7.5]);
-      write(doc, cursor, plain(item.name), { font: 'Helvetica-Bold', size: 8, color: INK, gap: 1 }, rightBox);
-      write(doc, cursor, plain(meta), { font: 'Helvetica', size: 7.5, color: MUTED, gap: 4 }, rightBox);
     }
   }
 }
