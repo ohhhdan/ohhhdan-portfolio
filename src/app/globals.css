@@ -1,14 +1,25 @@
 @import "tailwindcss";
+/* ohhhdan design system (Material 3 tokens) */
+@import "./design-tokens.css";
 
 /* Brand: Deep Forest, Mint, Charcoal, Mustard, Teal */
-@theme {
+/* next/font supplies the two brand faces */
+:root {
+  --font-brand: var(--font-display), 'Arial Narrow', sans-serif;
+  --font-plain: var(--font-dm-sans), system-ui, sans-serif;
+}
+
+@theme inline {
   --font-sans: var(--font-dm-sans), ui-sans-serif, system-ui, sans-serif;
   --font-heading: var(--font-display), 'Arial Narrow', 'Helvetica Neue', sans-serif;
 
-  --color-paper: #f5f9f7;
-  --color-surface: #ffffff;
-  --color-ink: #2d2b2a;
-  --color-ink-muted: #5c5856;
+  --color-paper: var(--md-sys-color-surface);
+  --color-surface: var(--md-sys-color-surface-container-lowest);
+  --color-ink: var(--md-sys-color-on-surface);
+  --color-ink-muted: var(--md-sys-color-on-surface-variant);
+  --color-outline: var(--md-sys-color-outline);
+  --color-outline-variant: var(--md-sys-color-outline-variant);
+  --color-tertiary: var(--md-sys-color-tertiary);
 
   /* pine-* kept as forest scale for compatibility */
   --color-pine-50: #f0f7f3;
@@ -21,12 +32,26 @@
   --color-pine-700: #112f24;
   --color-pine-800: #0c211a;
   --color-pine-900: #071310;
+  --color-pine-950: #05100c;
 
-  --color-forest: #1b4a38;
-  --color-mint: #69bc92;
-  --color-mustard: #e69f00;
-  --color-crimson: #c1292e;
-  --color-teal: #2a9d8f;
+  --color-forest: var(--md-sys-color-primary);
+  --color-mint: var(--brand-mint);
+  --color-mint-soft: var(--md-sys-color-primary-fixed);
+  --color-mustard: var(--brand-mustard);
+  --color-crimson: var(--md-sys-color-error);
+  /* readable teal; raw brand teal is too light for small text */
+  --color-teal: var(--md-custom-color-info);
+}
+
+@layer base {
+  :focus-visible {
+    outline: 3px solid var(--md-sys-color-primary);
+    outline-offset: 2px;
+  }
+
+  .on-forest :focus-visible {
+    outline-color: var(--md-sys-color-primary-fixed);
+  }
 }
 
 html {
@@ -83,7 +108,7 @@ body {
     bottom: -2px;
     width: 100%;
     height: 2px;
-    background-color: var(--color-mustard);
+    background-color: var(--brand-mustard);
     transform: scaleX(0);
     transform-origin: left;
     transition: transform 0.35s cubic-bezier(0.22, 1, 0.36, 1);

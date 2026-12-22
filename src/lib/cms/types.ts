@@ -10,6 +10,13 @@ export interface Profile {
   bioParagraphs: string[];
 }
 
+export interface WorkPageSettings {
+  intro: string;
+  featuredHeading: string;
+  earlierHeading: string;
+  columns: 1 | 2;
+}
+
 export interface ExperienceRole {
   title: string;
   period: string;
@@ -113,6 +120,8 @@ export interface Project {
   client: string;
   period?: string;
   featured?: boolean;
+  /** When true, the card spans the full Portfolio grid width. */
+  wide?: boolean;
   engagementLabel?: string;
   portfolioGroup?: ProjectPortfolioGroup;
   summary: string;

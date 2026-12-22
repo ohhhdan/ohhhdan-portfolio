@@ -8,7 +8,7 @@ export function SkillsBlock({ categories }: { categories: SkillCategory[] }) {
         {categories.map((cat) => (
           <div
             key={cat.id}
-            className="h-full rounded-2xl border border-forest/10 bg-surface p-5 shadow-sm transition duration-300 hover:-translate-y-0.5 hover:border-mint/45 hover:shadow-lg motion-reduce:hover:translate-y-0"
+            className="h-full rounded-xl border border-outline-variant bg-surface p-5 shadow-sm transition duration-300 hover:-translate-y-0.5 hover:border-mint/45 hover:shadow-lg motion-reduce:hover:translate-y-0"
           >
             <h3 className="font-heading text-sm font-bold uppercase tracking-wide text-forest">{cat.name}</h3>
             <ul className="mt-4 flex flex-wrap gap-2">

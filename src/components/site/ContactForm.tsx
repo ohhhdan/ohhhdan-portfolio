@@ -5,7 +5,7 @@ import { ArrowUpRight, CheckCircle, AlertCircle } from 'lucide-react';
 import { Section } from './Section';
 
 const fieldClass =
-  'mt-2 w-full rounded-2xl bg-paper px-4 py-3 text-base text-ink outline-none ring-1 ring-forest/10 transition placeholder:text-ink-muted/45 focus:bg-surface focus:ring-2 focus:ring-forest/25';
+  'mt-1 w-full min-h-14 rounded border border-outline bg-surface px-4 py-3 text-base text-ink';
 
 export function ContactForm({ email, formEnabled = true }: { email: string; formEnabled?: boolean }) {
   const [status, setStatus] = useState<'idle' | 'sending' | 'ok' | 'err'>('idle');
@@ -65,19 +65,19 @@ export function ContactForm({ email, formEnabled = true }: { email: string; form
         ) : (
           <form onSubmit={handleSubmit} className="w-full space-y-5 text-left">
             <div>
-              <label htmlFor="name" className="text-xs font-medium uppercase tracking-[0.14em] text-ink-muted">
+              <label htmlFor="name" className="text-xs font-semibold text-ink-muted">
                 Name
               </label>
               <input id="name" name="name" required autoComplete="name" className={fieldClass} />
             </div>
             <div>
-              <label htmlFor="email" className="text-xs font-medium uppercase tracking-[0.14em] text-ink-muted">
+              <label htmlFor="email" className="text-xs font-semibold text-ink-muted">
                 Email
               </label>
               <input id="email" name="email" type="email" required autoComplete="email" className={fieldClass} />
             </div>
             <div>
-              <label htmlFor="message" className="text-xs font-medium uppercase tracking-[0.14em] text-ink-muted">
+              <label htmlFor="message" className="text-xs font-semibold text-ink-muted">
                 Message
               </label>
               <textarea id="message" name="message" required rows={5} className={`${fieldClass} resize-y`} />

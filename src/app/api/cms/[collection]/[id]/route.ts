@@ -38,12 +38,20 @@ export async function PUT(
     normalizeProjectFields(updated);
   }
 
-  items[index] = updated;
+  // Experience forms submit the full record, so replace it and drop fields the editor cleared.
+  items[index] =
+    collection === 'experience'
+      ? ({
+          ...body,
+          id,
+          sortOrder: typeof body.sortOrder === 'number' ? body.sortOrder : items[index].sortOrder,
+        } as Item)
+      : updated;
   const w = tryWriteCollection(collection, items);
   if (!w.ok) {
     return NextResponse.json({ error: w.error }, { status: 503 });
   }
-  return NextResponse.json(updated);
+  return NextResponse.json(items[index]);
 }
 
 export async function DELETE(

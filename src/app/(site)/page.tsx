@@ -37,7 +37,7 @@ export default function HomePage() {
           <div className="mx-auto mt-8 max-w-5xl">
             <Link
               href="/work"
-              className="text-sm font-semibold text-forest underline decoration-mint decoration-2 underline-offset-4 transition hover:text-mustard"
+              className="text-sm font-semibold text-forest underline decoration-mint decoration-2 underline-offset-4 transition hover:text-tertiary"
             >
               All projects
             </Link>

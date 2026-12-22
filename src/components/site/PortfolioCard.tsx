@@ -45,7 +45,7 @@ export function PortfolioCard({
 
   return (
     <>
-      <article className="group flex h-full flex-col overflow-hidden rounded-xl border border-forest/10 bg-surface transition hover:border-forest/25">
+      <article className="group flex h-full flex-col overflow-hidden rounded-xl border border-outline-variant bg-surface transition hover:border-outline">
         <Link href={href} className="block overflow-hidden border-b border-forest/5 bg-paper">
           <div className="aspect-[16/10] w-full">
             <CardVisual project={project} />
@@ -80,7 +80,7 @@ export function PortfolioCard({
             <div className="flex flex-wrap items-center gap-2">
               <Link
                 href={href}
-                className="inline-flex items-center justify-center rounded-full bg-forest px-4 py-2 text-sm font-semibold text-white transition hover:bg-pine-700"
+                className="inline-flex items-center justify-center rounded-full bg-forest px-4 py-2.5 text-sm font-semibold text-white transition hover:bg-pine-700"
               >
                 Case study
               </Link>
@@ -88,7 +88,7 @@ export function PortfolioCard({
                 <button
                   type="button"
                   onClick={openSample}
-                  className="inline-flex items-center justify-center gap-1.5 rounded-full border border-forest/20 bg-paper px-4 py-2 text-sm font-semibold text-forest transition hover:border-forest/40 hover:bg-white"
+                  className="inline-flex items-center justify-center gap-1.5 rounded-full border border-outline bg-surface px-4 py-2.5 text-sm font-semibold text-forest transition hover:border-forest/40 hover:bg-white"
                 >
                   {preferExternal ? (
                     <ExternalLink size={14} aria-hidden />

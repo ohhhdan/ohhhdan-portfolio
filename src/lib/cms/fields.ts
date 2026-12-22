@@ -2,12 +2,13 @@ export type FieldDef =
   | { type: 'text'; key: string; label: string; required?: boolean; placeholder?: string }
   | { type: 'textarea'; key: string; label: string; placeholder?: string }
   | { type: 'string-array'; key: string; label: string; placeholder?: string }
+  | { type: 'bullet-list'; key: string; label: string; placeholder?: string; hint?: string }
   | { type: 'boolean'; key: string; label: string; hint?: string };
 
 export const COLLECTION_FIELDS: Record<string, FieldDef[]> = {
   experience: [
     { type: 'text', key: 'title', label: 'Title', required: true },
-    { type: 'text', key: 'company', label: 'Company', required: true },
+    { type: 'text', key: 'company', label: 'Company' },
     { type: 'text', key: 'period', label: 'Period', required: true, placeholder: '2023 to present' },
     {
       type: 'text',
@@ -18,12 +19,14 @@ export const COLLECTION_FIELDS: Record<string, FieldDef[]> = {
     {
       type: 'textarea',
       key: 'description',
-      label: 'Company overview (optional if nested Roles are filled in)',
+      label: 'Description',
     },
     {
-      type: 'string-array',
+      type: 'bullet-list',
       key: 'highlights',
-      label: 'Company-level highlights (optional if nested Roles have their own)',
+      label: 'Highlights',
+      placeholder: 'Write a highlight',
+      hint: 'Edit a bullet in place. Use the arrows to change the order.',
     },
     { type: 'text', key: 'presentationLabel', label: 'Media link label', placeholder: 'Watch presentation' },
     { type: 'text', key: 'presentationUrl', label: 'Media URL', placeholder: 'https://…' },
@@ -42,6 +45,12 @@ export const COLLECTION_FIELDS: Record<string, FieldDef[]> = {
       type: 'boolean',
       key: 'featured',
       label: 'Featured on homepage and Work',
+    },
+    {
+      type: 'boolean',
+      key: 'wide',
+      label: 'Full-width card on the Portfolio page',
+      hint: 'Use this to give one project more room in the grid.',
     },
     {
       type: 'text',

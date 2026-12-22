@@ -71,15 +71,15 @@
   },
   {
     "id": "p-rollout-command",
-    "sortOrder": 0.5,
+    "sortOrder": 0,
     "slug": "rollout-command-phishing-resistance",
     "title": "Rollout Command: phishing resistance",
     "client": "Okta",
     "featured": true,
     "engagementLabel": "simulation",
     "portfolioGroup": "platform",
-    "summary": "A strategy simulation for leading a customer to phishing-resistant sign-in: ten steps, a sprint budget, a skeptical CISO, and a red team testing every move.",
-    "goal": "Learners rehearse the judgment calls of leading a phishing-resistance rollout, not just memorizing the steps.",
+    "summary": "A strategy simulation for leading a customer to comply with full security resistance. The scenario provides a sprint budget, a skeptical CISO, and a red team testing every move.",
+    "goal": "Learners rehearse the judgment calls of leading a feature rollout, not just memorizing the steps.",
     "context": "Moving a customer to phishing-resistant authentication is a ten-step program with real dependencies, licensing questions, and users who push back. Learning the steps is the easy part.",
     "problem": "A checklist could teach the ten steps, but it couldn't teach the judgment calls: what has to happen first, when to test, and how to answer a CISO who wants a quick win today.",
     "decisions": [
@@ -118,7 +118,9 @@
     "technologies": [
       "HTML",
       "CSS",
-      "JavaScript"
+      "JavaScript",
+      "Claude Code",
+      "Figma"
     ],
     "links": [
       {
@@ -130,7 +132,60 @@
     ],
     "scormPackageId": null,
     "roleLine": "Designer and developer",
-    "period": "2026"
+    "period": "2026",
+    "wide": true,
+    "impact": "Measurable impact"
+  },
+  {
+    "id": "p-parta-blocks",
+    "sortOrder": 0.75,
+    "slug": "ascentia-design-system",
+    "title": "Ascentia: a design system for learning content",
+    "client": "Okta",
+    "period": "2026",
+    "featured": true,
+    "engagementLabel": "design system",
+    "portfolioGroup": "platform",
+    "summary": "A design system built around learning patterns instead of UI parts. Three designers and zero engineers turned an off-the-shelf authoring platform into guardrails for courses that reach thousands of Okta and Auth0 customers.",
+    "roleLine": "Team lead and manager, team of three designers",
+    "context": "Okta's learning experience and digital design team builds customer education for Okta and Auth0 inside an off-the-shelf authoring platform. The people building with the system aren't front-end developers. They're curriculum developers writing courses.",
+    "problem": "Most design systems cover buttons, nav bars, and inputs. In a course, the content is the interface, and authors working around a rigid tool were producing one-off, off-brand layouts. We needed consistent branding and solid teaching patterns with no custom code and no engineers.",
+    "approach": [],
+    "results": [],
+    "screenshots": [],
+    "technologies": [
+      "Figma",
+      "Figma variables",
+      "MCP",
+      "Parta.io"
+    ],
+    "links": [],
+    "sampleNote": "Internal design system, so no public sample.",
+    "scormPackageId": null,
+    "goal": "Customers judge a company by everything it puts in front of them, courses included. Consistent design and teaching patterns build trust in the training and in the product. The goal was to make that consistency the default for every Okta and Auth0 course, with no code required.",
+    "impact": "One component set per block, replacing six separate copies",
+    "decisions": [
+      {
+        "title": "Name tokens for learning moments",
+        "body": "Instead of starting from UI parts, we named tokens for what the learner is doing: getting feedback, tracking progress, noticing a key idea, taking an action. We treated spacing the same way. The 644px reading width became learning/measure/reading, and the gaps between blocks became pacing/chunk and pacing/transition."
+      },
+      {
+        "title": "Treat platform limits as guardrails",
+        "body": "The authoring platform blocks arbitrary layouts, so we designed around that instead of hacking it. Figma auto layout mirrors the platform's structural and responsive rules, and authors drop their lesson into blocks where spacing, styling, and teaching patterns are already set."
+      },
+      {
+        "title": "One source of truth, two brands",
+        "body": "Each block is one component set in Figma, with a two-mode variable collection for Okta and Auth0. The platform needs a separate block per brand, so every component publishes twice from the same source. Two parallel component sets would have doubled the maintenance and let the brands drift apart.",
+        "image": "/images/work/ascentia-mapping.svg",
+        "caption": "How one teaching pattern becomes a block for each brand."
+      },
+      {
+        "title": "Check the system with Figma and MCP",
+        "body": "We treat the Figma files like a queryable database. Plain-language prompts over MCP catalog every spacing, padding, gap, and radius value, flag outliers like 14, 18, or 22px, and convert frames to auto layout so they map cleanly to platform fields. Updates ship to the authoring platform without engineering support.",
+        "image": "/images/work/ascentia-mcp-audit.svg",
+        "caption": "An example audit prompt and the kind of drift it catches."
+      }
+    ]
   },
   {
     "id": "p2",
@@ -192,124 +247,6 @@
     ]
   },
   {
-    "id": "p5",
-    "sortOrder": 3,
-    "slug": "superspeed-certified",
-    "title": "SuperSpeed Certified",
-    "client": "SuperSpeed",
-    "period": "2018 to 2021",
-    "featured": true,
-    "engagementLabel": "Freelance",
-    "portfolioGroup": "platform",
-    "summary": "A three-level, self-paced certification path for golf coaches, from foundations to capstone.",
-    "roleLine": "Freelance instructional designer, 2018 to 2021.",
-    "context": "SuperSpeed needed a credential program coaches could complete remotely, spanning three levels with practice and a capstone.",
-    "problem": "Coaches needed a structured credential path that worked without an instructor in the room.",
-    "approach": [
-      "Structured the path as three progressive levels instead of a single long course.",
-      "Combined video, Storyline interactions, and knowledge checks so coaches could practice between sessions.",
-      "Closed the path with a capstone on a virtual platform."
-    ],
-    "results": [],
-    "screenshots": [
-      "/images/work/superspeed-certified.jpg",
-      "/images/work/superspeed-business.webp",
-      "/images/work/superspeed-step-drill.webp"
-    ],
-    "technologies": [
-      "Articulate 360",
-      "Adobe Illustrator",
-      "Photoshop",
-      "Camtasia",
-      "Moodle",
-      "YouTube"
-    ],
-    "links": [
-      {
-        "label": "Level 1",
-        "href": "https://s3.amazonaws.com/ohhhdan.com/portfolio/SuperSpeed1/story_html5.html",
-        "kind": "external",
-        "embedOnSite": true
-      },
-      {
-        "label": "Level 2",
-        "href": "https://s3.amazonaws.com/ohhhdan.com/portfolio/SuperSpeed2/story_html5.html",
-        "kind": "external",
-        "embedOnSite": true
-      }
-    ],
-    "scormPackageId": null,
-    "decisions": [
-      {
-        "title": "Follow the coach's job",
-        "body": "Level 1 follows the order a coach needs it: the science of overspeed training, then the equipment, safety, coaching protocols, and finally how to run and price a six-week speed clinic. By the end, coaches know how to turn the certification into paid work.",
-        "image": "/images/work/superspeed-business.webp",
-        "caption": "Lesson 5 turns the method into a business plan coaches can run."
-      },
-      {
-        "title": "Practice the drill before teaching it",
-        "body": "Coaches put each drill in order themselves before learning the common errors and best practices, the same sequence they will walk their players through.",
-        "image": "/images/work/superspeed-step-drill.webp",
-        "caption": "A sequencing interaction for the step drill."
-      },
-      {
-        "title": "Send coaches home with the tools",
-        "body": "Level 1 ships with what a coach uses on the range: protocol packets, record-keeping sheets, a clinic layout, and the dynamic warm-up as a visual sheet."
-      }
-    ]
-  },
-  {
-    "id": "p-parta-blocks",
-    "sortOrder": 0.75,
-    "slug": "ascentia-design-system",
-    "title": "Ascentia: a design system for learning content",
-    "client": "Okta",
-    "period": "2026",
-    "featured": true,
-    "engagementLabel": "design system",
-    "portfolioGroup": "platform",
-    "summary": "A design system built around learning patterns instead of UI parts. Three designers and zero engineers turned an off-the-shelf authoring platform into guardrails for courses that reach thousands of Okta and Auth0 customers.",
-    "roleLine": "Team lead and manager, team of three designers",
-    "context": "Okta's learning experience and digital design team builds customer education for Okta and Auth0 inside an off-the-shelf authoring platform. The people building with the system aren't front-end developers. They're curriculum developers writing courses.",
-    "problem": "Most design systems cover buttons, nav bars, and inputs. In a course, the content is the interface, and authors working around a rigid tool were producing one-off, off-brand layouts. We needed consistent branding and solid teaching patterns with no custom code and no engineers.",
-    "approach": [],
-    "results": [],
-    "screenshots": [],
-    "technologies": [
-      "Figma",
-      "Figma variables",
-      "MCP",
-      "Parta.io"
-    ],
-    "links": [],
-    "sampleNote": "Internal design system, so no public sample.",
-    "scormPackageId": null,
-    "goal": "Customers judge a company by everything it puts in front of them, courses included. Consistent design and teaching patterns build trust in the training and in the product. The goal was to make that consistency the default for every Okta and Auth0 course, with no code required.",
-    "impact": "One component set per block, replacing six separate copies",
-    "decisions": [
-      {
-        "title": "Name tokens for learning moments",
-        "body": "Instead of starting from UI parts, we named tokens for what the learner is doing: getting feedback, tracking progress, noticing a key idea, taking an action. We treated spacing the same way. The 644px reading width became learning/measure/reading, and the gaps between blocks became pacing/chunk and pacing/transition."
-      },
-      {
-        "title": "Treat platform limits as guardrails",
-        "body": "The authoring platform blocks arbitrary layouts, so we designed around that instead of hacking it. Figma auto layout mirrors the platform's structural and responsive rules, and authors drop their lesson into blocks where spacing, styling, and teaching patterns are already set."
-      },
-      {
-        "title": "One source of truth, two brands",
-        "body": "Each block is one component set in Figma, with a two-mode variable collection for Okta and Auth0. The platform needs a separate block per brand, so every component publishes twice from the same source. Two parallel component sets would have doubled the maintenance and let the brands drift apart.",
-        "image": "/images/work/ascentia-mapping.svg",
-        "caption": "How one teaching pattern becomes a block for each brand."
-      },
-      {
-        "title": "Check the system with Figma and MCP",
-        "body": "We treat the Figma files like a queryable database. Plain-language prompts over MCP catalog every spacing, padding, gap, and radius value, flag outliers like 14, 18, or 22px, and convert frames to auto layout so they map cleanly to platform fields. Updates ship to the authoring platform without engineering support.",
-        "image": "/images/work/ascentia-mcp-audit.svg",
-        "caption": "An example audit prompt and the kind of drift it catches."
-      }
-    ]
-  },
-  {
     "id": "p-me-making-ai-click",
     "sortOrder": 5,
     "slug": "me-and-making-ai-click",
@@ -340,84 +277,6 @@
       }
     ],
     "scormPackageId": null
-  },
-  {
-    "id": "p4",
-    "sortOrder": 10,
-    "slug": "acvim",
-    "title": "Various projects",
-    "client": "American College of Veterinary Internal Medicine (ACVIM)",
-    "period": "2014 to present",
-    "featured": false,
-    "engagementLabel": "Freelance",
-    "portfolioGroup": "platform",
-    "summary": "More than ten years of work with a national certifying body: self-paced learning, assessments, event media, and an LMS migration.",
-    "roleLine": "Freelance instructional designer and media producer, 2014 to present.",
-    "context": "A long-running partnership with a national certifying organization, covering courses, assessments, Forum recordings, and an LMS migration.",
-    "problem": "The organization needed digital learning, assessment, and event media that stayed reliable through years of changing systems.",
-    "approach": [
-      "Designed and maintained self-paced courses for members and certifying programs.",
-      "Produced Forum recordings and assessment workflows with Caveon and Cadmium.",
-      "Supported an LMS migration spanning Moodle and VetBloom."
-    ],
-    "results": [],
-    "screenshots": [],
-    "technologies": [
-      "Articulate 360",
-      "Adobe Creative Suite",
-      "Caveon",
-      "Cadmium",
-      "Moodle",
-      "VetBloom"
-    ],
-    "links": [],
-    "sampleNote": "Samples available to ACVIM members and registered students.",
-    "scormPackageId": null
-  },
-  {
-    "id": "p6",
-    "sortOrder": 11,
-    "slug": "id9-performance",
-    "title": "The Performance Company",
-    "client": "id9",
-    "period": "2016 to 2019",
-    "featured": false,
-    "engagementLabel": "Freelance",
-    "portfolioGroup": "platform",
-    "summary": "Keeping 550+ soft-skills modules, assessments, and job aids consistent across a global catalog.",
-    "roleLine": "Freelance instructional designer, 2016 to 2019.",
-    "context": "id9 needed a single quality standard across a global soft-skills catalog of hundreds of modules, assessments, and job aids.",
-    "problem": "Keeping one standard is hard when production spans hundreds of pieces in several formats.",
-    "approach": [],
-    "results": [
-      "Delivered 550+ soft-skills learning assets to a single quality standard."
-    ],
-    "screenshots": [],
-    "technologies": [
-      "Articulate 360",
-      "Adobe Acrobat",
-      "Illustrator",
-      "InDesign",
-      "Camtasia",
-      "Moodle"
-    ],
-    "links": [],
-    "sampleNote": "Built for a client; no public sample.",
-    "scormPackageId": null,
-    "decisions": [
-      {
-        "title": "Build every piece from the same teaching model",
-        "body": "Modules, assessments, and job aids all followed one soft-skills framework, so a learner who finished one piece could pick up the next without learning a new structure. That kept the catalog coherent even as dozens of writers and designers contributed over three years."
-      },
-      {
-        "title": "Write the quality bar once, then enforce it everywhere",
-        "body": "Instead of reviewing each asset as a one-off, I defined a shared standard for structure, interaction, media, and assessment quality, then applied it across 550+ pieces in multiple formats. New work had to clear that bar before it shipped."
-      },
-      {
-        "title": "Treat QA as a delivery system, not a final check",
-        "body": "At that volume, last-minute review collapses. I ran delivery QA as an ongoing process: spot-checking early, catching drift before it spread, and keeping a global catalog consistent without slowing the schedule."
-      }
-    ]
   },
   {
     "id": "p7",
@@ -482,118 +341,6 @@
       {
         "label": "ECG interpretations",
         "href": "https://danwinterportfoliodemo.s3.amazonaws.com/portfolio/ECG%20Interpretation/story_html5.html",
-        "kind": "external",
-        "embedOnSite": true
-      }
-    ],
-    "scormPackageId": null
-  },
-  {
-    "id": "p10",
-    "sortOrder": 14,
-    "slug": "circle-education-leadership",
-    "title": "Contemporary leadership",
-    "client": "Circle Education",
-    "period": "2017",
-    "featured": false,
-    "engagementLabel": "Freelance",
-    "portfolioGroup": "sample",
-    "summary": "A facilitated leadership program redesigned as a self-paced learning path.",
-    "roleLine": "Freelance instructional designer, 2017.",
-    "context": "Circle Education needed an asynchronous version of a facilitated virtual program for Australian educators.",
-    "problem": "The challenge was moving facilitated sessions to self-paced learning without losing the character of the original program.",
-    "approach": [
-      "Redesigned live sessions as self-paced Storyline modules.",
-      "Retained the readings, video, and interactives that carried the original session design.",
-      "Deployed on MatrixONE LMS."
-    ],
-    "results": [],
-    "screenshots": [
-      "/images/work/circle-education-leadership.jpg"
-    ],
-    "technologies": [
-      "Articulate Storyline",
-      "Adobe Acrobat",
-      "Illustrator",
-      "MatrixONE LMS"
-    ],
-    "links": [
-      {
-        "label": "View sample",
-        "href": "https://danwinterportfoliodemo.s3.amazonaws.com/portfolio/Circle/story_html5.html",
-        "kind": "external",
-        "embedOnSite": true
-      }
-    ],
-    "scormPackageId": null
-  },
-  {
-    "id": "p11",
-    "sortOrder": 15,
-    "slug": "new-york-life-annuity",
-    "title": "SECURE Fixed Term Annuity IV",
-    "client": "New York Life",
-    "period": "2016",
-    "featured": false,
-    "engagementLabel": "Freelance",
-    "portfolioGroup": "sample",
-    "summary": "An annual required course for agents, redesigned from legacy slides into an interactive, maintainable experience.",
-    "roleLine": "Freelance instructional designer, 2016.",
-    "context": "Agents complete this required course every year, and it had been delivered as legacy slide decks.",
-    "problem": "Static slides made a course agents repeat annually tedious to take and hard to update.",
-    "approach": [
-      "Redesigned the course in Adobe Captivate with interactions and media.",
-      "Added knowledge checks that still work for people taking the course every year.",
-      "Cut the course down so agents can get through it quickly."
-    ],
-    "results": [],
-    "screenshots": [
-      "/images/work/new-york-life-annuity.jpg"
-    ],
-    "technologies": [
-      "Adobe Captivate"
-    ],
-    "links": [
-      {
-        "label": "View sample",
-        "href": "https://danwinterportfoliodemo.s3.amazonaws.com/portfolio/NYL/story_html5.html",
-        "kind": "external",
-        "embedOnSite": true
-      }
-    ],
-    "scormPackageId": null
-  },
-  {
-    "id": "p9",
-    "sortOrder": 16,
-    "slug": "randstad-singapore",
-    "title": "Job specializations",
-    "client": "Randstad Singapore",
-    "period": "2015",
-    "featured": false,
-    "engagementLabel": "Freelance",
-    "portfolioGroup": "sample",
-    "summary": "Industry fluency training for recruiters, with a searchable glossary for on-the-job reference.",
-    "roleLine": "Freelance instructional designer, 2015.",
-    "context": "Recruiters placing candidates in specialized fields needed to speak their clients' language, with reference material they could pull up while working.",
-    "problem": "Recruiters lose credibility with clients when they don't know the industry's language.",
-    "approach": [
-      "Developed Rise modules with media and interactions for staffing teams.",
-      "Added a searchable glossary recruiters could use while working.",
-      "Tailored content to each specialized client vertical."
-    ],
-    "results": [],
-    "screenshots": [
-      "/images/work/randstad-singapore.jpg"
-    ],
-    "technologies": [
-      "Articulate Rise",
-      "Adobe Photoshop"
-    ],
-    "links": [
-      {
-        "label": "View sample",
-        "href": "https://danwinterportfoliodemo.s3.amazonaws.com/portfolio/accounting/index.html",
         "kind": "external",
         "embedOnSite": true
       }

@@ -18,7 +18,7 @@ export function EducationBlock({
       title="Education"
     >
       <div className={listed.length ? 'grid gap-10 lg:grid-cols-2' : ''}>
-        <div className="rounded-2xl border border-forest/10 bg-surface p-6 shadow-sm">
+        <div className="rounded-xl border border-outline-variant bg-surface p-6 shadow-sm">
           {listed.length ? (
             <h3 className="mb-4 flex items-center gap-2 font-heading text-sm font-bold uppercase tracking-wide text-forest">
               <GraduationCap size={20} className="text-teal" strokeWidth={2} /> Education
@@ -36,7 +36,7 @@ export function EducationBlock({
           </ul>
         </div>
         {listed.length ? (
-          <div className="rounded-2xl border border-forest/10 bg-surface p-6 shadow-sm">
+          <div className="rounded-xl border border-outline-variant bg-surface p-6 shadow-sm">
             <h3 className="flex items-center gap-2 font-heading text-sm font-bold uppercase tracking-wide text-forest">
               <Award size={20} className="text-mustard" strokeWidth={2} /> Credentials
             </h3>

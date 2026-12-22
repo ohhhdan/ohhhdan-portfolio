@@ -12,7 +12,7 @@ export function AwardsBlock({
   return (
     <Section id="awards" eyebrow="Recognition" title="Awards and talks">
       <div className="grid gap-10 lg:grid-cols-2">
-        <div className="rounded-2xl border border-forest/10 bg-surface p-6 shadow-sm">
+        <div className="rounded-xl border border-outline-variant bg-surface p-6 shadow-sm">
           <h3 className="flex items-center gap-2 font-heading text-sm font-bold uppercase tracking-wide text-forest">
             <Trophy size={20} className="text-mustard" strokeWidth={2} /> Awards
           </h3>
@@ -29,7 +29,7 @@ export function AwardsBlock({
             ))}
           </ul>
         </div>
-        <div className="rounded-2xl border border-forest/10 bg-surface p-6 shadow-sm">
+        <div className="rounded-xl border border-outline-variant bg-surface p-6 shadow-sm">
           <h3 className="flex items-center gap-2 font-heading text-sm font-bold uppercase tracking-wide text-forest">
             <Mic size={20} className="text-mint" strokeWidth={2} /> Talks
           </h3>

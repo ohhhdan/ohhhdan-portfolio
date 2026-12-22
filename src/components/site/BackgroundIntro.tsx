@@ -16,14 +16,14 @@ export function BackgroundIntro({ profile }: { profile: Profile }) {
         <div className="mx-auto flex max-w-5xl flex-col gap-4 sm:flex-row sm:items-center sm:justify-between">
           <Link
             href="/"
-            className="inline-flex items-center gap-1 text-sm font-semibold text-forest transition hover:text-mustard"
+            className="inline-flex items-center gap-1 text-sm font-semibold text-forest transition hover:text-tertiary"
           >
             <ArrowLeft size={16} aria-hidden />
             Back to home
           </Link>
           <a
             href="/background/resume"
-            className="inline-flex w-fit items-center gap-2 rounded-full border border-forest/15 bg-surface px-4 py-2 text-sm font-semibold text-forest transition hover:border-forest/35 hover:bg-white"
+            className="inline-flex w-fit items-center gap-2 rounded-full border border-outline bg-surface px-4 py-2.5 text-sm font-semibold text-forest transition hover:border-forest/35 hover:bg-white"
           >
             <Download size={15} aria-hidden />
             Download PDF

@@ -9,8 +9,8 @@ export function Footer() {
   const name = profile?.name ?? 'Dan Winter';
 
   return (
-    <footer className="relative border-t border-mint/25 bg-forest text-pine-100">
-      <div className="absolute inset-x-0 top-0 h-1 bg-gradient-to-r from-mint via-mustard to-teal" aria-hidden />
+    <footer className="on-forest relative border-t border-mint/25 bg-forest text-pine-100">
+      <div className="absolute inset-x-0 top-0 h-1 bg-gradient-to-r from-mint via-mustard to-[#2a9d8f]" aria-hidden />
       <div className="mx-auto flex max-w-5xl flex-col gap-6 px-4 py-10 sm:flex-row sm:items-center sm:justify-between sm:px-6">
         <Link
           href="/"
@@ -29,13 +29,13 @@ export function Footer() {
           >
             <Linkedin size={18} className="text-white" aria-hidden /> LinkedIn
           </a>
-          <Link href="/work" className="text-sm font-medium text-mint transition hover:text-white">
+          <Link href="/work" className="text-sm font-medium text-mint-soft transition hover:text-white">
             Work
           </Link>
-          <Link href="/background" className="text-sm font-medium text-mint transition hover:text-white">
+          <Link href="/background" className="text-sm font-medium text-mint-soft transition hover:text-white">
             Resume
           </Link>
-          <Link href="/#contact" className="text-sm font-medium text-mint transition hover:text-white">
+          <Link href="/#contact" className="text-sm font-medium text-mint-soft transition hover:text-white">
             Contact
           </Link>
         </div>

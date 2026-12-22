@@ -1,7 +1,7 @@
 'use client';
 
-import { Plus, Trash2 } from 'lucide-react';
-import StringArrayInput from './StringArrayInput';
+import { ChevronDown, ChevronUp, Plus, Trash2 } from 'lucide-react';
+import BulletListInput from './BulletListInput';
 
 export type RoleDraft = {
   title: string;
@@ -11,6 +11,14 @@ export type RoleDraft = {
   presentationLabel?: string;
   presentationUrl?: string;
 };
+
+function moveItem<T>(items: T[], from: number, to: number): T[] {
+  if (to < 0 || to >= items.length) return items;
+  const next = [...items];
+  const [item] = next.splice(from, 1);
+  next.splice(to, 0, item);
+  return next;
+}
 
 export function ExperienceRolesEditor({
   roles,
@@ -64,14 +72,34 @@ export function ExperienceRolesEditor({
                 <p className="text-xs font-semibold uppercase tracking-wide text-pine-700">
                   Role {index + 1}
                 </p>
-                <button
-                  type="button"
-                  onClick={() => remove(index)}
-                  className="rounded-lg border border-pine-200 p-1.5 text-red-600 hover:bg-red-50"
-                  aria-label={`Remove role ${index + 1}`}
-                >
-                  <Trash2 size={14} />
-                </button>
+                <div className="flex gap-1">
+                  <button
+                    type="button"
+                    onClick={() => onChange(moveItem(roles, index, index - 1))}
+                    disabled={index === 0}
+                    className="rounded-lg border border-pine-200 p-1.5 text-pine-700 hover:bg-pine-50 disabled:opacity-30"
+                    aria-label={`Move role ${index + 1} up`}
+                  >
+                    <ChevronUp size={14} />
+                  </button>
+                  <button
+                    type="button"
+                    onClick={() => onChange(moveItem(roles, index, index + 1))}
+                    disabled={index === roles.length - 1}
+                    className="rounded-lg border border-pine-200 p-1.5 text-pine-700 hover:bg-pine-50 disabled:opacity-30"
+                    aria-label={`Move role ${index + 1} down`}
+                  >
+                    <ChevronDown size={14} />
+                  </button>
+                  <button
+                    type="button"
+                    onClick={() => remove(index)}
+                    className="rounded-lg border border-pine-200 p-1.5 text-red-600 hover:bg-red-50"
+                    aria-label={`Remove role ${index + 1}`}
+                  >
+                    <Trash2 size={14} />
+                  </button>
+                </div>
               </div>
               <div className="space-y-3">
                 <div>
@@ -102,11 +130,12 @@ export function ExperienceRolesEditor({
                     className="mt-1 w-full rounded-lg border border-pine-200 bg-white px-3 py-2 text-sm outline-none focus:ring-2 focus:ring-pine-300"
                   />
                 </div>
-                <StringArrayInput
+                <BulletListInput
                   label="Highlights"
                   values={role.highlights ?? []}
                   onChange={(highlights) => update(index, { highlights })}
-                  placeholder="Add a highlight and press Enter"
+                  placeholder="Write a highlight"
+                  hint="Edit a bullet in place. Use the arrows to change the order."
                 />
                 <div>
                   <label className="block text-sm font-medium text-pine-800">Media link label</label>

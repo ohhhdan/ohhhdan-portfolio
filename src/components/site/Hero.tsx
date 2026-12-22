@@ -9,7 +9,7 @@ export function Hero({ profile }: { profile: Profile }) {
   return (
     <section
       id="top"
-      className="relative flex flex-col justify-center overflow-hidden bg-forest px-4 py-20 text-center sm:px-6 sm:py-28"
+      className="on-forest relative flex flex-col justify-center overflow-hidden bg-forest px-4 py-20 text-center sm:px-6 sm:py-28"
       aria-label="Introduction"
     >
       <div
@@ -32,7 +32,7 @@ export function Hero({ profile }: { profile: Profile }) {
 
         {role ? (
           <p
-            className="animate-fade-up mt-4 max-w-md text-[11px] font-medium uppercase tracking-[0.22em] text-mint"
+            className="animate-fade-up mt-4 max-w-md text-[11px] font-medium uppercase tracking-[0.16em] text-mint-soft"
             style={{ animationDelay: '220ms' }}
           >
             {role}
