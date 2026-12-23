@@ -1,7 +1,74 @@
 [
   {
-    "id": "p-simulations",
+    "id": "p-rollout-command",
     "sortOrder": 0,
+    "slug": "rollout-command-phishing-resistance",
+    "title": "Rollout Command: phishing resistance",
+    "client": "Okta",
+    "featured": true,
+    "engagementLabel": "simulation",
+    "portfolioGroup": "platform",
+    "summary": "A strategy simulation for leading a customer to comply with full security resistance. The scenario provides a sprint budget, a skeptical CISO, and a red team testing every move.",
+    "goal": "Learners rehearse the judgment calls of leading a feature rollout, not just memorizing the steps.",
+    "context": "Moving a customer to phishing-resistant authentication is a ten-step program with real dependencies, licensing questions, and users who push back. Learning the steps is the easy part.",
+    "problem": "A checklist could teach the ten steps, but it couldn't teach the judgment calls: what has to happen first, when to test, and how to answer a CISO who wants a quick win today.",
+    "decisions": [
+      {
+        "title": "Make the customer the constraint",
+        "body": "Learners pick one of three customers, and each brings a complication from the field: warehouse kiosk workers who share devices and rely on SMS, a contractor group that won't install a pushed client on personal devices, and a county that can't require staff to put Okta Verify on their phones. The ten steps stay the same, but the right moves change.",
+        "image": "/images/work/phish-start.webp",
+        "caption": "Learners pick a customer and a mode before they start."
+      },
+      {
+        "title": "Make every choice cost something",
+        "body": "Every step is a question from the CISO with plausible wrong answers, and every deploy spends sprints from a fixed budget, even when the choice doesn't work out. Trust goes up and down with each answer, so learners feel the trade-offs a real rollout forces.",
+        "image": "/images/work/phish-decision.webp",
+        "caption": "The CISO asks where to start. Only one answer holds up."
+      },
+      {
+        "title": "Let learners attack their own work",
+        "body": "A red team tab runs five real attack patterns against the rollout as it stands, from phishing an administrator to downgrading a user to a weaker factor. Each attack replays stage by stage and names the step that would close the gap. Running the red team doesn't cost anything, so learners can test as often as they want.",
+        "image": "/images/work/phish-redteam.webp",
+        "caption": "A red team replay shows exactly where the attack got through."
+      },
+      {
+        "title": "Coach first, then test",
+        "body": "Practice runs include hints that cross out a weak option, plus field notes. Mastery runs hide the gaps, and passing takes all ten steps plus a final drill at 80% accuracy."
+      }
+    ],
+    "approach": [],
+    "results": [],
+    "screenshots": [
+      "/images/work/phish-start.webp",
+      "/images/work/phish-map.webp",
+      "/images/work/phish-decision.webp",
+      "/images/work/phish-feedback.webp",
+      "/images/work/phish-redteam.webp"
+    ],
+    "technologies": [
+      "HTML",
+      "CSS",
+      "JavaScript",
+      "Claude Code",
+      "Figma"
+    ],
+    "links": [
+      {
+        "label": "Play the simulation",
+        "href": "https://s3.us-east-1.amazonaws.com/ohhhdan.com/portfolio/Phishing+Resistance+Simulation/index.html",
+        "kind": "external",
+        "embedOnSite": true
+      }
+    ],
+    "scormPackageId": null,
+    "roleLine": "Designer and developer",
+    "period": "2026",
+    "wide": true,
+    "impact": "Measurable impact"
+  },
+  {
+    "id": "p-simulations",
+    "sortOrder": 1,
     "slug": "simulations-inside-the-course",
     "title": "Simulations inside the course",
     "client": "Okta",
@@ -70,75 +137,8 @@
     ]
   },
   {
-    "id": "p-rollout-command",
-    "sortOrder": 0,
-    "slug": "rollout-command-phishing-resistance",
-    "title": "Rollout Command: phishing resistance",
-    "client": "Okta",
-    "featured": true,
-    "engagementLabel": "simulation",
-    "portfolioGroup": "platform",
-    "summary": "A strategy simulation for leading a customer to comply with full security resistance. The scenario provides a sprint budget, a skeptical CISO, and a red team testing every move.",
-    "goal": "Learners rehearse the judgment calls of leading a feature rollout, not just memorizing the steps.",
-    "context": "Moving a customer to phishing-resistant authentication is a ten-step program with real dependencies, licensing questions, and users who push back. Learning the steps is the easy part.",
-    "problem": "A checklist could teach the ten steps, but it couldn't teach the judgment calls: what has to happen first, when to test, and how to answer a CISO who wants a quick win today.",
-    "decisions": [
-      {
-        "title": "Make the customer the constraint",
-        "body": "Learners pick one of three customers, and each brings a complication from the field: warehouse kiosk workers who share devices and rely on SMS, a contractor group that won't install a pushed client on personal devices, and a county that can't require staff to put Okta Verify on their phones. The ten steps stay the same, but the right moves change.",
-        "image": "/images/work/phish-start.webp",
-        "caption": "Learners pick a customer and a mode before they start."
-      },
-      {
-        "title": "Make every choice cost something",
-        "body": "Every step is a question from the CISO with plausible wrong answers, and every deploy spends sprints from a fixed budget, even when the choice doesn't work out. Trust goes up and down with each answer, so learners feel the trade-offs a real rollout forces.",
-        "image": "/images/work/phish-decision.webp",
-        "caption": "The CISO asks where to start. Only one answer holds up."
-      },
-      {
-        "title": "Let learners attack their own work",
-        "body": "A red team tab runs five real attack patterns against the rollout as it stands, from phishing an administrator to downgrading a user to a weaker factor. Each attack replays stage by stage and names the step that would close the gap. Running the red team doesn't cost anything, so learners can test as often as they want.",
-        "image": "/images/work/phish-redteam.webp",
-        "caption": "A red team replay shows exactly where the attack got through."
-      },
-      {
-        "title": "Coach first, then test",
-        "body": "Practice runs include hints that cross out a weak option, plus field notes. Mastery runs hide the gaps, and passing takes all ten steps plus a final drill at 80% accuracy."
-      }
-    ],
-    "approach": [],
-    "results": [],
-    "screenshots": [
-      "/images/work/phish-start.webp",
-      "/images/work/phish-map.webp",
-      "/images/work/phish-decision.webp",
-      "/images/work/phish-feedback.webp",
-      "/images/work/phish-redteam.webp"
-    ],
-    "technologies": [
-      "HTML",
-      "CSS",
-      "JavaScript",
-      "Claude Code",
-      "Figma"
-    ],
-    "links": [
-      {
-        "label": "Play the simulation",
-        "href": "https://s3.us-east-1.amazonaws.com/ohhhdan.com/portfolio/Phishing+Resistance+Simulation/index.html",
-        "kind": "external",
-        "embedOnSite": true
-      }
-    ],
-    "scormPackageId": null,
-    "roleLine": "Designer and developer",
-    "period": "2026",
-    "wide": true,
-    "impact": "Measurable impact"
-  },
-  {
     "id": "p-parta-blocks",
-    "sortOrder": 0.75,
+    "sortOrder": 2,
     "slug": "ascentia-design-system",
     "title": "Ascentia: a design system for learning content",
     "client": "Okta",
@@ -189,7 +189,7 @@
   },
   {
     "id": "p2",
-    "sortOrder": 1,
+    "sortOrder": 3,
     "slug": "okta-explore-identity",
     "title": "Explore Identity and Access Management",
     "client": "Okta",
@@ -248,7 +248,7 @@
   },
   {
     "id": "p-me-making-ai-click",
-    "sortOrder": 5,
+    "sortOrder": 4,
     "slug": "me-and-making-ai-click",
     "title": "Me & Making AI Click",
     "client": "Personal brand",
@@ -280,7 +280,7 @@
   },
   {
     "id": "p7",
-    "sortOrder": 12,
+    "sortOrder": 5,
     "slug": "piano-technician-academy",
     "title": "Piano tuning & moving",
     "client": "Piano Technician Academy",
@@ -313,7 +313,7 @@
   },
   {
     "id": "p8",
-    "sortOrder": 13,
+    "sortOrder": 6,
     "slug": "ethosvet-ecg",
     "title": "ECG interpretations",
     "client": "EthosVet",
@@ -349,7 +349,7 @@
   },
   {
     "id": "p1",
-    "sortOrder": 17,
+    "sortOrder": 7,
     "slug": "city-targeting-hasoffers",
     "title": "City Targeting in HasOffers",
     "client": "HasOffers",
@@ -386,7 +386,7 @@
   },
   {
     "id": "p0",
-    "sortOrder": 18,
+    "sortOrder": 8,
     "slug": "rise-for-dummies",
     "title": "Rise for Dummies",
     "client": "Skills demo",
