@@ -11,7 +11,7 @@ function CardVisual({ project }: { project: Project }) {
   const src = project.screenshots?.find((s) => s.trim());
   if (!src) {
     return (
-      <div className="relative flex h-full w-full items-center justify-center overflow-hidden bg-forest px-6 text-center">
+      <div className="relative flex h-full w-full items-center justify-center overflow-hidden rounded-md bg-forest px-6 text-center shadow-[0_1px_2px_rgba(27,74,56,0.12)] ring-1 ring-forest/15">
         <div className="pointer-events-none absolute inset-0 opacity-80 hero-cover-mesh" aria-hidden />
         <p className="relative font-heading text-lg font-bold uppercase leading-tight tracking-[0.08em] text-white/90">
           {project.client}
@@ -20,8 +20,10 @@ function CardVisual({ project }: { project: Project }) {
     );
   }
   return (
-    // eslint-disable-next-line @next/next/no-img-element
-    <img src={src} alt="" className="h-full w-full object-cover object-top" />
+    <div className="flex h-full w-full items-center justify-center overflow-hidden rounded-md bg-white shadow-[0_1px_3px_rgba(27,74,56,0.12)] ring-1 ring-forest/10">
+      {/* eslint-disable-next-line @next/next/no-img-element */}
+      <img src={src} alt="" className="h-full w-full object-contain object-center" />
+    </div>
   );
 }
 
@@ -46,8 +48,8 @@ export function PortfolioCard({
   return (
     <>
       <article className="group flex h-full flex-col overflow-hidden rounded-xl border border-outline-variant bg-surface transition hover:border-outline">
-        <Link href={href} className="block overflow-hidden border-b border-forest/5 bg-paper">
-          <div className="aspect-[16/10] w-full">
+        <Link href={href} className="block overflow-hidden border-b border-forest/10 bg-pine-50 p-3 sm:p-3.5">
+          <div className="aspect-video w-full">
             <CardVisual project={project} />
           </div>
         </Link>
