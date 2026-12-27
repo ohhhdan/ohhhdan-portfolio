@@ -1,7 +1,8 @@
 import type { Project, ProjectLink } from '@/lib/cms/types';
 
-/** HTTPS-only: mixed content blocks http iframes on an https site. */
+/** Same-origin paths, or HTTPS so mixed content cannot block the iframe. */
 function isEmbeddablePlaybackUrl(href: string): boolean {
+  if (href.startsWith('/') && !href.startsWith('//')) return true;
   try {
     return new URL(href).protocol === 'https:';
   } catch {

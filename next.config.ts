@@ -12,12 +12,41 @@ const nextConfig: NextConfig = {
       },
     ];
   },
+  async rewrites() {
+    return [
+      {
+        source: '/portfolio/:slug',
+        destination: '/portfolio/:slug/index.html',
+      },
+      {
+        source: '/portfolio/:slug/',
+        destination: '/portfolio/:slug/index.html',
+      },
+    ];
+  },
   async headers() {
     const noindex = [{ key: 'X-Robots-Tag', value: 'noindex, nofollow, noarchive' }];
+    const portfolioSample = [
+      ...noindex,
+      {
+        key: 'Content-Security-Policy',
+        value: [
+          "default-src 'self'",
+          "script-src 'self' 'unsafe-inline'",
+          "style-src 'self' 'unsafe-inline' https://fonts.googleapis.com",
+          "img-src 'self' data: blob:",
+          "font-src 'self' data: https://fonts.gstatic.com",
+          "connect-src 'self' https://plane-sight.daniel-c-winter.workers.dev",
+          "frame-ancestors 'self'",
+        ].join('; '),
+      },
+      { key: 'X-Frame-Options', value: 'SAMEORIGIN' },
+    ];
     return [
       { source: '/admin/:path*', headers: noindex },
       { source: '/api/:path*', headers: noindex },
       { source: '/learn/:path*', headers: noindex },
+      { source: '/portfolio/:path*', headers: portfolioSample },
     ];
   },
   images: {

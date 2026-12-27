@@ -137,8 +137,66 @@
     ]
   },
   {
-    "id": "p-parta-blocks",
+    "id": "p-plane-sight",
     "sortOrder": 2,
+    "slug": "plane-sight",
+    "title": "Plane Sight",
+    "client": "Portfolio concept",
+    "featured": true,
+    "engagementLabel": "simulation",
+    "portfolioGroup": "sample",
+    "summary": "A self-paced, scenario-based simulation. The learner plays a new ground controller at SEA-TAC and tells lookalike aircraft apart before sending a taxi call.",
+    "goal": "Learners practice the visual checks that keep a radio call pointed at the right aircraft. Each level ends in a knowledge check with no hints, and 4/4 clears it. After four levels, a live shift of eight calls.",
+    "context": "A new ground controller at SEA-TAC is answering taxi calls at dawn, and several aircraft on the ramp look almost the same from the side. The supervisor's warning is simple: pick the wrong aircraft, and you watch the wrong one while the real crew keeps rolling.",
+    "problem": "Knowing the aircraft names is not enough. Controllers need a reliable place to look first, then practice and a knowledge check under radio pressure before they work a live shift.",
+    "decisions": [
+      {
+        "title": "Teach one lookalike pair at a time",
+        "body": "The learning path is four levels. Each is a pair that new controllers mix up: 737 and A320, 757 and A321, E175 and CRJ, 767 and A330. Each level runs learn, then practice, then test."
+      },
+      {
+        "title": "Put every choice inside a radio call",
+        "body": "A named aircraft asks for a taxi instruction, and the learner has to pick which aircraft on the ramp they are speaking to."
+      },
+      {
+        "title": "Coach first, then take the hints away",
+        "body": "Practice has hints, binoculars, and hearts. A wrong call costs a heart. The test is a knowledge check with none of those supports. A level clears only with four correct calls."
+      },
+      {
+        "title": "Turn misses into the next practice",
+        "body": "After a miss, learners review each mix-up side by side, check themselves on the same two types, then drill the pairs they confused. An optional supervisor debrief is written by Gemini from the learner's misses."
+      }
+    ],
+    "approach": [],
+    "results": [],
+    "screenshots": [
+      "/images/work/plane-sight-card.webp",
+      "/images/work/plane-sight-practice.webp",
+      "/images/work/plane-sight-learn.webp",
+      "/images/work/plane-sight-intro.webp"
+    ],
+    "technologies": [
+      "HTML",
+      "CSS",
+      "JavaScript",
+      "Gemini"
+    ],
+    "links": [
+      {
+        "label": "View sample",
+        "href": "/portfolio/plane-sight/",
+        "kind": "external",
+        "embedOnSite": true
+      }
+    ],
+    "scormPackageId": null,
+    "roleLine": "Designer and developer",
+    "period": "2026",
+    "impact": "Four lookalike pairs, then a live shift with no hints"
+  },
+  {
+    "id": "p-parta-blocks",
+    "sortOrder": 3,
     "slug": "ascentia-design-system",
     "title": "Ascentia: a design system for learning content",
     "client": "Okta",
@@ -189,7 +247,7 @@
   },
   {
     "id": "p2",
-    "sortOrder": 3,
+    "sortOrder": 4,
     "slug": "okta-explore-identity",
     "title": "Explore Identity and Access Management",
     "client": "Okta",
@@ -248,7 +306,7 @@
   },
   {
     "id": "p-me-making-ai-click",
-    "sortOrder": 4,
+    "sortOrder": 5,
     "slug": "me-and-making-ai-click",
     "title": "Me & Making AI Click",
     "client": "Personal brand",
@@ -280,7 +338,7 @@
   },
   {
     "id": "p7",
-    "sortOrder": 5,
+    "sortOrder": 6,
     "slug": "piano-technician-academy",
     "title": "Piano tuning & moving",
     "client": "Piano Technician Academy",
@@ -313,7 +371,7 @@
   },
   {
     "id": "p8",
-    "sortOrder": 6,
+    "sortOrder": 7,
     "slug": "ethosvet-ecg",
     "title": "ECG interpretations",
     "client": "EthosVet",
@@ -349,7 +407,7 @@
   },
   {
     "id": "p1",
-    "sortOrder": 7,
+    "sortOrder": 8,
     "slug": "city-targeting-hasoffers",
     "title": "City Targeting in HasOffers",
     "client": "HasOffers",
@@ -386,7 +444,7 @@
   },
   {
     "id": "p0",
-    "sortOrder": 8,
+    "sortOrder": 9,
     "slug": "rise-for-dummies",
     "title": "Rise for Dummies",
     "client": "Skills demo",

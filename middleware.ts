@@ -16,6 +16,7 @@ export async function middleware(request: NextRequest) {
 
   const isLearn = pathname.startsWith('/learn/');
   const isScormApi = pathname.startsWith('/api/scorm/');
+  const isPortfolioSample = pathname.startsWith('/portfolio/');
   /** CMS needs the same script allowances as SCORM player: Next dev uses eval; client bundles need inline. */
   const isAdminUi = pathname.startsWith('/admin');
 
@@ -31,6 +32,16 @@ export async function middleware(request: NextRequest) {
         "connect-src 'self'",
         "frame-ancestors 'self'",
       ].join('; ')
+    : isPortfolioSample
+      ? [
+          "default-src 'self'",
+          "script-src 'self' 'unsafe-inline'",
+          "style-src 'self' 'unsafe-inline' https://fonts.googleapis.com",
+          "img-src 'self' data: blob:",
+          "font-src 'self' data: https://fonts.gstatic.com",
+          "connect-src 'self' https://plane-sight.daniel-c-winter.workers.dev",
+          "frame-ancestors 'self'",
+        ].join('; ')
     : isAdminUi
       ? [
           "default-src 'self'",
@@ -56,7 +67,7 @@ export async function middleware(request: NextRequest) {
 
   response.headers.set('Content-Security-Policy', csp);
   response.headers.set('X-Content-Type-Options', 'nosniff');
-  response.headers.set('X-Frame-Options', isLearn ? 'SAMEORIGIN' : 'DENY');
+  response.headers.set('X-Frame-Options', isLearn || isPortfolioSample ? 'SAMEORIGIN' : 'DENY');
   response.headers.set('Referrer-Policy', 'strict-origin-when-cross-origin');
   response.headers.set('Permissions-Policy', 'camera=(), microphone=(), geolocation=()');
   response.headers.set('Strict-Transport-Security', 'max-age=31536000; includeSubDomains');
