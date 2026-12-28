@@ -10,6 +10,16 @@ const nextConfig: NextConfig = {
         destination: '/work/simulations-inside-the-course',
         permanent: true,
       },
+      {
+        source: '/portfolio',
+        destination: '/work',
+        permanent: true,
+      },
+      {
+        source: '/portfolio/',
+        destination: '/work',
+        permanent: true,
+      },
     ];
   },
   async rewrites() {
