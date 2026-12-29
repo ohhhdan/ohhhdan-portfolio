@@ -152,19 +152,31 @@
     "decisions": [
       {
         "title": "Teach one lookalike pair at a time",
-        "body": "The learning path is four levels. Each is a pair that new controllers mix up: 737 and A320, 757 and A321, E175 and CRJ, 767 and A330. Each level runs learn, then practice, then test."
+        "body": "The learning path is four levels. Each is a pair that new controllers can mix up: 737 and A320, 757 and A321, E175 and CRJ, 767 and A330. Each level runs learn, then practice, then test, so learners always know where they are and what comes next."
+      },
+      {
+        "title": "Show only the feature that separates the pair",
+        "body": "Learners compare the two aircraft one feature at a time: the tail, the wheels, the engines or the cockpit windows. Every aircraft is an original line drawing, and the close-ups highlight the one detail that tells the pair apart."
       },
       {
         "title": "Put every choice inside a radio call",
-        "body": "A named aircraft asks for a taxi instruction, and the learner has to pick which aircraft on the ramp they are speaking to."
+        "body": "Each question is an instruction to a named aircraft, and the learner has to pick which aircraft on the ramp they are speaking to. The skill is practised the way it would be used."
       },
       {
         "title": "Coach first, then take the hints away",
-        "body": "Practice has hints, binoculars, and hearts. A wrong call costs a heart. The test is a knowledge check with none of those supports. A level clears only with four correct calls."
+        "body": "Practice has hints that say where to look without giving the answer, binoculars and four hearts. A wrong call costs a heart. The test has none of those supports, and a level clears only with four correct calls."
+      },
+      {
+        "title": "Make the last shift feel like the ramp",
+        "body": "In the live shift, aircraft taxi at different distances and each crew expects an answer within 20 seconds. A slow answer doesn't lower the score, and the time limit can be turned off."
       },
       {
         "title": "Turn misses into the next practice",
-        "body": "After a miss, learners review each mix-up side by side, check themselves on the same two types, then drill the pairs they confused. An optional supervisor debrief is written by Gemini from the learner's misses."
+        "body": "After a miss, learners review one mix-up at a time: compare the two aircraft side by side, check themselves on the same two types, then drill the pairs they confused."
+      },
+      {
+        "title": "Give AI one narrow job",
+        "body": "An optional supervisor debrief, written by Gemini, says what the learner's misses have in common and what to look at first. Fixed rules still decide what is right. The model is told to use only the cues the lessons teach, the debrief is labelled as AI, and the review works without it."
       }
     ],
     "approach": [],
@@ -179,7 +191,8 @@
       "HTML",
       "CSS",
       "JavaScript",
-      "Gemini"
+      "Gemini",
+      "Claude Code"
     ],
     "links": [
       {
